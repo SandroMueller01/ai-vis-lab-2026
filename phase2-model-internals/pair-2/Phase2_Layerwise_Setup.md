@@ -1,6 +1,6 @@
 # Phase II — Layer-wise representations: setup and reproducibility
 
-This notebook extends Max's `p2/initial-experiments` branch without editing his files. It uses the 144 published `skill_case` cases, 672 historical hours, and a 24-hour forecast. All outputs are created locally. The notebook contains no precomputed scientific results.
+This notebook extends Max's `p2/initial-experiments` branch without editing his files. It uses the 144 published `skill_case` cases, 672 historical hours, and a 24-hour forecast. All outputs are created locally. The submitted notebooks retain the saved results from the local Phase II experiment; the HTML dashboard can be viewed without running the model.
 
 ## 1. Put the notebook in the right branch
 
@@ -19,7 +19,7 @@ Copy `Phase2_Layerwise_Representations.ipynb` into:
 phase2-model-internals/pair-2/Phase2_Layerwise_Representations.ipynb
 ```
 
-Keep Max's existing `pilot_experiments.py`, `pilot_cases.py`, `tirex2_internal_maps.py` and `experiments/reported_cases.csv` alongside the notebook as they are in the branch. This notebook reads the published manifest directly; there is no need to run Max's expensive intervention pipeline again.
+The notebook supports the original pilot files next to it and Max's relocated `phase2_pair2/pilot/` package. Keep the corresponding implementation and `experiments/reported_cases.csv` in place. The compatibility imports prefer the new package when present; test the setup, manifest and model smoke-test cells in the integrated branch before claiming reproducibility. This notebook reads the published manifest directly; there is no need to run Max's expensive intervention pipeline again.
 
 Required weather file: `data/austria_15km/grid_long.parquet`. The notebook does not need `tirex2_forecasts.npz`, because it recomputes median forecasts with the same pinned model as the internal extraction. It verifies case timestamps, IDs and observed changes against Max's manifest.
 
@@ -37,7 +37,7 @@ uv pip install --python .venv-phase2/bin/python \
   --name tirex-phase2 --display-name 'Python (TiRex Phase II)'
 ```
 
-These are macOS-adapted commands based on Max's pinned source and CPU PyTorch version. His README uses a Linux CPU wheel index and exact numerical-library versions; the commands here let those numerical dependencies resolve for macOS. Their installation and the real checkpoint have not been tested on your Mac. Do not install the older Phase I `requirements.txt` over this environment. If installing fails, keep the old environment intact and share the error.
+These are macOS-adapted commands based on Max's pinned source and CPU PyTorch version. His README uses a Linux CPU wheel index and exact numerical-library versions; the commands here let those numerical dependencies resolve for macOS. The original Phase II setup and actual checkpoint were used successfully on the student’s Mac. The relocated pilot package still needs a local compatibility check after integration. Do not install the older Phase I `requirements.txt` over this environment. If installing fails, keep the old environment intact and share the error.
 
 ## 3. Pinned model weights
 
