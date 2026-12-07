@@ -1,0 +1,114 @@
+{
+  "data_freeze_sha256": "ec315a3135e23932526121852502955843702a6831944e5c50597c6cba140b42",
+  "development_protocol_sha256": "c165702d3e37dda3897084c0940d6aa0cad52493562b8c2a41c5ce2cc10614ec",
+  "development_residual_sha256": "c619b98c2674e27a569be3a28583d60cee4950f161b2a5445f98b3601f44fa15",
+  "sources_sha256": {
+    "measurement_perturbation_inference.py": "c9efea0cae5a1ef3fca48f8402c95096acb30bdac764b7e774744b207e062d36",
+    "root_cause_core.py": "113aff63e3004aa62f096a0b9513ff8851f699e439368cbc57e29dac7c51a8db",
+    "root_cause_embedding.py": "55bab5c6b0c1566130c6d137414314c9d12e81eb8d2a544d4efea03e57c77096",
+    "root_cause_saliency.py": "3ebe2d9a509ae3ea86b8a843fbd85bf37a5664c742f3e9d7efd44c08e8298412",
+    "pilot_experiments.py": "a100b2ace2d60c35877fc5247ee26fe3b1bc4a12b2501e0478a2ac8c4f2dd4e0",
+    "pilot_cases.py": "5a73c167eec9867a2bf21108dbb98797380491c8ea821da18402fdff8a0a5b51",
+    "measurement_perturbation_design.py": "54f548b405be3e7ec6da4afc4cdbe21e6f887957e28504dd09990aa63de11983",
+    "measurement_perturbation_statistics.py": "c9813e11ec1e4bb8a590f64c26dafd731bfe9301d741e58107ca127bfeb9b29b",
+    "run_measurement_followup.py": "0e7306353531ebf4573df181ce71812cbecb8c973f2b3a5cf3d3506c6b953bd3"
+  },
+  "threads": 4,
+  "manifest_sha256": "af27c9768a6dde9f77aa4ded030faab087a15191a6d20636e4fb4a9ae8bcea09",
+  "checkpoint": "30788a311699acba7e6393ad9700ea7b7cb9bb2d",
+  "quantiles": [
+    0.10000000149011612,
+    0.20000000298023224,
+    0.30000001192092896,
+    0.4000000059604645,
+    0.5,
+    0.6000000238418579,
+    0.699999988079071,
+    0.800000011920929,
+    0.8999999761581421
+  ],
+  "batch_size": 33,
+  "primary_leads": 24,
+  "n_bootstrap": 4000,
+  "bootstrap_seed": 1907,
+  "bands": {
+    "mae": 0.021813623197618183,
+    "pinball": 0.008682193427489306,
+    "calibration": 0.01
+  },
+  "scenarios": {
+    "isolated": {
+      "hours": 1,
+      "interior_max_lag": 60,
+      "dose": "absolute single-hour development residuals"
+    },
+    "missing": {
+      "hours": 1,
+      "interior_max_lag": 60,
+      "dose": "none; replace one raw reading with NaN"
+    },
+    "adjacent": {
+      "hours": 3,
+      "interior_max_lag": 60,
+      "dose": "absolute 3-hour development residual window average"
+    },
+    "persistent": {
+      "hours": 12,
+      "interior_max_lag": 53,
+      "dose": "absolute 12-hour development residual window average"
+    }
+  },
+  "eligible_starts": {
+    "isolated": {
+      "ordinary": 100,
+      "pre_front": 38
+    },
+    "missing": {
+      "ordinary": 100,
+      "pre_front": 38
+    },
+    "adjacent": {
+      "ordinary": 100,
+      "pre_front": 38
+    },
+    "persistent": {
+      "ordinary": 76,
+      "pre_front": 22
+    }
+  },
+  "residual_window_calibration": {
+    "adjacent": {
+      "windows": 23296,
+      "stations": 14,
+      "ending_utc_dates": 70,
+      "abs_q0_q25_q50_q75_q90_q95_q100_c": [
+        0.0,
+        0.06666679382324289,
+        0.19166661159445908,
+        0.4466666539510088,
+        0.8900004545847573,
+        1.3333332886298497,
+        8.153333218892413
+      ]
+    },
+    "persistent": {
+      "windows": 22288,
+      "stations": 14,
+      "ending_utc_dates": 70,
+      "abs_q0_q25_q50_q75_q90_q95_q100_c": [
+        7.401486830834377e-17,
+        0.05416669349651788,
+        0.15166660547256494,
+        0.3533333708842592,
+        0.7251249178250628,
+        1.0170833518185343,
+        4.737500033030908
+      ]
+    }
+  },
+  "window_rule": "Apply the same sign and magnitude at anchor lag and successively older sample lags.",
+  "reference_scope": "A flat offset proxy scaled to station\u2013grid disagreement window averages.",
+  "revision_scenario": "Requires distinct issuance vintages for the same valid hour; unavailable.",
+  "inference_row_order": "Clean then pair, magnitude quartile, sign (minus, plus), edge/interior. Duplicate raw inputs share their first assigned row. For isolated errors, native near and solar controls fill after primary edits when duplicates leave space in the first batch. Pad each physical batch to 33.",
+  "uncertainty_scope": "Marginal paired 95% block intervals for each cohort and scenario over leads +1\u201324. Movement is checked against zero, scores against the frozen practical bands."
+}

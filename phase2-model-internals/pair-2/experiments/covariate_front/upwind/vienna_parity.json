@@ -1,0 +1,6 @@
+{
+  "one_thread_byte_match": true,
+  "two_thread_max_abs_attention_mass": 0.0002186894416809082,
+  "two_thread_max_abs_edge_rms": 8.694600000000441e-05,
+  "two_thread_max_abs_lead_delta_c": 0.005523680999999999
+}

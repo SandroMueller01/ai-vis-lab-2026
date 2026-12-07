@@ -1,0 +1,370 @@
+{
+  "native/2022-23/front/shard-00/manifest.json": {
+    "cohort": "77dad9305609daa674b94957d9a5f2633f7fc2bfe1dcf0e6ae35c0f4599dce40",
+    "script": "f58ced8e991dc01922cc17be2629271e79cd668e05f62fafed4e49cf2a436003",
+    "scope": "front",
+    "shards": 1,
+    "shard": 0,
+    "starts": 5190,
+    "checkpoint_sha256": {
+      "config.json": "e591152ebc5bd7245b5258cd26a52b57c1f6cfe60d6743111856ab0b12f7425e",
+      "model.safetensors": "17760e4eee4c14e0d8bad8b9d9ce6f5076aaeeb9d956a88b8e95cf1493a1c176"
+    },
+    "model": {
+      "source_revision": "9e9d19a1767845e986a084924ddb64eb1aa1c49a",
+      "checkpoint_revision": "30788a311699acba7e6393ad9700ea7b7cb9bb2d",
+      "torch": "2.9.1+cpu",
+      "pad_context": true,
+      "context_capacity": 2048,
+      "padding_hours_at_672": 1376,
+      "future_padding": 320,
+      "tta_diff": true,
+      "tta_sign_flip": false,
+      "compile": false,
+      "cuda_graphs": false,
+      "patch_size": 32,
+      "forecast_batch_size": 48,
+      "torch_threads": 2
+    }
+  },
+  "native/2022-23/quiet/shard-00/manifest.json": {
+    "cohort": "77dad9305609daa674b94957d9a5f2633f7fc2bfe1dcf0e6ae35c0f4599dce40",
+    "script": "f58ced8e991dc01922cc17be2629271e79cd668e05f62fafed4e49cf2a436003",
+    "scope": "quiet",
+    "shards": 2,
+    "shard": 0,
+    "starts": 23833,
+    "checkpoint_sha256": {
+      "config.json": "e591152ebc5bd7245b5258cd26a52b57c1f6cfe60d6743111856ab0b12f7425e",
+      "model.safetensors": "17760e4eee4c14e0d8bad8b9d9ce6f5076aaeeb9d956a88b8e95cf1493a1c176"
+    },
+    "model": {
+      "source_revision": "9e9d19a1767845e986a084924ddb64eb1aa1c49a",
+      "checkpoint_revision": "30788a311699acba7e6393ad9700ea7b7cb9bb2d",
+      "torch": "2.9.1+cpu",
+      "pad_context": true,
+      "context_capacity": 2048,
+      "padding_hours_at_672": 1376,
+      "future_padding": 320,
+      "tta_diff": true,
+      "tta_sign_flip": false,
+      "compile": false,
+      "cuda_graphs": false,
+      "patch_size": 32,
+      "forecast_batch_size": 48,
+      "torch_threads": 2
+    }
+  },
+  "native/2022-23/quiet/shard-01/manifest.json": {
+    "cohort": "77dad9305609daa674b94957d9a5f2633f7fc2bfe1dcf0e6ae35c0f4599dce40",
+    "script": "f58ced8e991dc01922cc17be2629271e79cd668e05f62fafed4e49cf2a436003",
+    "scope": "quiet",
+    "shards": 2,
+    "shard": 1,
+    "starts": 23832,
+    "checkpoint_sha256": {
+      "config.json": "e591152ebc5bd7245b5258cd26a52b57c1f6cfe60d6743111856ab0b12f7425e",
+      "model.safetensors": "17760e4eee4c14e0d8bad8b9d9ce6f5076aaeeb9d956a88b8e95cf1493a1c176"
+    },
+    "model": {
+      "source_revision": "9e9d19a1767845e986a084924ddb64eb1aa1c49a",
+      "checkpoint_revision": "30788a311699acba7e6393ad9700ea7b7cb9bb2d",
+      "torch": "2.9.1+cpu",
+      "pad_context": true,
+      "context_capacity": 2048,
+      "padding_hours_at_672": 1376,
+      "future_padding": 320,
+      "tta_diff": true,
+      "tta_sign_flip": false,
+      "compile": false,
+      "cuda_graphs": false,
+      "patch_size": 32,
+      "forecast_batch_size": 48,
+      "torch_threads": 2
+    }
+  },
+  "native/2023-25/front/shard-00/manifest.json": {
+    "cohort": "a3de22c1349114e48cef2fe13eac0f760ab3ae98b5dbbdd24e361d23290cab06",
+    "script": "f58ced8e991dc01922cc17be2629271e79cd668e05f62fafed4e49cf2a436003",
+    "scope": "front",
+    "shards": 1,
+    "shard": 0,
+    "starts": 4701,
+    "checkpoint_sha256": {
+      "config.json": "e591152ebc5bd7245b5258cd26a52b57c1f6cfe60d6743111856ab0b12f7425e",
+      "model.safetensors": "17760e4eee4c14e0d8bad8b9d9ce6f5076aaeeb9d956a88b8e95cf1493a1c176"
+    },
+    "model": {
+      "source_revision": "9e9d19a1767845e986a084924ddb64eb1aa1c49a",
+      "checkpoint_revision": "30788a311699acba7e6393ad9700ea7b7cb9bb2d",
+      "torch": "2.9.1+cpu",
+      "pad_context": true,
+      "context_capacity": 2048,
+      "padding_hours_at_672": 1376,
+      "future_padding": 320,
+      "tta_diff": true,
+      "tta_sign_flip": false,
+      "compile": false,
+      "cuda_graphs": false,
+      "patch_size": 32,
+      "forecast_batch_size": 48,
+      "torch_threads": 1
+    }
+  },
+  "native/2025-26/front/shard-00/manifest.json": {
+    "cohort": "675a01fac910445c6a50578b3d67781163f506d6e5e4ef1e38b19302289aef21",
+    "script": "f58ced8e991dc01922cc17be2629271e79cd668e05f62fafed4e49cf2a436003",
+    "scope": "front",
+    "shards": 1,
+    "shard": 0,
+    "starts": 4099,
+    "checkpoint_sha256": {
+      "config.json": "e591152ebc5bd7245b5258cd26a52b57c1f6cfe60d6743111856ab0b12f7425e",
+      "model.safetensors": "17760e4eee4c14e0d8bad8b9d9ce6f5076aaeeb9d956a88b8e95cf1493a1c176"
+    },
+    "model": {
+      "source_revision": "9e9d19a1767845e986a084924ddb64eb1aa1c49a",
+      "checkpoint_revision": "30788a311699acba7e6393ad9700ea7b7cb9bb2d",
+      "torch": "2.9.1+cpu",
+      "pad_context": true,
+      "context_capacity": 2048,
+      "padding_hours_at_672": 1376,
+      "future_padding": 320,
+      "tta_diff": true,
+      "tta_sign_flip": false,
+      "compile": false,
+      "cuda_graphs": false,
+      "patch_size": 32,
+      "forecast_batch_size": 48,
+      "torch_threads": 2
+    }
+  },
+  "native/2025-26/quiet/shard-00/manifest.json": {
+    "cohort": "675a01fac910445c6a50578b3d67781163f506d6e5e4ef1e38b19302289aef21",
+    "script": "f58ced8e991dc01922cc17be2629271e79cd668e05f62fafed4e49cf2a436003",
+    "scope": "quiet",
+    "shards": 2,
+    "shard": 0,
+    "starts": 18674,
+    "checkpoint_sha256": {
+      "config.json": "e591152ebc5bd7245b5258cd26a52b57c1f6cfe60d6743111856ab0b12f7425e",
+      "model.safetensors": "17760e4eee4c14e0d8bad8b9d9ce6f5076aaeeb9d956a88b8e95cf1493a1c176"
+    },
+    "model": {
+      "source_revision": "9e9d19a1767845e986a084924ddb64eb1aa1c49a",
+      "checkpoint_revision": "30788a311699acba7e6393ad9700ea7b7cb9bb2d",
+      "torch": "2.9.1+cpu",
+      "pad_context": true,
+      "context_capacity": 2048,
+      "padding_hours_at_672": 1376,
+      "future_padding": 320,
+      "tta_diff": true,
+      "tta_sign_flip": false,
+      "compile": false,
+      "cuda_graphs": false,
+      "patch_size": 32,
+      "forecast_batch_size": 48,
+      "torch_threads": 2
+    }
+  },
+  "native/2025-26/quiet/shard-01/manifest.json": {
+    "cohort": "675a01fac910445c6a50578b3d67781163f506d6e5e4ef1e38b19302289aef21",
+    "script": "f58ced8e991dc01922cc17be2629271e79cd668e05f62fafed4e49cf2a436003",
+    "scope": "quiet",
+    "shards": 2,
+    "shard": 1,
+    "starts": 18674,
+    "checkpoint_sha256": {
+      "config.json": "e591152ebc5bd7245b5258cd26a52b57c1f6cfe60d6743111856ab0b12f7425e",
+      "model.safetensors": "17760e4eee4c14e0d8bad8b9d9ce6f5076aaeeb9d956a88b8e95cf1493a1c176"
+    },
+    "model": {
+      "source_revision": "9e9d19a1767845e986a084924ddb64eb1aa1c49a",
+      "checkpoint_revision": "30788a311699acba7e6393ad9700ea7b7cb9bb2d",
+      "torch": "2.9.1+cpu",
+      "pad_context": true,
+      "context_capacity": 2048,
+      "padding_hours_at_672": 1376,
+      "future_padding": 320,
+      "tta_diff": true,
+      "tta_sign_flip": false,
+      "compile": false,
+      "cuda_graphs": false,
+      "patch_size": 32,
+      "forecast_batch_size": 48,
+      "torch_threads": 2
+    }
+  },
+  "native/2025-26-vienna-5km/all/shard-00/manifest.json": {
+    "cohort": "aab4764efdeb81a17e88afb2ef50835be12ac8ac09f33b2197b04080a3221b8c",
+    "script": "f58ced8e991dc01922cc17be2629271e79cd668e05f62fafed4e49cf2a436003",
+    "scope": "all",
+    "shards": 1,
+    "shard": 0,
+    "starts": 1337,
+    "checkpoint_sha256": {
+      "config.json": "e591152ebc5bd7245b5258cd26a52b57c1f6cfe60d6743111856ab0b12f7425e",
+      "model.safetensors": "17760e4eee4c14e0d8bad8b9d9ce6f5076aaeeb9d956a88b8e95cf1493a1c176"
+    },
+    "model": {
+      "source_revision": "9e9d19a1767845e986a084924ddb64eb1aa1c49a",
+      "checkpoint_revision": "30788a311699acba7e6393ad9700ea7b7cb9bb2d",
+      "torch": "2.9.1+cpu",
+      "pad_context": true,
+      "context_capacity": 2048,
+      "padding_hours_at_672": 1376,
+      "future_padding": 320,
+      "tta_diff": true,
+      "tta_sign_flip": false,
+      "compile": false,
+      "cuda_graphs": false,
+      "patch_size": 32,
+      "forecast_batch_size": 48,
+      "torch_threads": 1
+    }
+  },
+  "discovery/2023-25/shard-00/manifest.json": {
+    "sample": "f8d1b1fc73bef8829ecf29210f89e39a5010bb4954316d6327f79364f9b8f3be",
+    "script": "de80b9db459e5eac1482b7b1f271545f77d0e640685048996db236b4c35bc1f7",
+    "protocol": "32e9fa06e99815b7a1e0681b0119b0b48ce93a9bbea5af64b256eb083984637c",
+    "model": {
+      "source_revision": "9e9d19a1767845e986a084924ddb64eb1aa1c49a",
+      "checkpoint_revision": "30788a311699acba7e6393ad9700ea7b7cb9bb2d",
+      "torch": "2.9.1+cpu",
+      "pad_context": true,
+      "context_capacity": 2048,
+      "padding_hours_at_672": 1376,
+      "future_padding": 320,
+      "tta_diff": true,
+      "tta_sign_flip": false,
+      "compile": false,
+      "cuda_graphs": false,
+      "patch_size": 32,
+      "forecast_batch_size": 4,
+      "torch_threads": 1
+    },
+    "checkpoint_sha256": {
+      "config.json": "e591152ebc5bd7245b5258cd26a52b57c1f6cfe60d6743111856ab0b12f7425e",
+      "model.safetensors": "17760e4eee4c14e0d8bad8b9d9ce6f5076aaeeb9d956a88b8e95cf1493a1c176"
+    },
+    "shard": 0,
+    "shards": 1,
+    "receiver": 63
+  },
+  "confirmation/2022-23/shard-00/manifest.json": {
+    "sample": "3da16cfee7092d8c18363f599a1aa14c0cd526263e97637d1cf570b6580df91e",
+    "script": "bada3c6416872d99096efb3100975f1f1d6902f955dc05f709a8f7a3985a4fc0",
+    "protocol": "282968bbca3e9a43d93551e5c410cafac1748dd4d8eb26187cc70c90eb1a0e40",
+    "model": {
+      "source_revision": "9e9d19a1767845e986a084924ddb64eb1aa1c49a",
+      "checkpoint_revision": "30788a311699acba7e6393ad9700ea7b7cb9bb2d",
+      "torch": "2.9.1+cpu",
+      "pad_context": true,
+      "context_capacity": 2048,
+      "padding_hours_at_672": 1376,
+      "future_padding": 320,
+      "tta_diff": true,
+      "tta_sign_flip": false,
+      "compile": false,
+      "cuda_graphs": false,
+      "patch_size": 32,
+      "forecast_batch_size": 4,
+      "torch_threads": 1
+    },
+    "checkpoint_sha256": {
+      "config.json": "e591152ebc5bd7245b5258cd26a52b57c1f6cfe60d6743111856ab0b12f7425e",
+      "model.safetensors": "17760e4eee4c14e0d8bad8b9d9ce6f5076aaeeb9d956a88b8e95cf1493a1c176"
+    },
+    "shard": 0,
+    "shards": 2,
+    "receiver": 63,
+    "case_batch_size": 6
+  },
+  "confirmation/2022-23/shard-01/manifest.json": {
+    "sample": "3da16cfee7092d8c18363f599a1aa14c0cd526263e97637d1cf570b6580df91e",
+    "script": "bada3c6416872d99096efb3100975f1f1d6902f955dc05f709a8f7a3985a4fc0",
+    "protocol": "282968bbca3e9a43d93551e5c410cafac1748dd4d8eb26187cc70c90eb1a0e40",
+    "model": {
+      "source_revision": "9e9d19a1767845e986a084924ddb64eb1aa1c49a",
+      "checkpoint_revision": "30788a311699acba7e6393ad9700ea7b7cb9bb2d",
+      "torch": "2.9.1+cpu",
+      "pad_context": true,
+      "context_capacity": 2048,
+      "padding_hours_at_672": 1376,
+      "future_padding": 320,
+      "tta_diff": true,
+      "tta_sign_flip": false,
+      "compile": false,
+      "cuda_graphs": false,
+      "patch_size": 32,
+      "forecast_batch_size": 4,
+      "torch_threads": 1
+    },
+    "checkpoint_sha256": {
+      "config.json": "e591152ebc5bd7245b5258cd26a52b57c1f6cfe60d6743111856ab0b12f7425e",
+      "model.safetensors": "17760e4eee4c14e0d8bad8b9d9ce6f5076aaeeb9d956a88b8e95cf1493a1c176"
+    },
+    "shard": 1,
+    "shards": 2,
+    "receiver": 63,
+    "case_batch_size": 6
+  },
+  "confirmation/2025-26/shard-00/manifest.json": {
+    "sample": "1d338fb0f54cb463ee63041b3f6479edeaba79c8efab067a4842935d54252934",
+    "script": "bada3c6416872d99096efb3100975f1f1d6902f955dc05f709a8f7a3985a4fc0",
+    "protocol": "282968bbca3e9a43d93551e5c410cafac1748dd4d8eb26187cc70c90eb1a0e40",
+    "model": {
+      "source_revision": "9e9d19a1767845e986a084924ddb64eb1aa1c49a",
+      "checkpoint_revision": "30788a311699acba7e6393ad9700ea7b7cb9bb2d",
+      "torch": "2.9.1+cpu",
+      "pad_context": true,
+      "context_capacity": 2048,
+      "padding_hours_at_672": 1376,
+      "future_padding": 320,
+      "tta_diff": true,
+      "tta_sign_flip": false,
+      "compile": false,
+      "cuda_graphs": false,
+      "patch_size": 32,
+      "forecast_batch_size": 4,
+      "torch_threads": 1
+    },
+    "checkpoint_sha256": {
+      "config.json": "e591152ebc5bd7245b5258cd26a52b57c1f6cfe60d6743111856ab0b12f7425e",
+      "model.safetensors": "17760e4eee4c14e0d8bad8b9d9ce6f5076aaeeb9d956a88b8e95cf1493a1c176"
+    },
+    "shard": 0,
+    "shards": 2,
+    "receiver": 63,
+    "case_batch_size": 6
+  },
+  "confirmation/2025-26/shard-01/manifest.json": {
+    "sample": "1d338fb0f54cb463ee63041b3f6479edeaba79c8efab067a4842935d54252934",
+    "script": "bada3c6416872d99096efb3100975f1f1d6902f955dc05f709a8f7a3985a4fc0",
+    "protocol": "282968bbca3e9a43d93551e5c410cafac1748dd4d8eb26187cc70c90eb1a0e40",
+    "model": {
+      "source_revision": "9e9d19a1767845e986a084924ddb64eb1aa1c49a",
+      "checkpoint_revision": "30788a311699acba7e6393ad9700ea7b7cb9bb2d",
+      "torch": "2.9.1+cpu",
+      "pad_context": true,
+      "context_capacity": 2048,
+      "padding_hours_at_672": 1376,
+      "future_padding": 320,
+      "tta_diff": true,
+      "tta_sign_flip": false,
+      "compile": false,
+      "cuda_graphs": false,
+      "patch_size": 32,
+      "forecast_batch_size": 4,
+      "torch_threads": 1
+    },
+    "checkpoint_sha256": {
+      "config.json": "e591152ebc5bd7245b5258cd26a52b57c1f6cfe60d6743111856ab0b12f7425e",
+      "model.safetensors": "17760e4eee4c14e0d8bad8b9d9ce6f5076aaeeb9d956a88b8e95cf1493a1c176"
+    },
+    "shard": 1,
+    "shards": 2,
+    "receiver": 63,
+    "case_batch_size": 6
+  }
+}

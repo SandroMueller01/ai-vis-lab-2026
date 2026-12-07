@@ -1,0 +1,69 @@
+{
+  "backgrounds": [
+    "diurnal-0",
+    "diurnal-1",
+    "diurnal-2",
+    "diurnal-3",
+    "INCA-575-2025-10-01T11:00:00+00:00",
+    "INCA-69-2025-12-31T17:00:00+00:00",
+    "INCA-1785-2026-04-01T23:00:00+00:00",
+    "INCA-1773-2026-07-02T05:00:00+00:00"
+  ],
+  "elapsed_evidence_s": [
+    81.64655035100077,
+    48.32137213999886,
+    49.98881373199765,
+    55.33341501999894,
+    58.63894160700511,
+    61.29351996599871,
+    84.19843243200376,
+    60.42809559300076
+  ],
+  "primary": {
+    "route": "Future warning",
+    "paired_examples": 16,
+    "contrast": "Matched \u2212 shifted",
+    "backgrounds": 8,
+    "mean_c": 1.3818345689214766,
+    "low_c": 0.7425037831999362,
+    "high_c": 1.9869497753679752,
+    "leave_one_low_c": 0.9933572523295879,
+    "leave_one_high_c": 1.5752269583089011
+  },
+  "minimum_meaningful_c": 0.25,
+  "within_pair_target_differencing_switches": 0,
+  "original_pilot_16_example_lead24_c": -0.6355724334716797,
+  "slot_sweep": {
+    "sweep_backgrounds": [
+      "diurnal",
+      "INCA background"
+    ],
+    "sweep_exact_lags": [
+      1,
+      96
+    ],
+    "largest_abs_q50_c": 0.2873210906982422,
+    "sweep_before_target_cooling_lags": [
+      1,
+      12
+    ],
+    "sweep_full_leads": [
+      1,
+      24
+    ]
+  },
+  "mean_controls_q50_c": {
+    "observed target drop": -6.409181118011475,
+    "continuous future cue": -5.9813995361328125
+  },
+  "checks": {
+    "verification-0": {
+      "batched_max_abs_quantile_c": 0.0013036727905273438,
+      "hook_max_abs_quantile_c": 0.0
+    },
+    "verification-4": {
+      "batched_max_abs_quantile_c": 0.001842498779296875,
+      "hook_max_abs_quantile_c": 0.0
+    }
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "baseline": {
+    "2022-23": {
+      "starts": {
+        "quiet": {
+          "eligible": 47665,
+          "scored": 47665
+        },
+        "front": {
+          "eligible": 5190,
+          "scored": 5190
+        }
+      },
+      "cohort_sha256": "77dad9305609daa674b94957d9a5f2633f7fc2bfe1dcf0e6ae35c0f4599dce40"
+    },
+    "2025-26": {
+      "starts": {
+        "quiet": {
+          "eligible": 37348,
+          "scored": 37348
+        },
+        "front": {
+          "eligible": 4099,
+          "scored": 4099
+        }
+      },
+      "cohort_sha256": "675a01fac910445c6a50578b3d67781163f506d6e5e4ef1e38b19302289aef21"
+    }
+  },
+  "confirmation": {
+    "2022-23": {
+      "starts": 192,
+      "shards": 2,
+      "forecast_counts_by_arm": {
+        "native": 192,
+        "past_observed": 148,
+        "past_observed_native_scale": 148,
+        "past_shifted": 148,
+        "past_shifted_native_scale": 148,
+        "pulse_blocked_observed": 135,
+        "pulse_blocked_shifted": 135,
+        "pulse_center_observed": 135,
+        "pulse_center_shifted": 135,
+        "pulse_early_observed": 135,
+        "pulse_early_shifted": 135,
+        "pulse_fitted_observed": 135,
+        "pulse_fitted_shifted": 135,
+        "pulse_issuance_observed": 135,
+        "pulse_issuance_shifted": 135,
+        "pulse_late_observed": 135,
+        "pulse_late_shifted": 135,
+        "pulse_recovery": 135,
+        "pulse_removal": 135
+      },
+      "native_comparisons": 192,
+      "batch_vs_census_q50_max_c": 0.0076045989990234375,
+      "batch_vs_census_q50_rms_c": 0.00121823709923774,
+      "native_class_changes_vs_census": 0,
+      "onset_changes_vs_census": 0,
+      "max_reverse_block_q50_gap_c": 0.0,
+      "max_prefix_restore_q50_gap_c": 0.0032215118408203125,
+      "max_prefix_removal_q50_gap_c": 0.0032176971435546875
+    },
+    "2025-26": {
+      "starts": 192,
+      "shards": 2,
+      "forecast_counts_by_arm": {
+        "native": 192,
+        "past_observed": 149,
+        "past_observed_native_scale": 149,
+        "past_shifted": 149,
+        "past_shifted_native_scale": 149,
+        "pulse_blocked_observed": 136,
+        "pulse_blocked_shifted": 136,
+        "pulse_center_observed": 136,
+        "pulse_center_shifted": 136,
+        "pulse_early_observed": 136,
+        "pulse_early_shifted": 136,
+        "pulse_fitted_observed": 136,
+        "pulse_fitted_shifted": 136,
+        "pulse_issuance_observed": 136,
+        "pulse_issuance_shifted": 136,
+        "pulse_late_observed": 136,
+        "pulse_late_shifted": 136,
+        "pulse_recovery": 136,
+        "pulse_removal": 136
+      },
+      "native_comparisons": 192,
+      "batch_vs_census_q50_max_c": 0.0054149627685546875,
+      "batch_vs_census_q50_rms_c": 0.0009210448479279876,
+      "native_class_changes_vs_census": 0,
+      "onset_changes_vs_census": 0,
+      "max_reverse_block_q50_gap_c": 5.7220458984375e-06,
+      "max_prefix_restore_q50_gap_c": 0.0034503936767578125,
+      "max_prefix_removal_q50_gap_c": 0.00402069091796875
+    }
+  }
+}

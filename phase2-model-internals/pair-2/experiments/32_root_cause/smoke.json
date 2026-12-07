@@ -1,0 +1,454 @@
+{
+  "pilot_manifest_id": "ed344f6c2f340f1c416591da5246be5204f6c6e1e8243ef657ca96843f507cfe",
+  "source_revision": "9e9d19a1767845e986a084924ddb64eb1aa1c49a",
+  "checkpoint_revision": "30788a311699acba7e6393ad9700ea7b7cb9bb2d",
+  "torch": "2.9.1+cpu",
+  "pad_context": true,
+  "context_capacity": 2048,
+  "padding_hours_at_672": 1376,
+  "future_padding": 320,
+  "tta_diff": true,
+  "tta_sign_flip": false,
+  "compile": false,
+  "cuda_graphs": false,
+  "patch_size": 32,
+  "forecast_batch_size": 32,
+  "torch_threads": 2,
+  "platform": "Linux-7.3.6-1-cachyos-x86_64-with-glibc2.44",
+  "command": [
+    "phase2-model-internals/pair-2/run_32_hour_root_cause.py",
+    "smoke"
+  ],
+  "checks": [
+    {
+      "case_id": "340_8145",
+      "length": 672,
+      "pad_context": true,
+      "diff": false,
+      "parity_max_abs_c": 0.0,
+      "native_replay_max_abs_c": 8.20159912109375e-05,
+      "max_raw_gradient": 1.38916015625,
+      "max_non_token_gradient_by_lead": [
+        0.004259750247001648,
+        0.0016967863775789738,
+        0.0018290947191417217
+      ],
+      "max_gradient_reconstruction_error_by_lead": [
+        2.9802322387695312e-08,
+        5.960464477539063e-08,
+        5.960464477539063e-08
+      ],
+      "forecast_receiver_plus_1": 63,
+      "forecast_receiver_plus_33": 64,
+      "approx_seconds_per_probe_forward": 0.08162730300000476,
+      "seconds": 1.7455320460012445
+    },
+    {
+      "case_id": "1818_7182",
+      "length": 672,
+      "pad_context": true,
+      "diff": false,
+      "parity_max_abs_c": 0.0,
+      "native_replay_max_abs_c": 1.9073486328125e-06,
+      "max_raw_gradient": 1.3220263719558716,
+      "max_non_token_gradient_by_lead": [
+        0.0015515259001404047,
+        0.003209591843187809,
+        0.006663264706730843
+      ],
+      "max_gradient_reconstruction_error_by_lead": [
+        1.1920928955078125e-07,
+        1.4901161193847656e-08,
+        7.450580596923828e-09
+      ],
+      "forecast_receiver_plus_1": 63,
+      "forecast_receiver_plus_33": 64,
+      "approx_seconds_per_probe_forward": 0.08331201700002566,
+      "seconds": 1.8942862969997805
+    },
+    {
+      "case_id": "1206_6559",
+      "length": 672,
+      "pad_context": true,
+      "diff": false,
+      "parity_max_abs_c": 0.0,
+      "native_replay_max_abs_c": 3.814697265625e-06,
+      "max_raw_gradient": 1.204068899154663,
+      "max_non_token_gradient_by_lead": [
+        0.004371283110231161,
+        0.003906994126737118,
+        0.006177973467856646
+      ],
+      "max_gradient_reconstruction_error_by_lead": [
+        1.4901161193847656e-08,
+        5.960464477539063e-08,
+        5.960464477539063e-08
+      ],
+      "forecast_receiver_plus_1": 63,
+      "forecast_receiver_plus_33": 64,
+      "approx_seconds_per_probe_forward": 0.09075552437502665,
+      "seconds": 2.1090227760014386
+    },
+    {
+      "case_id": "1472_6724",
+      "length": 672,
+      "pad_context": true,
+      "diff": false,
+      "parity_max_abs_c": 0.0,
+      "native_replay_max_abs_c": 4.9591064453125e-05,
+      "max_raw_gradient": 1.3543701171875,
+      "max_non_token_gradient_by_lead": [
+        0.0018173155840486288,
+        0.0017311422852799296,
+        0.00482935132458806
+      ],
+      "max_gradient_reconstruction_error_by_lead": [
+        1.1920928955078125e-07,
+        1.4901161193847656e-08,
+        2.9802322387695312e-08
+      ],
+      "forecast_receiver_plus_1": 63,
+      "forecast_receiver_plus_33": 64,
+      "approx_seconds_per_probe_forward": 0.08196735225010343,
+      "seconds": 2.070177685998715
+    },
+    {
+      "case_id": "880_945",
+      "length": 672,
+      "pad_context": true,
+      "diff": false,
+      "parity_max_abs_c": 0.0,
+      "native_replay_max_abs_c": 7.867813110351562e-06,
+      "max_raw_gradient": 1.4072993993759155,
+      "max_non_token_gradient_by_lead": [
+        0.005463720764964819,
+        0.005613380577415228,
+        0.0048950291238725185
+      ],
+      "max_gradient_reconstruction_error_by_lead": [
+        1.1920928955078125e-07,
+        1.1920928955078125e-07,
+        1.4901161193847656e-08
+      ],
+      "forecast_receiver_plus_1": 63,
+      "forecast_receiver_plus_33": 64,
+      "approx_seconds_per_probe_forward": 0.0974192314999982,
+      "seconds": 2.24770205599998
+    },
+    {
+      "case_id": "1742_8616",
+      "length": 672,
+      "pad_context": true,
+      "diff": false,
+      "parity_max_abs_c": 0.0,
+      "native_replay_max_abs_c": 5.1021575927734375e-05,
+      "max_raw_gradient": 1.3093090057373047,
+      "max_non_token_gradient_by_lead": [
+        0.00687183765694499,
+        0.0064063603058457375,
+        0.005208759568631649
+      ],
+      "max_gradient_reconstruction_error_by_lead": [
+        7.450580596923828e-09,
+        2.9802322387695312e-08,
+        1.4901161193847656e-08
+      ],
+      "forecast_receiver_plus_1": 63,
+      "forecast_receiver_plus_33": 64,
+      "approx_seconds_per_probe_forward": 0.09919503374999294,
+      "seconds": 2.262054103999617
+    },
+    {
+      "case_id": "1812_8135",
+      "length": 672,
+      "pad_context": true,
+      "diff": false,
+      "parity_max_abs_c": 0.0,
+      "native_replay_max_abs_c": 3.814697265625e-06,
+      "max_raw_gradient": 1.1770060062408447,
+      "max_non_token_gradient_by_lead": [
+        0.0015054595423862338,
+        0.002223116112872958,
+        0.0018777570221573114
+      ],
+      "max_gradient_reconstruction_error_by_lead": [
+        1.4901161193847656e-08,
+        1.4901161193847656e-08,
+        2.9802322387695312e-08
+      ],
+      "forecast_receiver_plus_1": 63,
+      "forecast_receiver_plus_33": 64,
+      "approx_seconds_per_probe_forward": 0.10387493362486566,
+      "seconds": 2.1964338369998586
+    },
+    {
+      "case_id": "8_5880",
+      "length": 672,
+      "pad_context": true,
+      "diff": false,
+      "parity_max_abs_c": 0.0,
+      "native_replay_max_abs_c": 3.814697265625e-06,
+      "max_raw_gradient": 0.8705896735191345,
+      "max_non_token_gradient_by_lead": [
+        0.002223455347120762,
+        0.0015715659828856587,
+        0.004656561650335789
+      ],
+      "max_gradient_reconstruction_error_by_lead": [
+        1.4901161193847656e-08,
+        7.450580596923828e-09,
+        7.450580596923828e-09
+      ],
+      "forecast_receiver_plus_1": 63,
+      "forecast_receiver_plus_33": 64,
+      "approx_seconds_per_probe_forward": 0.09001746412513967,
+      "seconds": 2.0185186879989487
+    },
+    {
+      "case_id": "stationary_0_1",
+      "block": "synthetic_0",
+      "cohort": "stationary",
+      "phase_hour": 20.230517158562623,
+      "cadence_hours": 1.0,
+      "length": 672,
+      "pad_context": true,
+      "diff": false,
+      "parity_max_abs_c": 0.0,
+      "native_replay_max_abs_c": 9.5367431640625e-07,
+      "max_raw_gradient": 0.27118009328842163,
+      "max_non_token_gradient_by_lead": [
+        0.004270353354513645,
+        0.0016582485986873507,
+        0.003926416859030724
+      ],
+      "max_gradient_reconstruction_error_by_lead": [
+        3.725290298461914e-09,
+        1.4901161193847656e-08,
+        7.450580596923828e-09
+      ],
+      "forecast_receiver_plus_1": 63,
+      "forecast_receiver_plus_33": 64,
+      "approx_seconds_per_probe_forward": 0.09527533975006008,
+      "seconds": 2.1256656120003754
+    },
+    {
+      "case_id": "daily_0_1",
+      "block": "synthetic_0",
+      "cohort": "daily",
+      "phase_hour": 20.230517158562623,
+      "cadence_hours": 1.0,
+      "length": 672,
+      "pad_context": true,
+      "diff": false,
+      "parity_max_abs_c": 0.0,
+      "native_replay_max_abs_c": 1.33514404296875e-05,
+      "max_raw_gradient": 0.6184253096580505,
+      "max_non_token_gradient_by_lead": [
+        0.0038184928707778454,
+        0.004461828153580427,
+        0.004184887278825045
+      ],
+      "max_gradient_reconstruction_error_by_lead": [
+        5.960464477539063e-08,
+        2.9802322387695312e-08,
+        1.4901161193847656e-08
+      ],
+      "forecast_receiver_plus_1": 63,
+      "forecast_receiver_plus_33": 64,
+      "approx_seconds_per_probe_forward": 0.09066557312507939,
+      "seconds": 2.009758199999851
+    },
+    {
+      "case_id": "cooling_0_1",
+      "block": "synthetic_0",
+      "cohort": "cooling",
+      "phase_hour": 20.230517158562623,
+      "cadence_hours": 1.0,
+      "length": 672,
+      "pad_context": true,
+      "diff": false,
+      "parity_max_abs_c": 0.0,
+      "native_replay_max_abs_c": 2.86102294921875e-06,
+      "max_raw_gradient": 0.3650077283382416,
+      "max_non_token_gradient_by_lead": [
+        0.006397945806384087,
+        0.0017082670237869024,
+        0.005971183069050312
+      ],
+      "max_gradient_reconstruction_error_by_lead": [
+        2.9802322387695312e-08,
+        1.4901161193847656e-08,
+        3.725290298461914e-09
+      ],
+      "forecast_receiver_plus_1": 63,
+      "forecast_receiver_plus_33": 64,
+      "approx_seconds_per_probe_forward": 0.08873462824999478,
+      "seconds": 2.137619408000319
+    },
+    {
+      "case_id": "warming_0_1",
+      "block": "synthetic_0",
+      "cohort": "warming",
+      "phase_hour": 20.230517158562623,
+      "cadence_hours": 1.0,
+      "length": 672,
+      "pad_context": true,
+      "diff": false,
+      "parity_max_abs_c": 0.0,
+      "native_replay_max_abs_c": 4.76837158203125e-06,
+      "max_raw_gradient": 0.5098183155059814,
+      "max_non_token_gradient_by_lead": [
+        0.007298396900296211,
+        0.0017939198296517134,
+        0.006855669431388378
+      ],
+      "max_gradient_reconstruction_error_by_lead": [
+        5.960464477539063e-08,
+        2.9802322387695312e-08,
+        3.725290298461914e-09
+      ],
+      "forecast_receiver_plus_1": 63,
+      "forecast_receiver_plus_33": 64,
+      "approx_seconds_per_probe_forward": 0.09989277599993329,
+      "seconds": 1.8799703029999364
+    },
+    {
+      "case_id": "trend",
+      "length": 672,
+      "pad_context": true,
+      "diff": true,
+      "parity_max_abs_c": 0.0,
+      "native_replay_max_abs_c": 0.0,
+      "max_raw_gradient": 6.631588459014893,
+      "max_non_token_gradient_by_lead": [
+        1.0014904737472534,
+        1.0357705354690552,
+        1.0491845607757568
+      ],
+      "max_gradient_reconstruction_error_by_lead": [
+        2.2351741790771484e-08,
+        2.384185791015625e-07,
+        2.384185791015625e-07
+      ],
+      "forecast_receiver_plus_1": 63,
+      "forecast_receiver_plus_33": 64,
+      "approx_seconds_per_probe_forward": 0.08792512762511251,
+      "seconds": 2.1245867340003315
+    },
+    {
+      "case_id": "340_8145",
+      "length": 672,
+      "pad_context": false,
+      "diff": false,
+      "parity_max_abs_c": 0.0,
+      "native_replay_max_abs_c": 1.9073486328125e-06,
+      "max_raw_gradient": 1.3828884363174438,
+      "max_non_token_gradient_by_lead": [
+        0.0042498474940657616,
+        0.0017558045219630003,
+        0.001801823964342475
+      ],
+      "max_gradient_reconstruction_error_by_lead": [
+        1.1920928955078125e-07,
+        1.4901161193847656e-08,
+        5.960464477539063e-08
+      ],
+      "forecast_receiver_plus_1": 21,
+      "forecast_receiver_plus_33": 22,
+      "approx_seconds_per_probe_forward": 0.0446414719999666,
+      "seconds": 0.9992252539996116
+    },
+    {
+      "case_id": "340_8145",
+      "length": 673,
+      "pad_context": true,
+      "diff": false,
+      "parity_max_abs_c": 0.0,
+      "native_replay_max_abs_c": 1.239776611328125e-05,
+      "max_raw_gradient": 1.3835786581039429,
+      "max_non_token_gradient_by_lead": [
+        0.00427356967702508,
+        0.001586643629707396,
+        0.0018882087897509336
+      ],
+      "max_gradient_reconstruction_error_by_lead": [
+        2.9802322387695312e-08,
+        5.960464477539063e-08,
+        1.4901161193847656e-08
+      ],
+      "forecast_receiver_plus_1": 63,
+      "forecast_receiver_plus_33": 64,
+      "approx_seconds_per_probe_forward": 0.08488864174978517,
+      "seconds": 2.081557477999013
+    },
+    {
+      "case_id": "340_8145",
+      "length": 673,
+      "pad_context": false,
+      "diff": false,
+      "parity_max_abs_c": 0.0,
+      "native_replay_max_abs_c": 1.9073486328125e-06,
+      "max_raw_gradient": 1.3822834491729736,
+      "max_non_token_gradient_by_lead": [
+        0.004231785889714956,
+        0.00182763219345361,
+        0.001724825007840991
+      ],
+      "max_gradient_reconstruction_error_by_lead": [
+        1.862645149230957e-09,
+        5.960464477539063e-08,
+        7.450580596923828e-09
+      ],
+      "forecast_receiver_plus_1": 21,
+      "forecast_receiver_plus_33": 22,
+      "approx_seconds_per_probe_forward": 0.0438457023749379,
+      "seconds": 1.1988455650007381
+    },
+    {
+      "case_id": "340_8145",
+      "length": 1680,
+      "pad_context": true,
+      "diff": false,
+      "parity_max_abs_c": 0.0,
+      "native_replay_max_abs_c": 4.100799560546875e-05,
+      "max_raw_gradient": 1.4134374856948853,
+      "max_non_token_gradient_by_lead": [
+        0.0013861700426787138,
+        0.0006056574056856334,
+        0.0007488166447728872
+      ],
+      "max_gradient_reconstruction_error_by_lead": [
+        1.862645149230957e-09,
+        1.4901161193847656e-08,
+        5.960464477539063e-08
+      ],
+      "forecast_receiver_plus_1": 63,
+      "forecast_receiver_plus_33": 64,
+      "approx_seconds_per_probe_forward": 0.08169235337504688,
+      "seconds": 2.053000455000074
+    },
+    {
+      "case_id": "340_8145",
+      "length": 1680,
+      "pad_context": false,
+      "diff": false,
+      "parity_max_abs_c": 0.0,
+      "native_replay_max_abs_c": 1.9073486328125e-06,
+      "max_raw_gradient": 1.4010956287384033,
+      "max_non_token_gradient_by_lead": [
+        0.0013983570970594883,
+        0.0007269348716363311,
+        0.0008717296877875924
+      ],
+      "max_gradient_reconstruction_error_by_lead": [
+        1.862645149230957e-09,
+        2.9802322387695312e-08,
+        1.4901161193847656e-08
+      ],
+      "forecast_receiver_plus_1": 53,
+      "forecast_receiver_plus_33": 54,
+      "approx_seconds_per_probe_forward": 0.0674203238750124,
+      "seconds": 1.6520892690004985
+    }
+  ]
+}

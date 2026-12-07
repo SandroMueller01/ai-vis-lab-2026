@@ -1,0 +1,3 @@
+cohort,starts,differenced_originals,cases_with_branch_switch,native_forecast_rows,original_pre_sort_crossing_rate,end_pre_sort_crossing_rate,interior_pre_sort_crossing_rate,differencing_switch_rate
+ordinary,300,0,0,19592,0.0,0.0,0.0,0.0
+pre_front,300,0,0,16280,0.0,0.0,0.0,0.0

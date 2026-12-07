@@ -1,0 +1,5 @@
+rank,history_h,arm,differenced,mae_c,signed_at_drop_c,drop_width_c,context_coverage,covariate_rows,covariate_coverage,phase1_mae_c,phase1_signed_at_drop_c,system,split,upwind_cooling_observed
+2,2048,upwind_cooling,False,2.8769047,6.2318544,6.696663,1.0,3,1.0,,,2026-09-09 20:00:00+00:00,confirmation,True
+2,2048,lag_21h,False,2.8850117,6.340728,7.0276165,1.0,3,1.0,,,2026-09-09 20:00:00+00:00,confirmation,True
+7,2048,upwind_cooling,False,5.1844063,9.128916,7.494879,1.0,3,1.0,,,2026-09-16 23:00:00+00:00,confirmation,True
+7,2048,lag_21h,False,5.3338075,9.443748,7.4195766,1.0,3,1.0,,,2026-09-16 23:00:00+00:00,confirmation,True

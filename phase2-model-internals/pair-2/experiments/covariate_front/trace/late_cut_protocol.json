@@ -1,0 +1,87 @@
+{
+  "discovery_case": "1206_4211",
+  "layer": 9,
+  "receiver": 63,
+  "ranking": "mean within-family absolute cooling projection rank at the receiver",
+  "projection_c_at_receiver": {
+    "0": {
+      "pressure": 0.0004653647483792156,
+      "upstream": 0.00010746480984380469,
+      "past_warning": 0.003978186286985874,
+      "future_warning": 7.797068974468857e-06
+    },
+    "1": {
+      "pressure": 0.0008909942116588354,
+      "upstream": 6.575706356670707e-05,
+      "past_warning": 0.0012697565834969282,
+      "future_warning": 0.0010268164332956076
+    },
+    "2": {
+      "pressure": 0.0016642904374748468,
+      "upstream": 0.0006787434685975313,
+      "past_warning": 0.002824843628332019,
+      "future_warning": 0.00038793805288150907
+    },
+    "3": {
+      "pressure": 0.007887088693678379,
+      "upstream": 0.0014541347045451403,
+      "past_warning": 0.007422540336847305,
+      "future_warning": 0.0016956690233200788
+    },
+    "4": {
+      "pressure": 0.008576368913054466,
+      "upstream": 0.004405002109706402,
+      "past_warning": 0.0033484280575066805,
+      "future_warning": 0.02655213698744774
+    },
+    "5": {
+      "pressure": 0.005790566094219685,
+      "upstream": 0.002754388377070427,
+      "past_warning": 0.004058829974383116,
+      "future_warning": 0.004811092279851437
+    },
+    "6": {
+      "pressure": 0.00034899055026471615,
+      "upstream": 0.007767942268401384,
+      "past_warning": 0.0007670145714655519,
+      "future_warning": 0.002250904217362404
+    },
+    "7": {
+      "pressure": 0.0010948064737021923,
+      "upstream": 0.0009576547308824956,
+      "past_warning": 0.00860262755304575,
+      "future_warning": 0.00724207516759634
+    },
+    "8": {
+      "pressure": 0.012130643241107464,
+      "upstream": 0.0024547618813812733,
+      "past_warning": 0.006509044673293829,
+      "future_warning": 0.012799190357327461
+    },
+    "9": {
+      "pressure": 0.0314246267080307,
+      "upstream": 0.006623367313295603,
+      "past_warning": 0.002897690050303936,
+      "future_warning": 0.11574836820363998
+    },
+    "10": {
+      "pressure": 0.0026138820685446262,
+      "upstream": 3.973441198468208e-05,
+      "past_warning": 0.002952899318188429,
+      "future_warning": 0.005173328798264265
+    },
+    "11": {
+      "pressure": 4.150410677539185e-05,
+      "upstream": 1.4263241610024124e-06,
+      "past_warning": 7.294971510418691e-06,
+      "future_warning": 4.2948537156917155e-05
+    }
+  },
+  "primary_contrast": "cue versus sham; target receiver receives the matched donor difference in covariate values only",
+  "sham": "same projected contribution moved two tokens earlier",
+  "minimum_effect_c": 0.2,
+  "synthetic_replays": [
+    "evidence-0",
+    "evidence-4"
+  ]
+}

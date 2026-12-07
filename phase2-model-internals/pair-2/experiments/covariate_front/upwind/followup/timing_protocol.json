@@ -1,0 +1,19 @@
+{
+  "discovery_manifest": "6b62bf155ad7be51f6fe4a2202c8c572c2627b45543566dd767436532b69a67f",
+  "code_sha256": {
+    "covariate_front_upwind_timing.py": "993fa7bec4044822bafb8662fdf1b46701e51fd0b9c2c9b9a5653548dc4799d6",
+    "covariate_front_upwind_transport.py": "deff59dd1ee2ce4f08b044adc6be92097fe9728c8c81fd52c33f2c8c4e11e859",
+    "covariate_front_upwind_route.py": "5d87b1d451b234c30535041521a57b915986f659ecf9f326c6c47fac235308c7",
+    "covariate_front_upwind_cases.py": "5d7c350a6ef21da7f4b7d475cbb9d40c6656d46d3beefae0fc7c18080786c8fd"
+  },
+  "checkpoint": {
+    "config.json": "e591152ebc5bd7245b5258cd26a52b57c1f6cfe60d6743111856ab0b12f7425e",
+    "model.safetensors": "17760e4eee4c14e0d8bad8b9d9ce6f5076aaeeb9d956a88b8e95cf1493a1c176"
+  },
+  "archive": "GeoSphere INCA, 15 km, June 2022 through August 2023; all 672-hour histories in archive",
+  "primary_issuance_test": "plane-timed aligned observed pulse versus shifted-day pulse, all eligible front systems, one median-cue-amplitude case per system, including abstentions. Primary forecast uses native q50 plus the known-row increment relative to the same layout without a pulse.",
+  "primary_diagnostic": "oracle-clock aligned observed pulse versus the same samples of the same pulse positioned six hours earlier or later; onset used only for this diagnostic",
+  "minimum_cooling_c": 0.2,
+  "controls": "paired same history, fixed scaling, local-only and target-only, plus non-front case for matched systems when available",
+  "criterion": "positive cooling interval and leave-one-system-out, improved post-onset MAE and lower post-onset q50; absolute pre-window change smaller than post; compare local-only and non-front contrasts"
+}

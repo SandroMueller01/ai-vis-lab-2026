@@ -1,0 +1,16 @@
+{
+  "source_revision": "9e9d19a1767845e986a084924ddb64eb1aa1c49a",
+  "checkpoint_revision": "30788a311699acba7e6393ad9700ea7b7cb9bb2d",
+  "torch": "2.9.1+cpu",
+  "pad_context": true,
+  "context_capacity": 2048,
+  "padding_hours_at_672": 1376,
+  "future_padding": 320,
+  "tta_diff": true,
+  "tta_sign_flip": false,
+  "compile": false,
+  "cuda_graphs": false,
+  "patch_size": 32,
+  "forecast_batch_size": 33,
+  "torch_threads": 4
+}

@@ -1,0 +1,42 @@
+{
+  "endpoint": "https://dataset.api.hub.geosphere.at/v1/timeseries/historical/inca-v1-1h-1km",
+  "fields": [
+    "T2M",
+    "P0",
+    "RR"
+  ],
+  "first_hour_utc": "2023-09-01T00:00:00+00:00",
+  "stop_hour_exclusive_utc": "2025-09-01T00:00:00+00:00",
+  "source_points_sha256": "0402a76e79f1525deff8e1b797958b0ee27a797a7ef09f630fc695e346757c86",
+  "points": 378,
+  "hours_per_point": 17544,
+  "prep_environment": {
+    "python": "3.14.10",
+    "numpy": "2.5.4",
+    "pandas": "3.1.0",
+    "pyarrow": "26.0.0"
+  },
+  "raw_csv_sha256": {
+    "inca_pts_0002_0172.csv": "0f88ea4ddb825eb2c03b90bd30bf3a61a89c6e6463c18f0f9fd3a3e3cf09be91",
+    "inca_pts_0175_0340.csv": "44345f735ad496ecdcf3d0f998fab6064d8e07e13822aafedd089c6b471de566",
+    "inca_pts_0343_0544.csv": "fcce8869c6ba1a63f3ac7004cc8657251c0d33907bcdac8ad74ed5e95c938377",
+    "inca_pts_0546_0596.csv": "a7b67090ee60f10d72827d8bc9d4438c067cbad6d92ba372e51522a7c3a2f79d",
+    "inca_pts_0599_0850.csv": "b2eff63cdcdde5e9c523d633e61f942265794680a3571d7b071a11a598d1a913",
+    "inca_pts_0853_0904.csv": "e67349ce51692cd08fa662f4a04e9150580120a1e2d5e4cee9a63c2e19db05fe",
+    "inca_pts_0907_1167.csv": "534313aab6dd93b893cf86ab3b862946992175811a226de446554a8ffecaf332",
+    "inca_pts_1170_1221.csv": "8263df027900b5e2fe494602f6ebc99e339f1a0636cb2d0d94a4be04af74c9ac",
+    "inca_pts_1224_1478.csv": "d8ac863481cdaff03fb2b7940cb0519733df561ab4c72c4ce9019cfc126e67b3",
+    "inca_pts_1481_1532.csv": "9800ff4f62cbf8bee9bda5d49c34e5091511aa049e884b6d8f2983a0c65c86d4",
+    "inca_pts_1535_1770.csv": "237c7435b427d103651c9932d29dc89e40ccebf0c4667746c912a187279068d2",
+    "inca_pts_1773_1961.csv": "1c12f610affa46973f3691b210cfead7ca0412354d1f2053e4884f0839b3bcbb",
+    "inca_pts_1964_2128.csv": "ffac6abce3f957eb4ae80edeb806a9cb4c8b07f140f4b5a1b7707bd13d125d9c",
+    "inca_pts_2131_2182.csv": "4734e4f0db7c2a2127bd24a173911d9044cfe07cdc3d87622e259ac5ed7372c4",
+    "inca_pts_2185_2357.csv": "834b8e2f840549c1a3ff1df658381fdab6c751ee33a9778cccffdcb115aa2ff3",
+    "inca_pts_2360_2536.csv": "ec7ade8f627be2d851c320d587f329983caab1bcfd04caefc1456f2df00040c3",
+    "inca_pts_2539_2716.csv": "8bf38ffeb3a09b5cb794b16bfdc83548b0f0b7b68e38606bd6b70eb4be482354",
+    "inca_pts_2719_2883.csv": "bf5c0485331307e77a0d32529cba221050facc88e1d2a27421b3e0897e148dfa",
+    "inca_pts_2886_3040.csv": "abd37fe524639ec5794fc41e5f0afc25828b0c7e1908cbf10f6fc21b426affc3",
+    "inca_pts_3043_3189.csv": "275e98889af3ecad65d78fbe733297b49423c744d70ee79bb4913125f0938852",
+    "inca_pts_3192_3347.csv": "9c3b7c29161e2ee368ad8f1f35dfd7fc7d3bcdcb1f91fb9e0647d1e6f9e2ca77"
+  }
+}

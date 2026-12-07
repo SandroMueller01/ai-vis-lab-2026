@@ -1,0 +1,63 @@
+{
+  "manifest_sha256": "8f51feef50599416d0cd0e4e7864f0668ca9f6f48b0351821df85a80ca10876c",
+  "weather_input_sha256": {
+    "grid_long.parquet": "7c0475f4f8d963db8dd5891f5e800e4b616bbc9731734fe83dea49671c11ce8c",
+    "points_with_labels.csv": "0402a76e79f1525deff8e1b797958b0ee27a797a7ef09f630fc695e346757c86",
+    "events.parquet": "26d1dfb20abb0435823318f2b5a4e97c4f7989cd5b9e823cb03e9d4f0046d674",
+    "fronts.csv": "8c2f3cefabaecefa7209ba1c3b95cc7e5b5b24a6f8c00f17d115fb2d843ce259"
+  },
+  "case_source": "Regenerated in legacy order from the Phase I notebooks, INCA grid, events.parquet and fronts.csv",
+  "original_saved_forecasts": "Exp 3 and Exp 4 NPZ archives absent locally; saved aggregate notebook outputs available",
+  "replay_cases": 450,
+  "drop_capture_eligible": 269,
+  "replay_systems": 15,
+  "front_cases_with_last_three_observed_hours_complete": {
+    "T2M": 450,
+    "P0": 450
+  },
+  "confirmation_first_utc_calendar_block": "2026-08-17T00:00:00+00:00",
+  "max_exact_history_overlap_across_splits_hours": 465,
+  "cross_split_overlapping_context_pairs": 8517,
+  "cross_split_same_station_overlap_pairs": 17,
+  "preceding_context_hours": 1680,
+  "forecast_leads": "+1 to +24",
+  "clock": "o is lead +1, last observation at o-1, local onset at o+6 in the legacy replay",
+  "comparison_floor_abs_c": 0.25,
+  "primary_cooling_score": "mean leads 1\u20136 minus mean leads 7\u201313, same onset-relative target windows when forecastable",
+  "primary_forecast_contrasts": [
+    "D vs A",
+    "F vs F_off",
+    "U vs U_shift"
+  ],
+  "additional_forecast_contrast": "P vs A with one physical-unit pressure row",
+  "probe_scope": "Matched retrospective sample. Brier and magnitude MAE compare encodings on the same holdout.",
+  "primary_probe_contrasts": [
+    "pressure tendency",
+    "upstream with coverage",
+    "12-hour oracle",
+    "versus local baseline"
+  ],
+  "matched_forecast_subset": "Up to six eligible rows per system, alternating early-upstream strata where available",
+  "intervals": "95% percentile bootstrap over weather systems or UTC weeks, with leave-one-cluster-out bounds",
+  "inference_scope": "The cue-isolated controls use the frozen matched subset. Subgroup/lead scans are exploratory.",
+  "near_far_geometric_coverage_km": [
+    [
+      40,
+      120
+    ],
+    [
+      120,
+      240
+    ]
+  ],
+  "early_upstream_definition": "At least one available raw NW-ring mean <= -2 C over 3 h in the last six past hours",
+  "hard_negative_definition": "At least 3 hPa fall over prior 12 h, <2 C local drop from pseudo-onset to +6 h, outside a labelled system",
+  "stable_definition": "Within 2 C across 24 h, <2 C local drop from pseudo-onset to +6 h, outside a labelled system",
+  "ordinary_definition": "Forecast outside \u00b136 h of an accepted system with complete raw forecast truth",
+  "matching": "Same point, season, first forecast UTC hour and discovery/confirmation partition. No control start reused.",
+  "typical_case_id": "1785_7961",
+  "typical_case_rule": "Eligible with two rings and closest realized drop to eligible median, tie by case ID",
+  "opposing_case_id": "1481_8597",
+  "opposing_case_rule": "Eligible without observed upstream cooling and the strongest antecedent pressure rise, tie by case ID",
+  "seed": 2607
+}

@@ -1,0 +1,60 @@
+{
+  "2731_5527": {
+    "parity_max_abs_c": 0.0,
+    "batch_parity_max_abs_c": 0.0,
+    "unpadded_singleton_vs_working_batch_max_abs_c": 0.008680343627929688,
+    "zero_edit_max_abs_c": 0.0,
+    "embedding_clean_parity_max_abs_c": 0.0,
+    "applied_errors_c": [
+      -0.5,
+      0.5,
+      0.0
+    ],
+    "last_input_to_first_target_checked": true,
+    "target_hours_leads_1_24_32_33_64": [
+      "2026-05-19T07",
+      "2026-05-20T06",
+      "2026-05-20T14",
+      "2026-05-20T15",
+      "2026-05-21T22"
+    ],
+    "output_receiver_at_leads_1_32_33": [
+      63,
+      63,
+      64
+    ],
+    "source_token_at_lags_33_34": [
+      62,
+      62
+    ]
+  },
+  "1197_8235": {
+    "parity_max_abs_c": 0.0,
+    "batch_parity_max_abs_c": 0.0,
+    "unpadded_singleton_vs_working_batch_max_abs_c": 0.00688934326171875,
+    "zero_edit_max_abs_c": 0.0,
+    "embedding_clean_parity_max_abs_c": 0.0,
+    "applied_errors_c": [
+      -0.5,
+      0.5,
+      0.0
+    ],
+    "last_input_to_first_target_checked": true,
+    "target_hours_leads_1_24_32_33_64": [
+      "2026-09-09T03",
+      "2026-09-10T02",
+      "2026-09-10T10",
+      "2026-09-10T11",
+      "2026-09-11T18"
+    ],
+    "output_receiver_at_leads_1_32_33": [
+      63,
+      63,
+      64
+    ],
+    "source_token_at_lags_33_34": [
+      62,
+      62
+    ]
+  }
+}

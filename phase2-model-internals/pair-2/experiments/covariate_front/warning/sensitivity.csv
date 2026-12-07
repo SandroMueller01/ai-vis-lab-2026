@@ -1,0 +1,8 @@
+setting,comparator,mean_c,low_c,high_c,leave_one_low_c,leave_one_high_c
+regular,reference,-0.983626,-1.750483,-0.2473474,-1.132518,-0.6579103
+older,regular,0.1270311,-0.2090583,0.4730509,-0.003813104,0.2385461
+closer spacing,regular,0.1749745,0.07388392,0.292888,0.1163316,0.1963595
+historical jitter,reference,-0.02522011,-0.128318,0.1120779,-0.06829026,0.02432882
+false alarms,reference,-1.305658,-1.778212,-0.6377839,-1.49625,-1.051998
+narrower query,reference,-0.3405531,-0.7605028,-0.03713507,-0.4103883,-0.1252723
+earlier query,reference,-0.6154096,-0.9732349,-0.211051,-0.7395787,-0.4257524

@@ -17,17 +17,17 @@ The default checkpoint alternates mLSTM and sLSTM blocks: zero-based layer 0 is 
 
 ## Install and run
 
-Install PyTorch >=2.8 for your platform, then install the inspected official source revision and the plotting dependency:
+From `phase2-model-internals/pair-2`, install PyTorch >=2.8 for your platform. Then install the inspected source revision and Matplotlib.
 
 ```bash
 python -m pip install "tirex-2 @ git+https://github.com/NX-AI/tirex-2.git@9e9d19a1767845e986a084924ddb64eb1aa1c49a" matplotlib
-python tirex2_internal_maps.py
+python -m phase2_pair2.pilot.tirex2_internal_maps
 ```
 
 Or reuse an existing local checkpoint directory containing `config.json` and `model.safetensors`:
 
 ```bash
-python tirex2_internal_maps.py --checkpoint /path/to/checkpoint --out maps
+python -m phase2_pair2.pilot.tirex2_internal_maps --checkpoint /path/to/checkpoint --out maps
 ```
 
 The demo uses a synthetic hourly target with a daily cycle and a recent temperature decline. It writes four PNGs and an NPZ containing the numeric maps. These synthetic examples are for checking instrumentation, not evidence about Austrian weather forecasts.
@@ -47,7 +47,7 @@ A signed heatmap answers whether a small increase in an observed value locally r
 ```python
 import torch
 from tirex2 import load_model
-from tirex2_internal_maps import differentiable_forecast, input_saliency
+from phase2_pair2.pilot.tirex2_internal_maps import differentiable_forecast, input_saliency
 
 model = load_model("NX-AI/TiRex-2", device="cpu",
                    compile=False, cuda_graphs=False).model
@@ -81,7 +81,7 @@ G_{g,t}=\operatorname{mean}_{heads,channels}
 \]
 
 ```python
-from tirex2_internal_maps import trace_slstm, gate_saliency
+from phase2_pair2.pilot.tirex2_internal_maps import trace_slstm, gate_saliency
 
 cell = model.stack[1].time_mixer.fwd_cell
 with trace_slstm(cell) as calls:
@@ -115,7 +115,7 @@ y_t=\sum_{j\le t}\frac{o_t}{n_t}R_{t,j}z_j.
 \]
 
 ```python
-from tirex2_internal_maps import memory_flow
+from phase2_pair2.pilot.tirex2_internal_maps import memory_flow
 
 flow, reconstructed_y = memory_flow(steps)
 # flow: [receiver token, write token]
@@ -131,7 +131,7 @@ Treat the source axis as **write time**, not as attribution to one original weat
 mLSTM is particularly suitable for this view because its matrix memory admits a temporal value-mixing representation. The helper captures the actual q, k, v and soft-capped input/forget logits passed into the native kernel:
 
 ```python
-from tirex2_internal_maps import trace_mlstm, temporal_coefficients
+from phase2_pair2.pilot.tirex2_internal_maps import trace_mlstm, temporal_coefficients
 
 cell = model.stack[0].time_mixer.fwd_cell
 with trace_mlstm(cell) as calls_m:

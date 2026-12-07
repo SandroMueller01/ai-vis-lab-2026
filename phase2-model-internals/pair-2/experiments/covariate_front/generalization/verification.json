@@ -1,0 +1,31 @@
+{
+  "freeze_sha256": "6381b84acf58c932efd5f4db7259b36a81555e739fecee8929c9d5c317d7bb75",
+  "replication_rows": 95639,
+  "front_starts_15km": 9289,
+  "quiet_starts_15km": 85013,
+  "unique_forecast_sample_starts": 1129,
+  "input_hours": 675,
+  "verification_hours": 24,
+  "embargo_hours": 720,
+  "independent_issuance_audit": "48 development cases and a seven-source synthetic case",
+  "checked": [
+    "fixed UTC and past-only clocks",
+    "target holdout",
+    "inter-archive embargo",
+    "coverage and alert rates",
+    "Brier scores",
+    "sample weights",
+    "q50 onset scores and seven-hour quiet cooling",
+    "pulse abstentions"
+  ],
+  "timely_agreement_q50_bias_c": {
+    "native": {
+      "n": 97,
+      "weighted_bias_c": 1.8527451875422023
+    },
+    "network": {
+      "n": 97,
+      "weighted_bias_c": 0.9586848709111226
+    }
+  }
+}

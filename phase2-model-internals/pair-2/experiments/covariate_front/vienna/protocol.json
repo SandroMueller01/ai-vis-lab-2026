@@ -1,0 +1,20 @@
+{
+  "source": "phase1-model-behavior/pair-2/Phase1_Pair2_Findings.ipynb",
+  "target_point": 2798,
+  "west_points_in_phase1": [
+    2126,
+    2822,
+    2724
+  ],
+  "history_hours": [
+    672,
+    2048
+  ],
+  "first_forecast_hour_before_drop_24h_minimum": 12,
+  "onset_rule": "First 3-hour cooling departure vs same hour yesterday <= -2 C, sustained at next hour, in drop minimum -30 to +3 h.",
+  "wind_rule": "Three observed hourly wind vectors ending at the last observation; grid candidate distance >= 15 km; within 45 degrees of the mean wind-from bearing.",
+  "matching_rule": "Greedy in ascending distance of the original western points; prioritize complete coverage, nearest distance, then angular proximity. Downwind balances coverage and distance.",
+  "confirm_spatial_contrast": "Upwind trailing 3 h cooling vs matched downwind cooling, 2048 h; MAE and signed drop-hour error. Show all cases and condition separately on observed upwind cooling.",
+  "smallest_meaningful_mae_change_c": 0.25,
+  "lag_selection": "Lowest discovery MAE over 0, 3, ..., 24 h at fixed 2048 h by equal case weight; shift covariate history into later hours with NaN left padding."
+}

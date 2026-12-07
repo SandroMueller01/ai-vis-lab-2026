@@ -1,0 +1,68 @@
+{
+  "command": [
+    "/tmp/tirex-root-cpu/bin/python",
+    "phase2-model-internals/pair-2/run_32_hour_root_cause.py",
+    "benchmark",
+    "--threads",
+    "1"
+  ],
+  "case_id": "340_8145",
+  "source_revision": "9e9d19a1767845e986a084924ddb64eb1aa1c49a",
+  "checkpoint_revision": "30788a311699acba7e6393ad9700ea7b7cb9bb2d",
+  "torch": "2.9.1+cpu",
+  "pad_context": true,
+  "context_capacity": 2048,
+  "padding_hours_at_672": 1376,
+  "future_padding": 320,
+  "tta_diff": true,
+  "tta_sign_flip": false,
+  "compile": false,
+  "cuda_graphs": false,
+  "patch_size": 32,
+  "forecast_batch_size": 32,
+  "torch_threads": 1,
+  "platform": "Linux-7.3.6-1-cachyos-x86_64-with-glibc2.44",
+  "architecture": "x86_64",
+  "forward_seconds": 2.0524168920001102,
+  "forward_layer_seconds": [
+    0.05020392799997353,
+    0.2775137110002106,
+    0.05226127700007055,
+    0.2665179849991546,
+    0.04594528099914896,
+    0.27347895499951846,
+    0.05281547799859254,
+    0.27223420300106227,
+    0.10517883799911942,
+    0.37743812200096727,
+    0.03737173999979859,
+    0.20096316099989053
+  ],
+  "backward_seconds_by_lead": {
+    "1": 1.1141156400008185,
+    "6": 1.3317836620008165,
+    "12": 1.4147210259998246,
+    "24": 1.4171899539996957,
+    "31": 1.4995462620008766,
+    "32": 1.4460273320000852,
+    "33": 1.2337033559997508,
+    "34": 1.0667301729990868
+  },
+  "probe_seconds": [
+    {
+      "batch_rows": 1,
+      "wall_seconds": 0.8784040459995595,
+      "seconds_per_probe": 0.8784040459995595
+    },
+    {
+      "batch_rows": 8,
+      "wall_seconds": 2.9681523620001826,
+      "seconds_per_probe": 0.3710190452500228
+    },
+    {
+      "batch_rows": 32,
+      "wall_seconds": 9.42087938900113,
+      "seconds_per_probe": 0.2944024809062853
+    }
+  ]
+}

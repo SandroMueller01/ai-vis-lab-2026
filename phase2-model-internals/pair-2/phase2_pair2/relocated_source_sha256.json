@@ -1,0 +1,127 @@
+{
+  "covariate_front_generalization_model.py": [
+    "covariate_front/generalization/covariate_front_generalization_model.py",
+    "ea9b5d803818aa45f81262ec47b880af7570c6ce75b00c9f6844ab6c58a95cee",
+    "5db35204e01e1770727c083ceb4360e156f5e84dddbd255213af2387f71e8fc3"
+  ],
+  "covariate_front_grid_batch.py": [
+    "covariate_front/grid_internals/covariate_front_grid_batch.py",
+    "6c01d45f1897ee25d8e7ea5ea6c07ae70a6c9aeab294a353536bc124044fa15a",
+    "c74334c1b203c812b290bf8da82492e92653980e72f24f0cdbc8a3e1856c9a4d"
+  ],
+  "covariate_front_grid_internals.py": [
+    "covariate_front/grid_internals/covariate_front_grid_internals.py",
+    "f58ced8e991dc01922cc17be2629271e79cd668e05f62fafed4e49cf2a436003",
+    "ba1547a9781792be573a4a50e904977c86f0b0600251af38a407c2e334abf50c"
+  ],
+  "covariate_front_grid_interventions.py": [
+    "covariate_front/grid_internals/covariate_front_grid_interventions.py",
+    "bada3c6416872d99096efb3100975f1f1d6902f955dc05f709a8f7a3985a4fc0",
+    "fd95a6689f1c30ad558178ca767e954b031dbc098ecc3488d95610ee4a8c2759"
+  ],
+  "covariate_front_grid_probes.py": [
+    "covariate_front/grid_internals/covariate_front_grid_probes.py",
+    "250ce074b66cf9d8c750908451bfd5acd3d5dfd5ba390ee0040c13da1fa2db49",
+    "e4aa916ce2a4c97fc34bf0303ab3d9f2faf9e5b844605687daae08d711e7306d"
+  ],
+  "covariate_front_grid_scores.py": [
+    "covariate_front/grid_internals/covariate_front_grid_scores.py",
+    "1bc2eaba0a5727ec4fee29bec26bd791bfa5c4a15534bab8cbe66f3f94536b74",
+    "03d009baed7c9d8bd9556867c596b5400eb8140c30084ded89f6d10681e1e8c5"
+  ],
+  "covariate_front_trace.py": [
+    "covariate_front/trace/covariate_front_trace.py",
+    "56441d5a6e18e6f22cc5d276f1a30ed2fee0e1dbf23c6b2a9fd0a3d3a236fd99",
+    "7853c0449f194e3d272de453e4508a45e475c8ce5d60614b6fa35c5452e5b339"
+  ],
+  "covariate_front_upwind.py": [
+    "covariate_front/upwind/covariate_front_upwind.py",
+    "64a384b187d821490a11db6170ef9506375db75c2c0b17d29372cbefff9def28",
+    "06292772f4e3c7350a263e70d281519b10cb7ba45299e94a815a33cb820f1840"
+  ],
+  "covariate_front_upwind_boundary.py": [
+    "covariate_front/upwind/covariate_front_upwind_boundary.py",
+    "7e5c54b4cdde95704bf16cd874126391a320ca5217a1a4fd6d72f64dad655d23",
+    "8ef81bbc93c14389d84915e103a90ec0eba4312b3e0a6b5ebb82e8288259b071"
+  ],
+  "covariate_front_upwind_cases.py": [
+    "covariate_front/upwind/covariate_front_upwind_cases.py",
+    "5d7c350a6ef21da7f4b7d475cbb9d40c6656d46d3beefae0fc7c18080786c8fd",
+    "a5208407656122560d011010a2fa043903bb83d77895df78b19e3a8a2cdc7e91"
+  ],
+  "covariate_front_upwind_hooks.py": [
+    "covariate_front/upwind/covariate_front_upwind_hooks.py",
+    "03ba7ff12501ff9925025064216b2a22edcd4ada7eef9d8f6f38ba562ac2cdbb",
+    "d2ec194b8497944fa85e27bdb0593ba22288d64d359d07362209ebc5c1cf2837"
+  ],
+  "covariate_front_upwind_route.py": [
+    "covariate_front/upwind/covariate_front_upwind_route.py",
+    "5d87b1d451b234c30535041521a57b915986f659ecf9f326c6c47fac235308c7",
+    "e0868b8609117a2ab2b04cb965dbea61940b7c368da635e5d876a4992a99e8b9"
+  ],
+  "covariate_front_upwind_timing.py": [
+    "covariate_front/upwind/covariate_front_upwind_timing.py",
+    "993fa7bec4044822bafb8662fdf1b46701e51fd0b9c2c9b9a5653548dc4799d6",
+    "fcdcd797b600215053463d47b8dd99ec8c4b6ad538fd2f779c21c1fd30b5d9e3"
+  ],
+  "covariate_front_upwind_transport.py": [
+    "covariate_front/upwind/covariate_front_upwind_transport.py",
+    "deff59dd1ee2ce4f08b044adc6be92097fe9728c8c81fd52c33f2c8c4e11e859",
+    "3e42a4d102f495656c1419983c64f9d92cae5326f2811d8f2e7c4d2141f8157f"
+  ],
+  "measurement_perturbation_design.py": [
+    "measurement_perturbations/measurement_perturbation_design.py",
+    "54f548b405be3e7ec6da4afc4cdbe21e6f887957e28504dd09990aa63de11983",
+    "3ed5256abd8e8b5bdde09552895799bab136df83cf554c9b4e8cda952cbbb57a"
+  ],
+  "measurement_perturbation_figures.py": [
+    "measurement_perturbations/measurement_perturbation_figures.py",
+    "8cd2d7d9cc6f7a8b65d26d8492c6349f409783da46d75469844ddade3fce241b",
+    "d826606930f1cc0136c85d1eb4d58f4271c4db069c8aa1d01c0af16eef68c53f"
+  ],
+  "measurement_perturbation_inference.py": [
+    "measurement_perturbations/measurement_perturbation_inference.py",
+    "c9efea0cae5a1ef3fca48f8402c95096acb30bdac764b7e774744b207e062d36",
+    "fcb99bc582a0518564318186aa43dbe063502667c082b9a2c7ab8303dbe4e279"
+  ],
+  "measurement_perturbation_report.py": [
+    "measurement_perturbations/measurement_perturbation_report.py",
+    "6e8f6870097036683da76a8cb41a61ccaf399a87b8d00aec9d7eb72fa132a185",
+    "28c00a4365ef3f0643cbd899afb187dab2f8ad886cf3115e63ef439d18610b9f"
+  ],
+  "pilot_cases.py": [
+    "pilot/pilot_cases.py",
+    "5a73c167eec9867a2bf21108dbb98797380491c8ea821da18402fdff8a0a5b51",
+    "6330f34522332f9fc4aed4dce8c732d8228859078532524542aa73c0176fc460"
+  ],
+  "pilot_experiments.py": [
+    "pilot/pilot_experiments.py",
+    "a100b2ace2d60c35877fc5247ee26fe3b1bc4a12b2501e0478a2ac8c4f2dd4e0",
+    "65653e63f1eaf46cdb22cecf64412e991923c3bfd73aecca9f00d12982e41710"
+  ],
+  "prepare_measurement_followup.py": [
+    "measurement_perturbations/prepare_measurement_followup.py",
+    "53d62f03147ec2c87e8744fbdaac266f2e2460bfda948ca7b705fb4dc4e8726d",
+    "66041ff7e536a5bf29373036eed0915e67f65c5042405b68de7196d1d1603509"
+  ],
+  "root_cause_core.py": [
+    "_32_root_cause/core.py",
+    "113aff63e3004aa62f096a0b9513ff8851f699e439368cbc57e29dac7c51a8db",
+    "fee5942fca8d4fa498c3850bf23f687fcb14dec7a55ae5693eeef1c44153b2e3"
+  ],
+  "root_cause_embedding.py": [
+    "_32_root_cause/embedding.py",
+    "55bab5c6b0c1566130c6d137414314c9d12e81eb8d2a544d4efea03e57c77096",
+    "7019f4175ecb5e0adde1de31555cd6aef1993676b521398a8258d095ccdf5db4"
+  ],
+  "root_cause_saliency.py": [
+    "_32_root_cause/saliency.py",
+    "3ebe2d9a509ae3ea86b8a843fbd85bf37a5664c742f3e9d7efd44c08e8298412",
+    "9b91fcf5d0138ba506889b21a710c2fdb99607844ec422fe8957da04528d8613"
+  ],
+  "run_measurement_followup.py": [
+    "measurement_perturbations/run_measurement_followup.py",
+    "0e7306353531ebf4573df181ce71812cbecb8c973f2b3a5cf3d3506c6b953bd3",
+    "496fc7a9f73d723142ce41600ab51429d542ccd0c1fad9b57c769584c5a64c6f"
+  ]
+}
