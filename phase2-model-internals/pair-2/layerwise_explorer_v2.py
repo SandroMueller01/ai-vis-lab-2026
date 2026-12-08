@@ -2,11 +2,12 @@
 Version 2: spacious linked workspace, paired block comparison, focus and presentation modes.
 Only visualizes existing out-of-fold predictions; does not run TiRex-2.
 """
-from pathlib import Path
 import json
+from pathlib import Path
+
 import numpy as np
-from sklearn.preprocessing import StandardScaler
 from sklearn.decomposition import PCA
+from sklearn.preprocessing import StandardScaler
 
 
 def export_layerwise_explorer(out, cases, states, X, Y, last, forecasts, y,
