@@ -14,6 +14,7 @@ Deadline: **11.11.2026, 23:59**. Team XPL41N, Model: TiRex-2, Task: hourly tempe
 | Code of both pairs | this repository, branch `main` |
 | Pair 1: forecasts, dashboard, experiment notebooks | [`phase1-model-behavior/pair-1/`](../../phase1-model-behavior/pair-1/) |
 | Pair 2: analysis | [`phase1-model-behavior/pair-2/`](../../phase1-model-behavior/pair-2/) |
+| Combined Phase I findings and Phase II questions | [`phase1-findings.md`](phase1-findings.md) |
 | Shared groundwork: data, event labels, cold-front rule | [`data_acquisition/`](../../data_acquisition/), [`data_acquisition/events/README.md`](../../data_acquisition/events/README.md) |
 | AI interaction log (AI-aided pair) | [`ai-interactions/phase1-ai-aided-pair.md`](../../ai-interactions/phase1-ai-aided-pair.md) |
 | AI reflection | [`ai_reflection_midpoint.md`](../../ai_reflection_midpoint.md) |

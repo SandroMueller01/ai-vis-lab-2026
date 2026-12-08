@@ -1,0 +1,156 @@
+{
+  "scope": "Historical 15 km replication on 2022–23 and 2025–26 INCA archives",
+  "seed": 479612,
+  "minimum_meaningful_mae_gain_c": 0.2,
+  "native_weak_warm_error_c": 0.2,
+  "timely_tolerance_hours": 3,
+  "score_window_hours": 7,
+  "primary_contrast": "verified-time observed pulse vs paired shifted pulse",
+  "forecast_error_reference": "target-only q50",
+  "timing_control": "difference of cue–sham effects at verified and fitted clocks on identical donor support",
+  "intervention_site": "all-layer reverse-cell input prefix before receiver token 63",
+  "sensitivity": [
+    "historical calendar archive",
+    "reserved target blocks",
+    "catalog-linked groups",
+    "lead bands",
+    "offset zero available",
+    "quiet starts"
+  ],
+  "claim_criteria": [
+    "Both historical archives agree in the direction of MAE benefit.",
+    "The pooled interval supports a benefit and the pooled MAE gain reaches 0.20 °C.",
+    "Timing controls, reverse blocking and stored-prefix swaps identify a specific computation.",
+    "Quiet windows and matched sham edits support specificity to local fronts.",
+    "A grid-miss mechanism needs a separate bridge to forecast-relevant information at issue."
+  ],
+  "precision_plan": {
+    "prior_replay_front_n": 679,
+    "prior_replay_quiet_n": 336,
+    "prior_active_system_sd_c": 0.795,
+    "minimum_effective_groups_for_020_half_width": 61,
+    "note": "The variance proxy comes from the active network pulse replay and may differ for timing interventions."
+  },
+  "sample_summary": [
+    {
+      "archive": "2022-23",
+      "kind": "front",
+      "draws": 482,
+      "system_groups": 138,
+      "effective_system_groups": 95.96642620364759
+    },
+    {
+      "archive": "2022-23",
+      "kind": "quiet",
+      "draws": 188,
+      "system_groups": 113,
+      "effective_system_groups": 88.16435173388574
+    },
+    {
+      "archive": "2025-26",
+      "kind": "front",
+      "draws": 482,
+      "system_groups": 111,
+      "effective_system_groups": 71.6710630669474
+    },
+    {
+      "archive": "2025-26",
+      "kind": "quiet",
+      "draws": 188,
+      "system_groups": 98,
+      "effective_system_groups": 74.95425401301453
+    }
+  ],
+  "samples": {
+    "2022-23": "3da16cfee7092d8c18363f599a1aa14c0cd526263e97637d1cf570b6580df91e",
+    "2025-26": "1d338fb0f54cb463ee63041b3f6479edeaba79c8efab067a4842935d54252934"
+  },
+  "source_cohorts": {
+    "2022-23": "77dad9305609daa674b94957d9a5f2633f7fc2bfe1dcf0e6ae35c0f4599dce40",
+    "2025-26": "675a01fac910445c6a50578b3d67781163f506d6e5e4ef1e38b19302289aef21"
+  },
+  "scripts": {
+    "covariate_front_grid_batch.py": "6c01d45f1897ee25d8e7ea5ea6c07ae70a6c9aeab294a353536bc124044fa15a",
+    "covariate_front_grid_interventions.py": "bada3c6416872d99096efb3100975f1f1d6902f955dc05f709a8f7a3985a4fc0",
+    "covariate_front_grid_internals.py": "f58ced8e991dc01922cc17be2629271e79cd668e05f62fafed4e49cf2a436003",
+    "covariate_front_grid_scores.py": "1bc2eaba0a5727ec4fee29bec26bd791bfa5c4a15534bab8cbe66f3f94536b74",
+    "covariate_front_grid_probes.py": "250ce074b66cf9d8c750908451bfd5acd3d5dfd5ba390ee0040c13da1fa2db49",
+    "covariate_front_upwind_boundary.py": "7e5c54b4cdde95704bf16cd874126391a320ca5217a1a4fd6d72f64dad655d23",
+    "covariate_front_upwind_hooks.py": "03ba7ff12501ff9925025064216b2a22edcd4ada7eef9d8f6f38ba562ac2cdbb",
+    "covariate_front_upwind_route.py": "5d87b1d451b234c30535041521a57b915986f659ecf9f326c6c47fac235308c7",
+    "covariate_front_upwind_timing.py": "993fa7bec4044822bafb8662fdf1b46701e51fd0b9c2c9b9a5653548dc4799d6",
+    "covariate_front_trace.py": "56441d5a6e18e6f22cc5d276f1a30ed2fee0e1dbf23c6b2a9fd0a3d3a236fd99"
+  },
+  "protocol_sha256": "884764050400502f22320421a7d00a648a72101e82940de03fccd16281e3d773",
+  "pinned_source_commit": "9e9d19a1767845e986a084924ddb64eb1aa1c49a",
+  "checkpoint_revision": "30788a311699acba7e6393ad9700ea7b7cb9bb2d",
+  "checkpoint_sha256": {
+    "config.json": "e591152ebc5bd7245b5258cd26a52b57c1f6cfe60d6743111856ab0b12f7425e",
+    "model.safetensors": "17760e4eee4c14e0d8bad8b9d9ce6f5076aaeeb9d956a88b8e95cf1493a1c176"
+  },
+  "required_past_arms": [
+    "past_observed",
+    "past_shifted",
+    "past_observed_native_scale",
+    "past_shifted_native_scale"
+  ],
+  "required_pulse_arms": [
+    "pulse_fitted_observed",
+    "pulse_fitted_shifted",
+    "pulse_center_observed",
+    "pulse_center_shifted",
+    "pulse_early_observed",
+    "pulse_early_shifted",
+    "pulse_late_observed",
+    "pulse_late_shifted",
+    "pulse_issuance_observed",
+    "pulse_issuance_shifted",
+    "pulse_blocked_observed",
+    "pulse_blocked_shifted",
+    "pulse_recovery",
+    "pulse_removal"
+  ],
+  "expected_outputs": [
+    "manifest.json",
+    "preflight.json",
+    "parquet forecasts and keyed JSON mask checks per shard"
+  ],
+  "prior_shard_protocols": [
+    "31bda4256182db658171456da521e08aea14bdf8d867c650dd2e4c02668ba0ca"
+  ],
+  "evaluation_starts_per_archive": 192,
+  "wave_reason": "Pinned CPU timing projected a multi-hour run for every intervention on every selected start. The scored wave uses the first 192 starts in each archive’s seeded random execution order. Choose this wave by eligible coverage and prior system variance before reading held estimates.",
+  "wave_p": 0.2865671641791045,
+  "wave_seed": 482519,
+  "parity_fallback": "Recheck out-of-tolerance batched negative controls and prefix swaps with the pinned scalar path. Keep every sample and analytic threshold fixed.",
+  "evaluation_summary": [
+    {
+      "archive": "2022-23",
+      "kind": "front",
+      "starts": 147,
+      "systems": 89,
+      "effective_systems": 57.91497282332272
+    },
+    {
+      "archive": "2022-23",
+      "kind": "quiet",
+      "starts": 45,
+      "systems": 37,
+      "effective_systems": 31.784874928700166
+    },
+    {
+      "archive": "2025-26",
+      "kind": "front",
+      "starts": 137,
+      "systems": 73,
+      "effective_systems": 51.350743171474
+    },
+    {
+      "archive": "2025-26",
+      "kind": "quiet",
+      "starts": 55,
+      "systems": 43,
+      "effective_systems": 33.662460605853674
+    }
+  ]
+}

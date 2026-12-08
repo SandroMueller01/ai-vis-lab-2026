@@ -1,0 +1,9 @@
+scenario,cohort,originals_with_differencing,starts_with_branch_switch,max_clean_minus_isolated_clean_c
+isolated,ordinary,0,0,0.0
+isolated,pre_front,0,0,0.0
+missing,ordinary,0,0,0.0
+missing,pre_front,0,0,0.0
+adjacent,ordinary,0,0,0.0
+adjacent,pre_front,0,0,0.0
+persistent,ordinary,0,0,0.0
+persistent,pre_front,0,0,0.0

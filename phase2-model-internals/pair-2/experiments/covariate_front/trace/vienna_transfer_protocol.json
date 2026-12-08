@@ -1,0 +1,16 @@
+{
+  "context_hours": 672,
+  "lead_at_reported_drop": 13,
+  "selection": "Vienna cases with observed cooling upwind, local cooling still absent, and a matched weather-system split.",
+  "cue": "three issuance-time upwind trailing three-hour temperature changes, aligned versus 24h earlier on the most recent 24h, taking the common mask",
+  "background": "cue alone, or with the same 27 variables as the A3b western replay, or those rows shifted 24h earlier",
+  "contrast": "within each background compare the same upstream cue rows against their time-shifted sham",
+  "checkpoint_sha256": {
+    "config.json": "e591152ebc5bd7245b5258cd26a52b57c1f6cfe60d6743111856ab0b12f7425e",
+    "model.safetensors": "17760e4eee4c14e0d8bad8b9d9ce6f5076aaeeb9d956a88b8e95cf1493a1c176"
+  },
+  "ranks": [
+    3,
+    7
+  ]
+}

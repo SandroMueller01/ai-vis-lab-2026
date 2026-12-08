@@ -1,0 +1,74 @@
+{
+  "model": {
+    "source_revision": "9e9d19a1767845e986a084924ddb64eb1aa1c49a",
+    "checkpoint_revision": "30788a311699acba7e6393ad9700ea7b7cb9bb2d",
+    "torch": "2.9.1+cpu",
+    "pad_context": true,
+    "context_capacity": 2048,
+    "padding_hours_at_672": 1376,
+    "future_padding": 320,
+    "tta_diff": true,
+    "tta_sign_flip": false,
+    "compile": false,
+    "cuda_graphs": false,
+    "patch_size": 32,
+    "forecast_batch_size": 4,
+    "torch_threads": 2
+  },
+  "checkpoint": {
+    "config.json": "e591152ebc5bd7245b5258cd26a52b57c1f6cfe60d6743111856ab0b12f7425e",
+    "model.safetensors": "17760e4eee4c14e0d8bad8b9d9ce6f5076aaeeb9d956a88b8e95cf1493a1c176"
+  },
+  "preflight": {
+    "P0": {
+      "parity_max_abs_c": 0.0,
+      "no_op_max_abs_c": 0.0,
+      "diff": false,
+      "groups": [
+        1,
+        1
+      ],
+      "target_rows": [
+        0
+      ],
+      "known_rows": [],
+      "quantile_crossings": 0,
+      "seconds": 1.5631103350024205
+    },
+    "wind": {
+      "parity_max_abs_c": 0.0,
+      "no_op_max_abs_c": 0.0,
+      "diff": false,
+      "groups": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "target_rows": [
+        0
+      ],
+      "known_rows": [],
+      "quantile_crossings": 0,
+      "seconds": 1.9701282619935228
+    },
+    "P0_and_wind": {
+      "parity_max_abs_c": 0.0,
+      "no_op_max_abs_c": 0.0,
+      "diff": false,
+      "groups": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "target_rows": [
+        0
+      ],
+      "known_rows": [],
+      "quantile_crossings": 0,
+      "seconds": 2.6383945400011726
+    }
+  }
+}

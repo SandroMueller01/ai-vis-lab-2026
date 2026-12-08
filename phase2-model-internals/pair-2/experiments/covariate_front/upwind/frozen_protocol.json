@@ -1,0 +1,130 @@
+{
+  "layer": 8,
+  "token": 63,
+  "receiver": 63,
+  "part": "receiver",
+  "discovery_rank": "largest absolute mean signed edge projection across discovery front systems whose raw input checks agree in sign at all three edit sizes; the projection ranks candidate edges and is not an effect estimate",
+  "finite_input_verified_cases": [
+    "575_5925",
+    "877_6556",
+    "868_6724"
+  ],
+  "resampling": "weather-system, issue week and fixed 6-week calendar blocks; leave one system out",
+  "discovery_at_site": [
+    {
+      "case_id": "575_5925",
+      "system": "2026-06-04 22:00:00+00:00",
+      "cohort": "front",
+      "layer": 8,
+      "part": "receiver",
+      "arm": "recovery",
+      "state_delta_norm": 1.2405731678009033,
+      "delta_cooling_c": -0.009940743446350098,
+      "delta_onset_mae_c": 0.011238574981689453,
+      "delta_pre_q50_c": 0.0012978315353393555,
+      "delta_post_q50_c": 0.011238574981689453
+    },
+    {
+      "case_id": "575_5925",
+      "system": "2026-06-04 22:00:00+00:00",
+      "cohort": "front",
+      "layer": 8,
+      "part": "receiver",
+      "arm": "removal",
+      "state_delta_norm": 1.2405731678009033,
+      "delta_cooling_c": 0.010222911834716797,
+      "delta_onset_mae_c": -0.012200355529785156,
+      "delta_pre_q50_c": -0.0019774436950683594,
+      "delta_post_q50_c": -0.012200355529785156
+    },
+    {
+      "case_id": "575_5925",
+      "system": "2026-06-04 22:00:00+00:00",
+      "cohort": "front",
+      "layer": 8,
+      "part": "receiver",
+      "arm": "rescue",
+      "state_delta_norm": 1.2405731678009033,
+      "delta_cooling_c": -0.010403275489807129,
+      "delta_onset_mae_c": 0.0121917724609375,
+      "delta_pre_q50_c": 0.0017887353897094727,
+      "delta_post_q50_c": 0.012192010879516602
+    },
+    {
+      "case_id": "575_5925",
+      "system": "2026-06-04 22:00:00+00:00",
+      "cohort": "front",
+      "layer": 8,
+      "part": "receiver",
+      "arm": "off_route",
+      "state_delta_norm": 1.2405731678009033,
+      "delta_cooling_c": -0.002316117286682129,
+      "delta_onset_mae_c": 0.0014281272888183594,
+      "delta_pre_q50_c": -0.0008879899978637695,
+      "delta_post_q50_c": 0.0014281272888183594
+    },
+    {
+      "case_id": "575_5925",
+      "system": "2026-06-04 22:00:00+00:00",
+      "cohort": "front",
+      "layer": 8,
+      "part": "receiver",
+      "arm": "no_op",
+      "state_delta_norm": 0.0,
+      "delta_cooling_c": 0.0,
+      "delta_onset_mae_c": 0.0,
+      "delta_pre_q50_c": 0.0,
+      "delta_post_q50_c": 0.0
+    },
+    {
+      "case_id": "575_5925",
+      "system": "2026-06-04 22:00:00+00:00",
+      "cohort": "front",
+      "layer": 8,
+      "part": "receiver",
+      "arm": "rescue_half",
+      "state_delta_norm": 0.6202865839004517,
+      "delta_cooling_c": -0.005178570747375488,
+      "delta_onset_mae_c": 0.006096363067626953,
+      "delta_pre_q50_c": 0.0009180307388305664,
+      "delta_post_q50_c": 0.006096601486206055
+    },
+    {
+      "case_id": "575_5925",
+      "system": "2026-06-04 22:00:00+00:00",
+      "cohort": "front",
+      "layer": 8,
+      "part": "receiver",
+      "arm": "rescue_double",
+      "state_delta_norm": 2.4811463356018066,
+      "delta_cooling_c": -0.02099025249481201,
+      "delta_onset_mae_c": 0.024380207061767578,
+      "delta_pre_q50_c": 0.003390192985534668,
+      "delta_post_q50_c": 0.02438044548034668
+    }
+  ],
+  "minimum_cooling_c": 0.2,
+  "before_hours": [
+    -6,
+    -1
+  ],
+  "after_hours": [
+    0,
+    6
+  ],
+  "primary": "aligned q50 after adding one natural aligned-minus-shifted projected edge, versus native aligned",
+  "validation": "one median cue-amplitude case per weather system; unchanged cut on March\u2013April 2026 and 2023\u201325 archive; system and calendar-block resampling and leave-one-system-out",
+  "win": "cooling gain >= 0.20 \u00b0C, interval and leave-one-system-out above zero, lower onset-hour MAE, post-onset q50 falls and changes more than pre-onset q50, off-route and non-front checks",
+  "eligibility": "sustained trailing 3 h cooling anomaly relative to previous day; observed upwind by issuance within 36 h, no local hit within 36 h, raw coverage >= 95%, local onset 6\u201317 hours after first forecast hour, at least 1 \u00b0C observed cooling score",
+  "manifest_sha256": "8f51feef50599416d0cd0e4e7864f0668ca9f6f48b0351821df85a80ca10876c",
+  "code_sha256": {
+    "covariate_front_upwind.py": "64a384b187d821490a11db6170ef9506375db75c2c0b17d29372cbefff9def28",
+    "covariate_front_upwind_cases.py": "5d7c350a6ef21da7f4b7d475cbb9d40c6656d46d3beefae0fc7c18080786c8fd",
+    "covariate_front_upwind_hooks.py": "03ba7ff12501ff9925025064216b2a22edcd4ada7eef9d8f6f38ba562ac2cdbb"
+  },
+  "checkpoint": {
+    "config.json": "e591152ebc5bd7245b5258cd26a52b57c1f6cfe60d6743111856ab0b12f7425e",
+    "model.safetensors": "17760e4eee4c14e0d8bad8b9d9ce6f5076aaeeb9d956a88b8e95cf1493a1c176"
+  },
+  "git_head": "811cf1ec4fd72cef5800fb3af932ab378bf0d132"
+}

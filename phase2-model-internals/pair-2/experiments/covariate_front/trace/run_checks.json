@@ -1,0 +1,930 @@
+[
+  {
+    "case": {
+      "case_id": "1206_4211",
+      "split": "discovery",
+      "system": "2026-03-25 22:00:00+00:00",
+      "point_id": 1206,
+      "o": 4211,
+      "onset": "2026-03-25 17:00:00+00:00"
+    },
+    "family": "future_warning",
+    "jacobian": false,
+    "seconds": 27.90157604200067,
+    "reconstruction_max_error": {
+      "actual": {
+        "0_fwd_row0": 8.58306884765625e-06,
+        "0_fwd_row1": 6.67572021484375e-06,
+        "1_fwd_row0": 2.384185791015625e-07,
+        "1_fwd_row1": 1.7881393432617188e-07,
+        "0_rev_row1": 1.621246337890625e-05,
+        "1_rev_row1": 4.172325134277344e-07
+      },
+      "sham": {
+        "0_fwd_row0": 8.58306884765625e-06,
+        "0_fwd_row1": 6.67572021484375e-06,
+        "1_fwd_row0": 1.7881393432617188e-07,
+        "1_fwd_row1": 2.384185791015625e-07,
+        "0_rev_row1": 2.09808349609375e-05,
+        "1_rev_row1": 2.384185791015625e-07
+      }
+    }
+  },
+  {
+    "case": {
+      "case_id": "1206_4211",
+      "split": "discovery",
+      "system": "2026-03-25 22:00:00+00:00",
+      "point_id": 1206,
+      "o": 4211,
+      "onset": "2026-03-25 17:00:00+00:00"
+    },
+    "family": "past_warning",
+    "jacobian": false,
+    "seconds": 16.511776409999584,
+    "reconstruction_max_error": {
+      "actual": {
+        "0_fwd_row0": 8.58306884765625e-06,
+        "0_fwd_row1": 1.1444091796875e-05,
+        "1_fwd_row0": 2.384185791015625e-07,
+        "1_fwd_row1": 1.7881393432617188e-07
+      },
+      "sham": {
+        "0_fwd_row0": 8.58306884765625e-06,
+        "0_fwd_row1": 1.1444091796875e-05,
+        "1_fwd_row0": 2.384185791015625e-07,
+        "1_fwd_row1": 1.7881393432617188e-07
+      }
+    }
+  },
+  {
+    "case": {
+      "case_id": "1206_4211",
+      "split": "discovery",
+      "system": "2026-03-25 22:00:00+00:00",
+      "point_id": 1206,
+      "o": 4211,
+      "onset": "2026-03-25 17:00:00+00:00"
+    },
+    "family": "pressure",
+    "jacobian": true,
+    "seconds": 37.998771665003005,
+    "reconstruction_max_error": {
+      "actual": {
+        "0_fwd_row0": 8.58306884765625e-06,
+        "0_fwd_row1": 1.1444091796875e-05,
+        "1_fwd_row0": 1.7881393432617188e-07,
+        "1_fwd_row1": 1.7881393432617188e-07
+      },
+      "sham": {
+        "0_fwd_row0": 8.58306884765625e-06,
+        "0_fwd_row1": 7.62939453125e-06,
+        "1_fwd_row0": 2.384185791015625e-07,
+        "1_fwd_row1": 1.7881393432617188e-07
+      }
+    }
+  },
+  {
+    "case": {
+      "case_id": "1206_4211",
+      "split": "discovery",
+      "system": "2026-03-25 22:00:00+00:00",
+      "point_id": 1206,
+      "o": 4211,
+      "onset": "2026-03-25 17:00:00+00:00"
+    },
+    "family": "upstream",
+    "jacobian": true,
+    "seconds": 52.453104946001986,
+    "reconstruction_max_error": {
+      "actual": {
+        "0_fwd_row0": 8.58306884765625e-06,
+        "0_fwd_row1": 9.5367431640625e-06,
+        "0_fwd_row2": 7.62939453125e-06,
+        "1_fwd_row0": 1.7881393432617188e-07,
+        "1_fwd_row1": 1.7881393432617188e-07,
+        "1_fwd_row2": 1.7881393432617188e-07
+      },
+      "sham": {
+        "0_fwd_row0": 8.58306884765625e-06,
+        "0_fwd_row1": 9.5367431640625e-06,
+        "0_fwd_row2": 8.58306884765625e-06,
+        "1_fwd_row0": 2.384185791015625e-07,
+        "1_fwd_row1": 2.384185791015625e-07,
+        "1_fwd_row2": 2.384185791015625e-07
+      }
+    }
+  },
+  {
+    "case": {
+      "case_id": "1206_6557",
+      "split": "discovery",
+      "system": "2026-07-01 06:00:00+00:00",
+      "point_id": 1206,
+      "o": 6557,
+      "onset": "2026-07-01 11:00:00+00:00"
+    },
+    "family": "future_warning",
+    "jacobian": false,
+    "seconds": 25.444243993999407,
+    "reconstruction_max_error": {}
+  },
+  {
+    "case": {
+      "case_id": "1206_6557",
+      "split": "discovery",
+      "system": "2026-07-01 06:00:00+00:00",
+      "point_id": 1206,
+      "o": 6557,
+      "onset": "2026-07-01 11:00:00+00:00"
+    },
+    "family": "past_warning",
+    "jacobian": false,
+    "seconds": 12.971131409001828,
+    "reconstruction_max_error": {}
+  },
+  {
+    "case": {
+      "case_id": "1206_6557",
+      "split": "discovery",
+      "system": "2026-07-01 06:00:00+00:00",
+      "point_id": 1206,
+      "o": 6557,
+      "onset": "2026-07-01 11:00:00+00:00"
+    },
+    "family": "pressure",
+    "jacobian": false,
+    "seconds": 16.04495914599829,
+    "reconstruction_max_error": {}
+  },
+  {
+    "case": {
+      "case_id": "1206_6557",
+      "split": "discovery",
+      "system": "2026-07-01 06:00:00+00:00",
+      "point_id": 1206,
+      "o": 6557,
+      "onset": "2026-07-01 11:00:00+00:00"
+    },
+    "family": "upstream",
+    "jacobian": false,
+    "seconds": 20.950777530000778,
+    "reconstruction_max_error": {}
+  },
+  {
+    "case": {
+      "case_id": "172_5927",
+      "split": "discovery",
+      "system": "2026-06-04 22:00:00+00:00",
+      "point_id": 172,
+      "o": 5927,
+      "onset": "2026-06-05 05:00:00+00:00"
+    },
+    "family": "future_warning",
+    "jacobian": false,
+    "seconds": 29.169510382002045,
+    "reconstruction_max_error": {}
+  },
+  {
+    "case": {
+      "case_id": "172_5927",
+      "split": "discovery",
+      "system": "2026-06-04 22:00:00+00:00",
+      "point_id": 172,
+      "o": 5927,
+      "onset": "2026-06-05 05:00:00+00:00"
+    },
+    "family": "past_warning",
+    "jacobian": false,
+    "seconds": 16.365630034000787,
+    "reconstruction_max_error": {}
+  },
+  {
+    "case": {
+      "case_id": "172_5927",
+      "split": "discovery",
+      "system": "2026-06-04 22:00:00+00:00",
+      "point_id": 172,
+      "o": 5927,
+      "onset": "2026-06-05 05:00:00+00:00"
+    },
+    "family": "pressure",
+    "jacobian": false,
+    "seconds": 17.196027810998203,
+    "reconstruction_max_error": {}
+  },
+  {
+    "case": {
+      "case_id": "172_5927",
+      "split": "discovery",
+      "system": "2026-06-04 22:00:00+00:00",
+      "point_id": 172,
+      "o": 5927,
+      "onset": "2026-06-05 05:00:00+00:00"
+    },
+    "family": "upstream",
+    "jacobian": false,
+    "seconds": 22.705537361001916,
+    "reconstruction_max_error": {}
+  },
+  {
+    "case": {
+      "case_id": "187_5352",
+      "split": "discovery",
+      "system": "2026-05-11 21:00:00+00:00",
+      "point_id": 187,
+      "o": 5352,
+      "onset": "2026-05-12 06:00:00+00:00"
+    },
+    "family": "future_warning",
+    "jacobian": false,
+    "seconds": 23.362634992001404,
+    "reconstruction_max_error": {}
+  },
+  {
+    "case": {
+      "case_id": "187_5352",
+      "split": "discovery",
+      "system": "2026-05-11 21:00:00+00:00",
+      "point_id": 187,
+      "o": 5352,
+      "onset": "2026-05-12 06:00:00+00:00"
+    },
+    "family": "past_warning",
+    "jacobian": false,
+    "seconds": 13.038968552002189,
+    "reconstruction_max_error": {}
+  },
+  {
+    "case": {
+      "case_id": "187_5352",
+      "split": "discovery",
+      "system": "2026-05-11 21:00:00+00:00",
+      "point_id": 187,
+      "o": 5352,
+      "onset": "2026-05-12 06:00:00+00:00"
+    },
+    "family": "pressure",
+    "jacobian": false,
+    "seconds": 14.658767346998502,
+    "reconstruction_max_error": {}
+  },
+  {
+    "case": {
+      "case_id": "187_5352",
+      "split": "discovery",
+      "system": "2026-05-11 21:00:00+00:00",
+      "point_id": 187,
+      "o": 5352,
+      "onset": "2026-05-12 06:00:00+00:00"
+    },
+    "family": "upstream",
+    "jacobian": false,
+    "seconds": 19.02938107799855,
+    "reconstruction_max_error": {}
+  },
+  {
+    "case": {
+      "case_id": "193_6613",
+      "split": "discovery",
+      "system": "2026-07-03 12:00:00+00:00",
+      "point_id": 193,
+      "o": 6613,
+      "onset": "2026-07-03 19:00:00+00:00"
+    },
+    "family": "future_warning",
+    "jacobian": false,
+    "seconds": 19.977465880998352,
+    "reconstruction_max_error": {}
+  },
+  {
+    "case": {
+      "case_id": "193_6613",
+      "split": "discovery",
+      "system": "2026-07-03 12:00:00+00:00",
+      "point_id": 193,
+      "o": 6613,
+      "onset": "2026-07-03 19:00:00+00:00"
+    },
+    "family": "past_warning",
+    "jacobian": false,
+    "seconds": 11.714326928002265,
+    "reconstruction_max_error": {}
+  },
+  {
+    "case": {
+      "case_id": "193_6613",
+      "split": "discovery",
+      "system": "2026-07-03 12:00:00+00:00",
+      "point_id": 193,
+      "o": 6613,
+      "onset": "2026-07-03 19:00:00+00:00"
+    },
+    "family": "pressure",
+    "jacobian": false,
+    "seconds": 14.345041984997806,
+    "reconstruction_max_error": {}
+  },
+  {
+    "case": {
+      "case_id": "193_6613",
+      "split": "discovery",
+      "system": "2026-07-03 12:00:00+00:00",
+      "point_id": 193,
+      "o": 6613,
+      "onset": "2026-07-03 19:00:00+00:00"
+    },
+    "family": "upstream",
+    "jacobian": false,
+    "seconds": 17.56865601699974,
+    "reconstruction_max_error": {}
+  },
+  {
+    "case": {
+      "case_id": "1982_4804",
+      "split": "discovery",
+      "system": "2026-04-19 05:00:00+00:00",
+      "point_id": 1982,
+      "o": 4804,
+      "onset": "2026-04-19 10:00:00+00:00"
+    },
+    "family": "future_warning",
+    "jacobian": false,
+    "seconds": 21.850069367999822,
+    "reconstruction_max_error": {}
+  },
+  {
+    "case": {
+      "case_id": "1982_4804",
+      "split": "discovery",
+      "system": "2026-04-19 05:00:00+00:00",
+      "point_id": 1982,
+      "o": 4804,
+      "onset": "2026-04-19 10:00:00+00:00"
+    },
+    "family": "past_warning",
+    "jacobian": false,
+    "seconds": 12.628516912998748,
+    "reconstruction_max_error": {}
+  },
+  {
+    "case": {
+      "case_id": "1982_4804",
+      "split": "discovery",
+      "system": "2026-04-19 05:00:00+00:00",
+      "point_id": 1982,
+      "o": 4804,
+      "onset": "2026-04-19 10:00:00+00:00"
+    },
+    "family": "pressure",
+    "jacobian": false,
+    "seconds": 11.620720382998115,
+    "reconstruction_max_error": {}
+  },
+  {
+    "case": {
+      "case_id": "1982_4804",
+      "split": "discovery",
+      "system": "2026-04-19 05:00:00+00:00",
+      "point_id": 1982,
+      "o": 4804,
+      "onset": "2026-04-19 10:00:00+00:00"
+    },
+    "family": "upstream",
+    "jacobian": false,
+    "seconds": 16.32313686099951,
+    "reconstruction_max_error": {}
+  },
+  {
+    "case": {
+      "case_id": "1991_6719",
+      "split": "discovery",
+      "system": "2026-07-08 02:00:00+00:00",
+      "point_id": 1991,
+      "o": 6719,
+      "onset": "2026-07-08 05:00:00+00:00"
+    },
+    "family": "future_warning",
+    "jacobian": false,
+    "seconds": 21.26712582899927,
+    "reconstruction_max_error": {}
+  },
+  {
+    "case": {
+      "case_id": "1991_6719",
+      "split": "discovery",
+      "system": "2026-07-08 02:00:00+00:00",
+      "point_id": 1991,
+      "o": 6719,
+      "onset": "2026-07-08 05:00:00+00:00"
+    },
+    "family": "past_warning",
+    "jacobian": false,
+    "seconds": 12.853066838000814,
+    "reconstruction_max_error": {}
+  },
+  {
+    "case": {
+      "case_id": "1991_6719",
+      "split": "discovery",
+      "system": "2026-07-08 02:00:00+00:00",
+      "point_id": 1991,
+      "o": 6719,
+      "onset": "2026-07-08 05:00:00+00:00"
+    },
+    "family": "pressure",
+    "jacobian": false,
+    "seconds": 12.016612326999166,
+    "reconstruction_max_error": {}
+  },
+  {
+    "case": {
+      "case_id": "1991_6719",
+      "split": "discovery",
+      "system": "2026-07-08 02:00:00+00:00",
+      "point_id": 1991,
+      "o": 6719,
+      "onset": "2026-07-08 05:00:00+00:00"
+    },
+    "family": "upstream",
+    "jacobian": false,
+    "seconds": 17.33746107800107,
+    "reconstruction_max_error": {}
+  },
+  {
+    "case": {
+      "case_id": "205_8357",
+      "split": "confirmation",
+      "system": "2026-09-14 03:00:00+00:00",
+      "point_id": 205,
+      "o": 8357,
+      "onset": "2026-09-14 11:00:00+00:00"
+    },
+    "family": "future_warning",
+    "jacobian": false,
+    "seconds": 28.46978828400097,
+    "reconstruction_max_error": {}
+  },
+  {
+    "case": {
+      "case_id": "205_8357",
+      "split": "confirmation",
+      "system": "2026-09-14 03:00:00+00:00",
+      "point_id": 205,
+      "o": 8357,
+      "onset": "2026-09-14 11:00:00+00:00"
+    },
+    "family": "past_warning",
+    "jacobian": false,
+    "seconds": 17.414077844998246,
+    "reconstruction_max_error": {}
+  },
+  {
+    "case": {
+      "case_id": "205_8357",
+      "split": "confirmation",
+      "system": "2026-09-14 03:00:00+00:00",
+      "point_id": 205,
+      "o": 8357,
+      "onset": "2026-09-14 11:00:00+00:00"
+    },
+    "family": "pressure",
+    "jacobian": false,
+    "seconds": 14.935634961999313,
+    "reconstruction_max_error": {}
+  },
+  {
+    "case": {
+      "case_id": "205_8357",
+      "split": "confirmation",
+      "system": "2026-09-14 03:00:00+00:00",
+      "point_id": 205,
+      "o": 8357,
+      "onset": "2026-09-14 11:00:00+00:00"
+    },
+    "family": "upstream",
+    "jacobian": false,
+    "seconds": 23.56355436299782,
+    "reconstruction_max_error": {}
+  },
+  {
+    "case": {
+      "case_id": "2155_8237",
+      "split": "confirmation",
+      "system": "2026-09-09 20:00:00+00:00",
+      "point_id": 2155,
+      "o": 8237,
+      "onset": "2026-09-09 11:00:00+00:00"
+    },
+    "family": "future_warning",
+    "jacobian": false,
+    "seconds": 25.823652939001477,
+    "reconstruction_max_error": {}
+  },
+  {
+    "case": {
+      "case_id": "2155_8237",
+      "split": "confirmation",
+      "system": "2026-09-09 20:00:00+00:00",
+      "point_id": 2155,
+      "o": 8237,
+      "onset": "2026-09-09 11:00:00+00:00"
+    },
+    "family": "past_warning",
+    "jacobian": false,
+    "seconds": 13.95177063400115,
+    "reconstruction_max_error": {}
+  },
+  {
+    "case": {
+      "case_id": "2155_8237",
+      "split": "confirmation",
+      "system": "2026-09-09 20:00:00+00:00",
+      "point_id": 2155,
+      "o": 8237,
+      "onset": "2026-09-09 11:00:00+00:00"
+    },
+    "family": "pressure",
+    "jacobian": false,
+    "seconds": 12.859476533998532,
+    "reconstruction_max_error": {}
+  },
+  {
+    "case": {
+      "case_id": "2155_8237",
+      "split": "confirmation",
+      "system": "2026-09-09 20:00:00+00:00",
+      "point_id": 2155,
+      "o": 8237,
+      "onset": "2026-09-09 11:00:00+00:00"
+    },
+    "family": "upstream",
+    "jacobian": false,
+    "seconds": 18.532670317999873,
+    "reconstruction_max_error": {}
+  },
+  {
+    "case": {
+      "case_id": "2548_5878",
+      "split": "discovery",
+      "system": "2026-06-02 21:00:00+00:00",
+      "point_id": 2548,
+      "o": 5878,
+      "onset": "2026-06-03 04:00:00+00:00"
+    },
+    "family": "future_warning",
+    "jacobian": false,
+    "seconds": 28.866454936000082,
+    "reconstruction_max_error": {}
+  },
+  {
+    "case": {
+      "case_id": "2548_5878",
+      "split": "discovery",
+      "system": "2026-06-02 21:00:00+00:00",
+      "point_id": 2548,
+      "o": 5878,
+      "onset": "2026-06-03 04:00:00+00:00"
+    },
+    "family": "past_warning",
+    "jacobian": false,
+    "seconds": 15.401365106001322,
+    "reconstruction_max_error": {}
+  },
+  {
+    "case": {
+      "case_id": "2548_5878",
+      "split": "discovery",
+      "system": "2026-06-02 21:00:00+00:00",
+      "point_id": 2548,
+      "o": 5878,
+      "onset": "2026-06-03 04:00:00+00:00"
+    },
+    "family": "pressure",
+    "jacobian": false,
+    "seconds": 14.172925938000844,
+    "reconstruction_max_error": {}
+  },
+  {
+    "case": {
+      "case_id": "2548_5878",
+      "split": "discovery",
+      "system": "2026-06-02 21:00:00+00:00",
+      "point_id": 2548,
+      "o": 5878,
+      "onset": "2026-06-03 04:00:00+00:00"
+    },
+    "family": "upstream",
+    "jacobian": false,
+    "seconds": 20.744403575001343,
+    "reconstruction_max_error": {}
+  },
+  {
+    "case": {
+      "case_id": "376_8423",
+      "split": "confirmation",
+      "system": "2026-09-16 23:00:00+00:00",
+      "point_id": 376,
+      "o": 8423,
+      "onset": "2026-09-17 05:00:00+00:00"
+    },
+    "family": "future_warning",
+    "jacobian": false,
+    "seconds": 26.413803857998573,
+    "reconstruction_max_error": {}
+  },
+  {
+    "case": {
+      "case_id": "376_8423",
+      "split": "confirmation",
+      "system": "2026-09-16 23:00:00+00:00",
+      "point_id": 376,
+      "o": 8423,
+      "onset": "2026-09-17 05:00:00+00:00"
+    },
+    "family": "past_warning",
+    "jacobian": false,
+    "seconds": 16.148890755001048,
+    "reconstruction_max_error": {}
+  },
+  {
+    "case": {
+      "case_id": "376_8423",
+      "split": "confirmation",
+      "system": "2026-09-16 23:00:00+00:00",
+      "point_id": 376,
+      "o": 8423,
+      "onset": "2026-09-17 05:00:00+00:00"
+    },
+    "family": "pressure",
+    "jacobian": false,
+    "seconds": 15.253174605000822,
+    "reconstruction_max_error": {}
+  },
+  {
+    "case": {
+      "case_id": "376_8423",
+      "split": "confirmation",
+      "system": "2026-09-16 23:00:00+00:00",
+      "point_id": 376,
+      "o": 8423,
+      "onset": "2026-09-17 05:00:00+00:00"
+    },
+    "family": "upstream",
+    "jacobian": false,
+    "seconds": 23.04118281100091,
+    "reconstruction_max_error": {}
+  },
+  {
+    "case": {
+      "case_id": "572_7960",
+      "split": "confirmation",
+      "system": "2026-08-28 22:00:00+00:00",
+      "point_id": 572,
+      "o": 7960,
+      "onset": "2026-08-28 22:00:00+00:00"
+    },
+    "family": "future_warning",
+    "jacobian": false,
+    "seconds": 19.914290791002713,
+    "reconstruction_max_error": {}
+  },
+  {
+    "case": {
+      "case_id": "572_7960",
+      "split": "confirmation",
+      "system": "2026-08-28 22:00:00+00:00",
+      "point_id": 572,
+      "o": 7960,
+      "onset": "2026-08-28 22:00:00+00:00"
+    },
+    "family": "past_warning",
+    "jacobian": false,
+    "seconds": 11.497820025000692,
+    "reconstruction_max_error": {}
+  },
+  {
+    "case": {
+      "case_id": "572_7960",
+      "split": "confirmation",
+      "system": "2026-08-28 22:00:00+00:00",
+      "point_id": 572,
+      "o": 7960,
+      "onset": "2026-08-28 22:00:00+00:00"
+    },
+    "family": "pressure",
+    "jacobian": false,
+    "seconds": 11.383632724999188,
+    "reconstruction_max_error": {}
+  },
+  {
+    "case": {
+      "case_id": "572_7960",
+      "split": "confirmation",
+      "system": "2026-08-28 22:00:00+00:00",
+      "point_id": 572,
+      "o": 7960,
+      "onset": "2026-08-28 22:00:00+00:00"
+    },
+    "family": "upstream",
+    "jacobian": false,
+    "seconds": 15.224009106997983,
+    "reconstruction_max_error": {}
+  },
+  {
+    "case": {
+      "case_id": "614_4589",
+      "split": "discovery",
+      "system": "2026-04-10 03:00:00+00:00",
+      "point_id": 614,
+      "o": 4589,
+      "onset": "2026-04-10 11:00:00+00:00"
+    },
+    "family": "future_warning",
+    "jacobian": false,
+    "seconds": 20.78801432199907,
+    "reconstruction_max_error": {}
+  },
+  {
+    "case": {
+      "case_id": "614_4589",
+      "split": "discovery",
+      "system": "2026-04-10 03:00:00+00:00",
+      "point_id": 614,
+      "o": 4589,
+      "onset": "2026-04-10 11:00:00+00:00"
+    },
+    "family": "past_warning",
+    "jacobian": false,
+    "seconds": 12.668495601003087,
+    "reconstruction_max_error": {}
+  },
+  {
+    "case": {
+      "case_id": "614_4589",
+      "split": "discovery",
+      "system": "2026-04-10 03:00:00+00:00",
+      "point_id": 614,
+      "o": 4589,
+      "onset": "2026-04-10 11:00:00+00:00"
+    },
+    "family": "pressure",
+    "jacobian": false,
+    "seconds": 11.469137924999814,
+    "reconstruction_max_error": {}
+  },
+  {
+    "case": {
+      "case_id": "614_4589",
+      "split": "discovery",
+      "system": "2026-04-10 03:00:00+00:00",
+      "point_id": 614,
+      "o": 4589,
+      "onset": "2026-04-10 11:00:00+00:00"
+    },
+    "family": "upstream",
+    "jacobian": false,
+    "seconds": 16.048561654002697,
+    "reconstruction_max_error": {}
+  },
+  {
+    "case": {
+      "case_id": "626_8137",
+      "split": "confirmation",
+      "system": "2026-09-05 03:00:00+00:00",
+      "point_id": 626,
+      "o": 8137,
+      "onset": "2026-09-05 07:00:00+00:00"
+    },
+    "family": "future_warning",
+    "jacobian": false,
+    "seconds": 23.2999351819999,
+    "reconstruction_max_error": {}
+  },
+  {
+    "case": {
+      "case_id": "626_8137",
+      "split": "confirmation",
+      "system": "2026-09-05 03:00:00+00:00",
+      "point_id": 626,
+      "o": 8137,
+      "onset": "2026-09-05 07:00:00+00:00"
+    },
+    "family": "past_warning",
+    "jacobian": false,
+    "seconds": 14.598169739001605,
+    "reconstruction_max_error": {}
+  },
+  {
+    "case": {
+      "case_id": "626_8137",
+      "split": "confirmation",
+      "system": "2026-09-05 03:00:00+00:00",
+      "point_id": 626,
+      "o": 8137,
+      "onset": "2026-09-05 07:00:00+00:00"
+    },
+    "family": "pressure",
+    "jacobian": false,
+    "seconds": 12.852771518999361,
+    "reconstruction_max_error": {}
+  },
+  {
+    "case": {
+      "case_id": "626_8137",
+      "split": "confirmation",
+      "system": "2026-09-05 03:00:00+00:00",
+      "point_id": 626,
+      "o": 8137,
+      "onset": "2026-09-05 07:00:00+00:00"
+    },
+    "family": "upstream",
+    "jacobian": false,
+    "seconds": 17.932790521001152,
+    "reconstruction_max_error": {}
+  },
+  {
+    "case": {
+      "case_id": "868_8595",
+      "split": "confirmation",
+      "system": "2026-09-24 05:00:00+00:00",
+      "point_id": 868,
+      "o": 8595,
+      "onset": "2026-09-24 09:00:00+00:00"
+    },
+    "family": "future_warning",
+    "jacobian": false,
+    "seconds": 21.746182360999228,
+    "reconstruction_max_error": {}
+  },
+  {
+    "case": {
+      "case_id": "868_8595",
+      "split": "confirmation",
+      "system": "2026-09-24 05:00:00+00:00",
+      "point_id": 868,
+      "o": 8595,
+      "onset": "2026-09-24 09:00:00+00:00"
+    },
+    "family": "past_warning",
+    "jacobian": false,
+    "seconds": 14.932214677999582,
+    "reconstruction_max_error": {}
+  },
+  {
+    "case": {
+      "case_id": "868_8595",
+      "split": "confirmation",
+      "system": "2026-09-24 05:00:00+00:00",
+      "point_id": 868,
+      "o": 8595,
+      "onset": "2026-09-24 09:00:00+00:00"
+    },
+    "family": "pressure",
+    "jacobian": false,
+    "seconds": 12.797961232001398,
+    "reconstruction_max_error": {}
+  },
+  {
+    "case": {
+      "case_id": "868_8595",
+      "split": "confirmation",
+      "system": "2026-09-24 05:00:00+00:00",
+      "point_id": 868,
+      "o": 8595,
+      "onset": "2026-09-24 09:00:00+00:00"
+    },
+    "family": "upstream",
+    "jacobian": false,
+    "seconds": 20.19384868400084,
+    "reconstruction_max_error": {}
+  },
+  {
+    "case": {
+      "case_id": "synthetic_16",
+      "split": "synthetic",
+      "system": "synthetic"
+    },
+    "family": "future_warning",
+    "jacobian": false,
+    "seconds": 31.205169824999757,
+    "reconstruction_max_error": {
+      "actual": {
+        "0_fwd_row0": 8.58306884765625e-06,
+        "0_fwd_row1": 7.62939453125e-06,
+        "1_fwd_row0": 1.7881393432617188e-07,
+        "1_fwd_row1": 2.384185791015625e-07,
+        "0_rev_row1": 1.049041748046875e-05,
+        "1_rev_row1": 3.5762786865234375e-07
+      },
+      "sham": {
+        "0_fwd_row0": 8.58306884765625e-06,
+        "0_fwd_row1": 7.62939453125e-06,
+        "1_fwd_row0": 2.384185791015625e-07,
+        "1_fwd_row1": 1.7881393432617188e-07,
+        "0_rev_row1": 1.1444091796875e-05,
+        "1_rev_row1": 5.364418029785156e-07
+      }
+    }
+  }
+]

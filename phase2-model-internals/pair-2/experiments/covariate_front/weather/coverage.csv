@@ -1,0 +1,9 @@
+split,cohort,n,n_stations,systems,calendar_blocks,eligible,early_upstream,geometric_near,median_pressure_delta_hpa
+confirmation,front,180,139,6,5,103,106,144,-0.41333008
+confirmation,ordinary,180,139,0,7,0,117,144,2.7227173
+confirmation,pressure_fall,41,39,0,4,0,30,35,-3.5698853
+confirmation,stable,161,129,0,7,0,114,128,2.1931763
+discovery,front,270,189,9,7,166,182,226,-0.84036255
+discovery,ordinary,270,189,0,25,0,167,226,1.8916016
+discovery,pressure_fall,186,139,0,16,0,107,153,-3.9881897
+discovery,stable,267,188,0,25,0,166,223,1.9072266

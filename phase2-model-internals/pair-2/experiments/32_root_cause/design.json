@@ -1,0 +1,51 @@
+{
+  "split_id": "69789a5e972c747a8d8f67f8491a64f50639e9b028ee26e50a87e1c830b1e30c",
+  "pilot_manifest_id": "ed344f6c2f340f1c416591da5246be5204f6c6e1e8243ef657ca96843f507cfe",
+  "weather_input": "/home/mfridrich/repos/ai-vis-lab-2026/data/austria_15km",
+  "historical_replacement_counts": {
+    "ordinary": 40,
+    "pre-front": 40
+  },
+  "discovery_counts": {
+    "ordinary": 28,
+    "pre-front": 23
+  },
+  "confirmation_counts": {
+    "ordinary": 20,
+    "pre-front": 20
+  },
+  "min_origin_gap_hours": 72,
+  "prefer_history_gap_hours": 672,
+  "resampling": "weather event or ordinary calendar week, with 28-day calendar sensitivity analysis",
+  "dominance_min_fraction": 0.5,
+  "bootstrap_seed": 1907,
+  "floor_c": 0.0001,
+  "primary_leads": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+  ],
+  "primary_scaled_amplitude": 0.125,
+  "split_method": "All eligible front blocks and saved ordinary weeks occur among the 80 replacements. Four front events and two ordinary weeks per season were reserved before model ranking. Confirmation uses different case IDs within those reserved blocks. Discovery excludes held-out blocks and starts within 72 hours of confirmation."
+}

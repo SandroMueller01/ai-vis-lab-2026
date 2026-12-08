@@ -1,0 +1,145 @@
+route,paired_examples,stage,contrast,mean_l2,low_l2,high_l2
+Past pulse,0,layer 0 target attention,Matched history,0.1223774,0.1111593,0.1344804
+Past pulse,0,target pre-head,Matched history,0.01245355,0.01039645,0.01517944
+Past pulse,0,layer 0 target attention,Shifted history,0.1223774,0.1111593,0.1344804
+Past pulse,0,target pre-head,Shifted history,0.01245355,0.01039645,0.01517944
+Past pulse,0,layer 0 target attention,Matched − shifted,0,0,0
+Past pulse,0,target pre-head,Matched − shifted,0,0,0
+Past pulse,1,layer 0 target attention,Matched history,0.1220529,0.1106972,0.1343004
+Past pulse,1,target pre-head,Matched history,0.01230014,0.01061948,0.01454789
+Past pulse,1,layer 0 target attention,Shifted history,0.1220524,0.1106969,0.1343002
+Past pulse,1,target pre-head,Shifted history,0.0122886,0.01050918,0.0147911
+Past pulse,1,layer 0 target attention,Matched − shifted,1.047596e-06,6.282017e-07,1.629671e-06
+Past pulse,1,target pre-head,Matched − shifted,0.0007043781,0.0004036666,0.001077989
+Past pulse,2,layer 0 target attention,Matched history,0.1213808,0.1099946,0.1339864
+Past pulse,2,target pre-head,Matched history,0.01249534,0.01076577,0.01451389
+Past pulse,2,layer 0 target attention,Shifted history,0.1213797,0.1099949,0.1339857
+Past pulse,2,target pre-head,Shifted history,0.01227749,0.01067821,0.014186
+Past pulse,2,layer 0 target attention,Matched − shifted,2.293139e-06,1.222393e-06,3.323512e-06
+Past pulse,2,target pre-head,Matched − shifted,0.0007541187,0.0004949116,0.00105905
+Past pulse,4,layer 0 target attention,Matched history,0.1201262,0.1082011,0.1337864
+Past pulse,4,target pre-head,Matched history,0.01263415,0.008880334,0.01661775
+Past pulse,4,layer 0 target attention,Shifted history,0.1201249,0.1081998,0.1337852
+Past pulse,4,target pre-head,Shifted history,0.01231783,0.008514406,0.01637677
+Past pulse,4,layer 0 target attention,Matched − shifted,2.823514e-06,1.774847e-06,3.736538e-06
+Past pulse,4,target pre-head,Matched − shifted,0.00122839,0.0009430762,0.001526524
+Past pulse,8,layer 0 target attention,Matched history,0.1192153,0.1069401,0.1332989
+Past pulse,8,target pre-head,Matched history,0.01775775,0.00867959,0.03078926
+Past pulse,8,layer 0 target attention,Shifted history,0.1192141,0.1069392,0.1332977
+Past pulse,8,target pre-head,Shifted history,0.01827528,0.008685781,0.03225253
+Past pulse,8,layer 0 target attention,Matched − shifted,3.256708e-06,2.463515e-06,3.95998e-06
+Past pulse,8,target pre-head,Matched − shifted,0.00201136,0.001297292,0.003284888
+Past pulse,16,layer 0 target attention,Matched history,0.1187164,0.1060712,0.1330733
+Past pulse,16,target pre-head,Matched history,0.01855329,0.01309833,0.02557931
+Past pulse,16,layer 0 target attention,Shifted history,0.1187156,0.1060696,0.1330732
+Past pulse,16,target pre-head,Shifted history,0.01817812,0.01353137,0.02421634
+Past pulse,16,layer 0 target attention,Matched − shifted,3.397942e-06,2.24618e-06,4.624082e-06
+Past pulse,16,target pre-head,Matched − shifted,0.004399642,0.003441306,0.00539932
+Future warning,0,layer 0 covariate reverse cell,Matched history,0.1241959,0.1241959,0.1241959
+Future warning,0,layer 0 target attention,Matched history,0.1238768,0.1049733,0.1409781
+Future warning,0,target pre-head,Matched history,0.02392833,0.01766811,0.03025726
+Future warning,0,layer 0 covariate reverse cell,Shifted history,0.1241959,0.1241959,0.1241959
+Future warning,0,layer 0 target attention,Shifted history,0.1238768,0.1049733,0.1409781
+Future warning,0,target pre-head,Shifted history,0.02392833,0.01766811,0.03025726
+Future warning,0,layer 0 covariate reverse cell,Matched − shifted,0,0,0
+Future warning,0,layer 0 target attention,Matched − shifted,0,0,0
+Future warning,0,target pre-head,Matched − shifted,0,0,0
+Future warning,1,layer 0 covariate reverse cell,Matched history,0.1241959,0.1241959,0.1241959
+Future warning,1,layer 0 target attention,Matched history,0.1234615,0.1045193,0.1404826
+Future warning,1,target pre-head,Matched history,0.02716742,0.02101806,0.0342129
+Future warning,1,layer 0 covariate reverse cell,Shifted history,0.1241959,0.1241959,0.1241959
+Future warning,1,layer 0 target attention,Shifted history,0.1234561,0.1045034,0.1404949
+Future warning,1,target pre-head,Shifted history,0.02468343,0.01936716,0.03076407
+Future warning,1,layer 0 covariate reverse cell,Matched − shifted,0,0,0
+Future warning,1,layer 0 target attention,Matched − shifted,9.626258e-05,5.799866e-05,0.0001338218
+Future warning,1,target pre-head,Matched − shifted,0.006829925,0.005194138,0.009021968
+Future warning,2,layer 0 covariate reverse cell,Matched history,0.1241959,0.1241959,0.1241959
+Future warning,2,layer 0 target attention,Matched history,0.123324,0.1046478,0.1401573
+Future warning,2,target pre-head,Matched history,0.04332049,0.03383304,0.05226458
+Future warning,2,layer 0 covariate reverse cell,Shifted history,0.1241959,0.1241959,0.1241959
+Future warning,2,layer 0 target attention,Shifted history,0.1233201,0.1046187,0.1401659
+Future warning,2,target pre-head,Shifted history,0.02636267,0.02088644,0.03271269
+Future warning,2,layer 0 covariate reverse cell,Matched − shifted,0,0,0
+Future warning,2,layer 0 target attention,Matched − shifted,8.527775e-05,5.593088e-05,0.0001150316
+Future warning,2,target pre-head,Matched − shifted,0.02355471,0.0148651,0.03206839
+Future warning,4,layer 0 covariate reverse cell,Matched history,0.1241959,0.1241959,0.1241959
+Future warning,4,layer 0 target attention,Matched history,0.1237537,0.1051077,0.1404219
+Future warning,4,target pre-head,Matched history,0.4087439,0.1998861,0.6256381
+Future warning,4,layer 0 covariate reverse cell,Shifted history,0.1241959,0.1241959,0.1241959
+Future warning,4,layer 0 target attention,Shifted history,0.1237447,0.1051031,0.1403936
+Future warning,4,target pre-head,Shifted history,0.03433321,0.02798163,0.04281675
+Future warning,4,layer 0 covariate reverse cell,Matched − shifted,0,0,0
+Future warning,4,layer 0 target attention,Matched − shifted,0.0001103199,8.086898e-05,0.0001414485
+Future warning,4,target pre-head,Matched − shifted,0.396295,0.1830368,0.6164606
+Future warning,8,layer 0 covariate reverse cell,Matched history,0.1241959,0.1241959,0.1241959
+Future warning,8,layer 0 target attention,Matched history,0.1230603,0.1047336,0.1396105
+Future warning,8,target pre-head,Matched history,0.4402882,0.2312956,0.620123
+Future warning,8,layer 0 covariate reverse cell,Shifted history,0.1241959,0.1241959,0.1241959
+Future warning,8,layer 0 target attention,Shifted history,0.123046,0.1047104,0.139574
+Future warning,8,target pre-head,Shifted history,0.05004309,0.03394403,0.06874096
+Future warning,8,layer 0 covariate reverse cell,Matched − shifted,0,0,0
+Future warning,8,layer 0 target attention,Matched − shifted,0.000171544,0.0001145251,0.0002368762
+Future warning,8,target pre-head,Matched − shifted,0.4397512,0.22761,0.6171496
+Future warning,16,layer 0 covariate reverse cell,Matched history,0.1241959,0.1241959,0.1241959
+Future warning,16,layer 0 target attention,Matched history,0.1217515,0.1029936,0.1382708
+Future warning,16,target pre-head,Matched history,0.336513,0.2388178,0.4724572
+Future warning,16,layer 0 covariate reverse cell,Shifted history,0.1241959,0.1241959,0.1241959
+Future warning,16,layer 0 target attention,Shifted history,0.1217749,0.102984,0.1382895
+Future warning,16,target pre-head,Shifted history,0.1128051,0.09063053,0.1354135
+Future warning,16,layer 0 covariate reverse cell,Matched − shifted,0,0,0
+Future warning,16,layer 0 target attention,Matched − shifted,0.0001952977,0.0001245333,0.0002910813
+Future warning,16,target pre-head,Matched − shifted,0.3926299,0.2756947,0.5434932
+Future marker,0,layer 0 covariate reverse cell,Matched history,0.002464755,0.002464755,0.002464755
+Future marker,0,layer 0 target attention,Matched history,0.0004547947,0.0003449338,0.0005416572
+Future marker,0,target pre-head,Matched history,0.02621677,0.02172725,0.03411803
+Future marker,0,layer 0 covariate reverse cell,Shifted history,0.002464755,0.002464755,0.002464755
+Future marker,0,layer 0 target attention,Shifted history,0.0004547947,0.0003449338,0.0005416572
+Future marker,0,target pre-head,Shifted history,0.02621677,0.02172725,0.03411803
+Future marker,0,layer 0 covariate reverse cell,Matched − shifted,0,0,0
+Future marker,0,layer 0 target attention,Matched − shifted,0,0,0
+Future marker,0,target pre-head,Matched − shifted,0,0,0
+Future marker,1,layer 0 covariate reverse cell,Matched history,0.002464755,0.002464755,0.002464755
+Future marker,1,layer 0 target attention,Matched history,0.0004553742,0.0003441482,0.0005416948
+Future marker,1,target pre-head,Matched history,0.03290662,0.02288735,0.04583517
+Future marker,1,layer 0 covariate reverse cell,Shifted history,0.002464755,0.002464755,0.002464755
+Future marker,1,layer 0 target attention,Shifted history,0.0004553495,0.0003441215,0.0005416727
+Future marker,1,target pre-head,Shifted history,0.02466252,0.01987067,0.03149873
+Future marker,1,layer 0 covariate reverse cell,Matched − shifted,0,0,0
+Future marker,1,layer 0 target attention,Matched − shifted,1.25889e-07,8.847069e-08,1.666841e-07
+Future marker,1,target pre-head,Matched − shifted,0.01389961,0.00628205,0.02606971
+Future marker,2,layer 0 covariate reverse cell,Matched history,0.002464755,0.002464755,0.002464755
+Future marker,2,layer 0 target attention,Matched history,0.00045561,0.000343734,0.0005415267
+Future marker,2,target pre-head,Matched history,0.132197,0.0387701,0.2236472
+Future marker,2,layer 0 covariate reverse cell,Shifted history,0.002464755,0.002464755,0.002464755
+Future marker,2,layer 0 target attention,Shifted history,0.0004555864,0.0003436953,0.0005415104
+Future marker,2,target pre-head,Shifted history,0.02466919,0.01934502,0.03069967
+Future marker,2,layer 0 covariate reverse cell,Matched − shifted,0,0,0
+Future marker,2,layer 0 target attention,Matched − shifted,2.280502e-07,1.407986e-07,3.051627e-07
+Future marker,2,target pre-head,Matched − shifted,0.1154145,0.02294721,0.2072352
+Future marker,4,layer 0 covariate reverse cell,Matched history,0.002464755,0.002464755,0.002464755
+Future marker,4,layer 0 target attention,Matched history,0.0004564357,0.0003436168,0.0005410861
+Future marker,4,target pre-head,Matched history,0.4335929,0.2902395,0.5639159
+Future marker,4,layer 0 covariate reverse cell,Shifted history,0.002464755,0.002464755,0.002464755
+Future marker,4,layer 0 target attention,Shifted history,0.0004563888,0.000343549,0.000541043
+Future marker,4,target pre-head,Shifted history,0.02955235,0.02640374,0.03410211
+Future marker,4,layer 0 covariate reverse cell,Matched − shifted,0,0,0
+Future marker,4,layer 0 target attention,Matched − shifted,2.266261e-07,1.799104e-07,2.694959e-07
+Future marker,4,target pre-head,Matched − shifted,0.4178199,0.2749796,0.5505646
+Future marker,8,layer 0 covariate reverse cell,Matched history,0.002464755,0.002464755,0.002464755
+Future marker,8,layer 0 target attention,Matched history,0.0004558598,0.0003430408,0.0005379043
+Future marker,8,target pre-head,Matched history,0.4855759,0.2914389,0.6697655
+Future marker,8,layer 0 covariate reverse cell,Shifted history,0.002464755,0.002464755,0.002464755
+Future marker,8,layer 0 target attention,Shifted history,0.0004558277,0.0003430377,0.0005378397
+Future marker,8,target pre-head,Shifted history,0.06528234,0.0316134,0.1214073
+Future marker,8,layer 0 covariate reverse cell,Matched − shifted,0,0,0
+Future marker,8,layer 0 target attention,Matched − shifted,2.218389e-07,1.447928e-07,3.190583e-07
+Future marker,8,target pre-head,Matched − shifted,0.4676433,0.2783071,0.6554645
+Future marker,16,layer 0 covariate reverse cell,Matched history,0.002464755,0.002464755,0.002464755
+Future marker,16,layer 0 target attention,Matched history,0.000454918,0.0003421898,0.0005350142
+Future marker,16,target pre-head,Matched history,0.3328396,0.2450517,0.4206325
+Future marker,16,layer 0 covariate reverse cell,Shifted history,0.002464755,0.002464755,0.002464755
+Future marker,16,layer 0 target attention,Shifted history,0.0004549286,0.0003421684,0.0005350461
+Future marker,16,target pre-head,Shifted history,0.06724881,0.05784577,0.0769387
+Future marker,16,layer 0 covariate reverse cell,Matched − shifted,0,0,0
+Future marker,16,layer 0 target attention,Matched − shifted,2.88822e-07,1.912844e-07,4.150219e-07
+Future marker,16,target pre-head,Matched − shifted,0.3226471,0.2270935,0.4172143

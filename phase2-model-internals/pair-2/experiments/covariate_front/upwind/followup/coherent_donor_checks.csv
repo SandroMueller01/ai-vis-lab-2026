@@ -1,0 +1,9 @@
+case_id,cohort,clock,event_clock,stations,donor_found
+history_1788_2379,front,-10.0,9,47,False
+history_1788_4251,control,,9,0,False
+history_575_3743,front,,9,0,False
+history_184_2835,control,28.0,9,14,False
+history_3064_7179,front,7.0,6,10,True
+history_1230_8308,control,,6,0,False
+history_2704_9583,front,-12.0,8,30,False
+history_575_8864,control,-12.0,8,14,False

@@ -1,0 +1,30 @@
+{
+  "case_id": "1206_4211",
+  "inputs": "weather target with a strong added ramp, past pressure and future marker",
+  "parity_max_abs_c": 0.0,
+  "no_op_max_abs_c": 0.0,
+  "diff": true,
+  "groups": [
+    1,
+    1,
+    1
+  ],
+  "target_rows": [
+    0
+  ],
+  "known_rows": [
+    2
+  ],
+  "quantile_crossings": 0,
+  "seconds": 5.036548239000695,
+  "reconstruction_max_error": {
+    "0_fwd_row0": 8.58306884765625e-06,
+    "0_fwd_row1": 1.1444091796875e-05,
+    "0_fwd_row2": 6.67572021484375e-06,
+    "1_fwd_row0": 2.384185791015625e-07,
+    "1_fwd_row1": 1.7881393432617188e-07,
+    "1_fwd_row2": 2.384185791015625e-07,
+    "0_rev_row2": 1.621246337890625e-05,
+    "1_rev_row2": 3.5762786865234375e-07
+  }
+}

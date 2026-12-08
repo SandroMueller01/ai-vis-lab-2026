@@ -1,0 +1,1563 @@
+scope,metric,h,n,weight
+pooled 15 km,remaining_h,0.0,651,7858.333333333333
+pooled 15 km,remaining_h,1.0,747,9393.666666666666
+pooled 15 km,remaining_h,2.0,692,8460.833333333332
+pooled 15 km,remaining_h,3.0,577,7176.666666666666
+pooled 15 km,remaining_h,4.0,536,6793.666666666665
+pooled 15 km,remaining_h,5.0,543,6671.333333333333
+pooled 15 km,remaining_h,6.0,639,7718.833333333332
+pooled 15 km,remaining_h,7.0,710,8893.333333333332
+pooled 15 km,remaining_h,8.0,680,8417.833333333334
+pooled 15 km,remaining_h,9.0,573,7177.5
+pooled 15 km,remaining_h,10.0,545,6861.166666666666
+pooled 15 km,remaining_h,11.0,551,6754.833333333333
+pooled 15 km,transit_h,1.0,10,132.66666666666666
+pooled 15 km,transit_h,2.0,19,232.0
+pooled 15 km,transit_h,3.0,15,174.5
+pooled 15 km,transit_h,4.0,12,154.49999999999997
+pooled 15 km,transit_h,5.0,14,165.5
+pooled 15 km,transit_h,6.0,7,90.0
+pooled 15 km,transit_h,7.0,9,109.33333333333333
+pooled 15 km,transit_h,8.0,9,107.49999999999999
+pooled 15 km,transit_h,9.0,6,93.66666666666666
+pooled 15 km,transit_h,10.0,18,210.5
+pooled 15 km,transit_h,11.0,25,269.49999999999994
+pooled 15 km,transit_h,12.0,22,262.83333333333337
+pooled 15 km,transit_h,13.0,29,363.49999999999994
+pooled 15 km,transit_h,14.0,18,245.0
+pooled 15 km,transit_h,15.0,23,267.66666666666663
+pooled 15 km,transit_h,16.0,43,545.0
+pooled 15 km,transit_h,17.0,36,400.6666666666666
+pooled 15 km,transit_h,18.0,47,577.3333333333334
+pooled 15 km,transit_h,19.0,45,612.3333333333335
+pooled 15 km,transit_h,20.0,85,1009.3333333333335
+pooled 15 km,transit_h,21.0,88,1119.8333333333335
+pooled 15 km,transit_h,22.0,120,1473.6666666666667
+pooled 15 km,transit_h,23.0,168,2248.5
+pooled 15 km,transit_h,24.0,188,2445.833333333333
+pooled 15 km,transit_h,25.0,204,2481.5
+pooled 15 km,transit_h,26.0,222,2837.0
+pooled 15 km,transit_h,27.0,221,2777.3333333333335
+pooled 15 km,transit_h,28.0,196,2367.3333333333326
+pooled 15 km,transit_h,29.0,210,2566.833333333333
+pooled 15 km,transit_h,30.0,205,2510.9999999999995
+pooled 15 km,transit_h,31.0,212,2591.333333333333
+pooled 15 km,transit_h,32.0,213,2710.0
+pooled 15 km,transit_h,33.0,166,1889.1666666666665
+pooled 15 km,transit_h,34.0,156,1923.833333333333
+pooled 15 km,transit_h,35.0,220,2759.833333333333
+pooled 15 km,transit_h,36.0,363,4384.666666666666
+pooled 15 km,transit_h,37.0,352,4307.5
+pooled 15 km,transit_h,38.0,363,4407.166666666666
+pooled 15 km,transit_h,39.0,324,3988.8333333333335
+pooled 15 km,transit_h,40.0,346,4385.166666666666
+pooled 15 km,transit_h,41.0,351,4397.499999999999
+pooled 15 km,transit_h,42.0,393,4957.666666666666
+pooled 15 km,transit_h,43.0,395,4983.5
+pooled 15 km,transit_h,44.0,368,4560.333333333334
+pooled 15 km,transit_h,45.0,332,4030.499999999999
+pooled 15 km,transit_h,46.0,298,3688.0
+pooled 15 km,transit_h,47.0,278,3360.8333333333335
+pooled 15 km,cue_age_h,1.0,43,501.83333333333326
+pooled 15 km,cue_age_h,2.0,25,333.1666666666666
+pooled 15 km,cue_age_h,3.0,26,321.66666666666663
+pooled 15 km,cue_age_h,4.0,15,184.66666666666666
+pooled 15 km,cue_age_h,5.0,7,74.99999999999999
+pooled 15 km,cue_age_h,6.0,17,193.66666666666666
+pooled 15 km,cue_age_h,7.0,23,291.83333333333326
+pooled 15 km,cue_age_h,8.0,21,259.5
+pooled 15 km,cue_age_h,9.0,29,367.9999999999999
+pooled 15 km,cue_age_h,10.0,28,323.83333333333326
+pooled 15 km,cue_age_h,11.0,48,604.6666666666666
+pooled 15 km,cue_age_h,12.0,35,445.83333333333326
+pooled 15 km,cue_age_h,13.0,39,515.9999999999999
+pooled 15 km,cue_age_h,14.0,72,921.6666666666665
+pooled 15 km,cue_age_h,15.0,53,623.3333333333335
+pooled 15 km,cue_age_h,16.0,70,871.8333333333335
+pooled 15 km,cue_age_h,17.0,123,1576.1666666666663
+pooled 15 km,cue_age_h,18.0,146,1898.9999999999995
+pooled 15 km,cue_age_h,19.0,141,1750.5
+pooled 15 km,cue_age_h,20.0,188,2245.0
+pooled 15 km,cue_age_h,21.0,136,1764.833333333333
+pooled 15 km,cue_age_h,22.0,165,1997.833333333333
+pooled 15 km,cue_age_h,23.0,192,2415.5
+pooled 15 km,cue_age_h,24.0,233,2896.5000000000005
+pooled 15 km,cue_age_h,25.0,213,2716.166666666666
+pooled 15 km,cue_age_h,26.0,229,2857.3333333333335
+pooled 15 km,cue_age_h,27.0,187,2308.1666666666665
+pooled 15 km,cue_age_h,28.0,179,2206.0
+pooled 15 km,cue_age_h,29.0,215,2547.166666666666
+pooled 15 km,cue_age_h,30.0,231,2786.499999999999
+pooled 15 km,cue_age_h,31.0,232,2916.666666666667
+pooled 15 km,cue_age_h,32.0,290,3642.166666666667
+pooled 15 km,cue_age_h,33.0,266,3352.166666666667
+pooled 15 km,cue_age_h,34.0,394,4946.5
+pooled 15 km,cue_age_h,35.0,553,6731.666666666666
+pooled 15 km,cue_age_h,36.0,2580,31785.666666666668
+2022-23,remaining_h,0.0,353,4328.333333333333
+2022-23,remaining_h,1.0,411,5104.0
+2022-23,remaining_h,2.0,398,4920.833333333333
+2022-23,remaining_h,3.0,342,4146.0
+2022-23,remaining_h,4.0,282,3680.5
+2022-23,remaining_h,5.0,302,3717.4999999999995
+2022-23,remaining_h,6.0,345,4223.0
+2022-23,remaining_h,7.0,379,4674.0
+2022-23,remaining_h,8.0,376,4748.333333333334
+2022-23,remaining_h,9.0,349,4250.666666666666
+2022-23,remaining_h,10.0,288,3713.8333333333335
+2022-23,remaining_h,11.0,313,3853.5
+2022-23,transit_h,1.0,5,62.66666666666666
+2022-23,transit_h,2.0,11,131.0
+2022-23,transit_h,3.0,10,105.49999999999999
+2022-23,transit_h,4.0,8,110.16666666666666
+2022-23,transit_h,5.0,9,103.16666666666666
+2022-23,transit_h,6.0,5,62.833333333333336
+2022-23,transit_h,7.0,6,68.16666666666666
+2022-23,transit_h,8.0,5,52.333333333333336
+2022-23,transit_h,9.0,5,84.99999999999999
+2022-23,transit_h,10.0,2,38.666666666666664
+2022-23,transit_h,11.0,5,63.83333333333333
+2022-23,transit_h,12.0,12,160.0
+2022-23,transit_h,13.0,20,251.83333333333337
+2022-23,transit_h,14.0,9,140.0
+2022-23,transit_h,15.0,8,91.83333333333333
+2022-23,transit_h,16.0,19,240.16666666666669
+2022-23,transit_h,17.0,23,234.8333333333334
+2022-23,transit_h,18.0,31,372.1666666666665
+2022-23,transit_h,19.0,27,368.99999999999994
+2022-23,transit_h,20.0,48,586.5
+2022-23,transit_h,21.0,53,697.3333333333334
+2022-23,transit_h,22.0,76,961.8333333333334
+2022-23,transit_h,23.0,106,1374.6666666666665
+2022-23,transit_h,24.0,117,1488.6666666666663
+2022-23,transit_h,25.0,128,1542.0
+2022-23,transit_h,26.0,144,1775.1666666666665
+2022-23,transit_h,27.0,136,1757.3333333333333
+2022-23,transit_h,28.0,100,1214.666666666666
+2022-23,transit_h,29.0,94,1170.166666666666
+2022-23,transit_h,30.0,106,1336.8333333333333
+2022-23,transit_h,31.0,116,1340.9999999999998
+2022-23,transit_h,32.0,116,1462.9999999999998
+2022-23,transit_h,33.0,99,1113.4999999999998
+2022-23,transit_h,34.0,87,1055.833333333333
+2022-23,transit_h,35.0,108,1305.1666666666663
+2022-23,transit_h,36.0,202,2471.0
+2022-23,transit_h,37.0,203,2453.1666666666665
+2022-23,transit_h,38.0,203,2458.5
+2022-23,transit_h,39.0,186,2296.5
+2022-23,transit_h,40.0,185,2441.666666666667
+2022-23,transit_h,41.0,178,2215.333333333333
+2022-23,transit_h,42.0,206,2689.4999999999995
+2022-23,transit_h,43.0,204,2601.1666666666665
+2022-23,transit_h,44.0,191,2435.5
+2022-23,transit_h,45.0,203,2400.833333333333
+2022-23,transit_h,46.0,158,1985.3333333333333
+2022-23,transit_h,47.0,165,1985.166666666667
+2022-23,cue_age_h,1.0,22,241.83333333333337
+2022-23,cue_age_h,2.0,17,231.16666666666666
+2022-23,cue_age_h,3.0,10,136.16666666666666
+2022-23,cue_age_h,4.0,12,148.0
+2022-23,cue_age_h,5.0,4,44.5
+2022-23,cue_age_h,6.0,11,139.83333333333334
+2022-23,cue_age_h,7.0,14,188.16666666666669
+2022-23,cue_age_h,8.0,13,178.33333333333334
+2022-23,cue_age_h,9.0,8,97.0
+2022-23,cue_age_h,10.0,12,154.0
+2022-23,cue_age_h,11.0,29,381.1666666666666
+2022-23,cue_age_h,12.0,25,313.66666666666663
+2022-23,cue_age_h,13.0,20,270.6666666666667
+2022-23,cue_age_h,14.0,41,536.0
+2022-23,cue_age_h,15.0,30,325.83333333333326
+2022-23,cue_age_h,16.0,43,539.8333333333334
+2022-23,cue_age_h,17.0,88,1099.3333333333333
+2022-23,cue_age_h,18.0,88,1098.4999999999998
+2022-23,cue_age_h,19.0,86,1065.9999999999998
+2022-23,cue_age_h,20.0,110,1329.666666666666
+2022-23,cue_age_h,21.0,64,841.8333333333333
+2022-23,cue_age_h,22.0,80,999.9999999999998
+2022-23,cue_age_h,23.0,114,1383.8333333333333
+2022-23,cue_age_h,24.0,148,1830.8333333333333
+2022-23,cue_age_h,25.0,115,1374.9999999999998
+2022-23,cue_age_h,26.0,139,1718.3333333333335
+2022-23,cue_age_h,27.0,107,1349.8333333333333
+2022-23,cue_age_h,28.0,97,1193.4999999999998
+2022-23,cue_age_h,29.0,108,1300.1666666666663
+2022-23,cue_age_h,30.0,117,1400.3333333333328
+2022-23,cue_age_h,31.0,133,1691.0
+2022-23,cue_age_h,32.0,176,2237.333333333333
+2022-23,cue_age_h,33.0,145,1832.5
+2022-23,cue_age_h,34.0,216,2750.5000000000005
+2022-23,cue_age_h,35.0,296,3590.333333333333
+2022-23,cue_age_h,36.0,1400,17345.5
+2025-26,remaining_h,0.0,298,3530.0
+2025-26,remaining_h,1.0,336,4289.666666666666
+2025-26,remaining_h,2.0,294,3539.9999999999995
+2025-26,remaining_h,3.0,235,3030.666666666667
+2025-26,remaining_h,4.0,254,3113.166666666666
+2025-26,remaining_h,5.0,241,2953.8333333333335
+2025-26,remaining_h,6.0,294,3495.8333333333326
+2025-26,remaining_h,7.0,331,4219.333333333333
+2025-26,remaining_h,8.0,304,3669.5
+2025-26,remaining_h,9.0,224,2926.833333333334
+2025-26,remaining_h,10.0,257,3147.333333333333
+2025-26,remaining_h,11.0,238,2901.333333333333
+2025-26,transit_h,1.0,5,70.0
+2025-26,transit_h,2.0,8,101.0
+2025-26,transit_h,3.0,5,68.99999999999999
+2025-26,transit_h,4.0,4,44.33333333333333
+2025-26,transit_h,5.0,5,62.33333333333333
+2025-26,transit_h,6.0,2,27.166666666666664
+2025-26,transit_h,7.0,3,41.166666666666664
+2025-26,transit_h,8.0,4,55.16666666666666
+2025-26,transit_h,9.0,1,8.666666666666666
+2025-26,transit_h,10.0,16,171.83333333333331
+2025-26,transit_h,11.0,20,205.66666666666669
+2025-26,transit_h,12.0,10,102.83333333333331
+2025-26,transit_h,13.0,9,111.66666666666666
+2025-26,transit_h,14.0,9,104.99999999999999
+2025-26,transit_h,15.0,15,175.83333333333337
+2025-26,transit_h,16.0,24,304.8333333333333
+2025-26,transit_h,17.0,13,165.83333333333331
+2025-26,transit_h,18.0,16,205.16666666666666
+2025-26,transit_h,19.0,18,243.33333333333334
+2025-26,transit_h,20.0,37,422.8333333333332
+2025-26,transit_h,21.0,35,422.49999999999994
+2025-26,transit_h,22.0,44,511.8333333333332
+2025-26,transit_h,23.0,62,873.8333333333335
+2025-26,transit_h,24.0,71,957.1666666666669
+2025-26,transit_h,25.0,76,939.5
+2025-26,transit_h,26.0,78,1061.8333333333333
+2025-26,transit_h,27.0,85,1020.0000000000001
+2025-26,transit_h,28.0,96,1152.6666666666665
+2025-26,transit_h,29.0,116,1396.6666666666663
+2025-26,transit_h,30.0,99,1174.1666666666663
+2025-26,transit_h,31.0,96,1250.3333333333333
+2025-26,transit_h,32.0,97,1246.9999999999998
+2025-26,transit_h,33.0,67,775.6666666666666
+2025-26,transit_h,34.0,69,868.0000000000001
+2025-26,transit_h,35.0,112,1454.6666666666667
+2025-26,transit_h,36.0,161,1913.6666666666667
+2025-26,transit_h,37.0,149,1854.3333333333335
+2025-26,transit_h,38.0,160,1948.6666666666667
+2025-26,transit_h,39.0,138,1692.3333333333333
+2025-26,transit_h,40.0,161,1943.5
+2025-26,transit_h,41.0,173,2182.166666666666
+2025-26,transit_h,42.0,187,2268.1666666666665
+2025-26,transit_h,43.0,191,2382.333333333333
+2025-26,transit_h,44.0,177,2124.833333333333
+2025-26,transit_h,45.0,129,1629.6666666666665
+2025-26,transit_h,46.0,140,1702.666666666667
+2025-26,transit_h,47.0,113,1375.6666666666667
+2025-26,cue_age_h,1.0,21,260.0
+2025-26,cue_age_h,2.0,8,102.0
+2025-26,cue_age_h,3.0,16,185.5
+2025-26,cue_age_h,4.0,3,36.666666666666664
+2025-26,cue_age_h,5.0,3,30.499999999999996
+2025-26,cue_age_h,6.0,6,53.833333333333336
+2025-26,cue_age_h,7.0,9,103.66666666666666
+2025-26,cue_age_h,8.0,8,81.16666666666666
+2025-26,cue_age_h,9.0,21,271.0
+2025-26,cue_age_h,10.0,16,169.83333333333331
+2025-26,cue_age_h,11.0,19,223.50000000000003
+2025-26,cue_age_h,12.0,10,132.16666666666666
+2025-26,cue_age_h,13.0,19,245.33333333333334
+2025-26,cue_age_h,14.0,31,385.6666666666665
+2025-26,cue_age_h,15.0,23,297.5
+2025-26,cue_age_h,16.0,27,331.99999999999994
+2025-26,cue_age_h,17.0,35,476.83333333333326
+2025-26,cue_age_h,18.0,58,800.5
+2025-26,cue_age_h,19.0,55,684.5000000000003
+2025-26,cue_age_h,20.0,78,915.3333333333335
+2025-26,cue_age_h,21.0,72,922.9999999999998
+2025-26,cue_age_h,22.0,85,997.8333333333334
+2025-26,cue_age_h,23.0,78,1031.6666666666667
+2025-26,cue_age_h,24.0,85,1065.6666666666665
+2025-26,cue_age_h,25.0,98,1341.1666666666665
+2025-26,cue_age_h,26.0,90,1138.9999999999995
+2025-26,cue_age_h,27.0,80,958.3333333333333
+2025-26,cue_age_h,28.0,82,1012.4999999999999
+2025-26,cue_age_h,29.0,107,1246.9999999999998
+2025-26,cue_age_h,30.0,114,1386.1666666666665
+2025-26,cue_age_h,31.0,99,1225.6666666666663
+2025-26,cue_age_h,32.0,114,1404.8333333333333
+2025-26,cue_age_h,33.0,121,1519.6666666666667
+2025-26,cue_age_h,34.0,178,2196.0
+2025-26,cue_age_h,35.0,257,3141.333333333333
+2025-26,cue_age_h,36.0,1180,14440.166666666666
+2025-26-vienna-5km,remaining_h,0.0,10,10.0
+2025-26-vienna-5km,remaining_h,1.0,11,11.0
+2025-26-vienna-5km,remaining_h,2.0,16,16.0
+2025-26-vienna-5km,remaining_h,3.0,6,6.0
+2025-26-vienna-5km,remaining_h,4.0,7,7.0
+2025-26-vienna-5km,remaining_h,5.0,10,10.0
+2025-26-vienna-5km,remaining_h,6.0,10,10.0
+2025-26-vienna-5km,remaining_h,7.0,11,11.0
+2025-26-vienna-5km,remaining_h,8.0,13,13.0
+2025-26-vienna-5km,remaining_h,9.0,5,5.0
+2025-26-vienna-5km,remaining_h,10.0,7,7.0
+2025-26-vienna-5km,remaining_h,11.0,10,10.0
+2025-26-vienna-5km,transit_h,3.0,1,1.0
+2025-26-vienna-5km,transit_h,5.0,1,1.0
+2025-26-vienna-5km,transit_h,14.0,1,1.0
+2025-26-vienna-5km,transit_h,19.0,2,2.0
+2025-26-vienna-5km,transit_h,20.0,2,2.0
+2025-26-vienna-5km,transit_h,21.0,1,1.0
+2025-26-vienna-5km,transit_h,23.0,1,1.0
+2025-26-vienna-5km,transit_h,24.0,1,1.0
+2025-26-vienna-5km,transit_h,25.0,2,2.0
+2025-26-vienna-5km,transit_h,26.0,1,1.0
+2025-26-vienna-5km,transit_h,27.0,4,4.0
+2025-26-vienna-5km,transit_h,28.0,2,2.0
+2025-26-vienna-5km,transit_h,29.0,3,3.0
+2025-26-vienna-5km,transit_h,30.0,1,1.0
+2025-26-vienna-5km,transit_h,31.0,3,3.0
+2025-26-vienna-5km,transit_h,32.0,2,2.0
+2025-26-vienna-5km,transit_h,33.0,5,5.0
+2025-26-vienna-5km,transit_h,35.0,6,6.0
+2025-26-vienna-5km,transit_h,36.0,9,9.0
+2025-26-vienna-5km,transit_h,37.0,7,7.0
+2025-26-vienna-5km,transit_h,38.0,8,8.0
+2025-26-vienna-5km,transit_h,39.0,7,7.0
+2025-26-vienna-5km,transit_h,40.0,4,4.0
+2025-26-vienna-5km,transit_h,41.0,6,6.0
+2025-26-vienna-5km,transit_h,42.0,7,7.0
+2025-26-vienna-5km,transit_h,43.0,7,7.0
+2025-26-vienna-5km,transit_h,44.0,9,9.0
+2025-26-vienna-5km,transit_h,45.0,7,7.0
+2025-26-vienna-5km,transit_h,46.0,4,4.0
+2025-26-vienna-5km,transit_h,47.0,2,2.0
+2025-26-vienna-5km,cue_age_h,1.0,1,1.0
+2025-26-vienna-5km,cue_age_h,3.0,1,1.0
+2025-26-vienna-5km,cue_age_h,11.0,1,1.0
+2025-26-vienna-5km,cue_age_h,13.0,2,2.0
+2025-26-vienna-5km,cue_age_h,17.0,1,1.0
+2025-26-vienna-5km,cue_age_h,18.0,2,2.0
+2025-26-vienna-5km,cue_age_h,19.0,2,2.0
+2025-26-vienna-5km,cue_age_h,21.0,3,3.0
+2025-26-vienna-5km,cue_age_h,22.0,3,3.0
+2025-26-vienna-5km,cue_age_h,24.0,1,1.0
+2025-26-vienna-5km,cue_age_h,25.0,3,3.0
+2025-26-vienna-5km,cue_age_h,27.0,4,4.0
+2025-26-vienna-5km,cue_age_h,28.0,5,5.0
+2025-26-vienna-5km,cue_age_h,29.0,2,2.0
+2025-26-vienna-5km,cue_age_h,30.0,5,5.0
+2025-26-vienna-5km,cue_age_h,31.0,4,4.0
+2025-26-vienna-5km,cue_age_h,32.0,6,6.0
+2025-26-vienna-5km,cue_age_h,33.0,6,6.0
+2025-26-vienna-5km,cue_age_h,34.0,9,9.0
+2025-26-vienna-5km,cue_age_h,35.0,14,14.0
+2025-26-vienna-5km,cue_age_h,36.0,41,41.0
+15 km central-north,remaining_h,0.0,170,1331.6666666666665
+15 km central-north,remaining_h,1.0,162,1269.0
+15 km central-north,remaining_h,2.0,159,1245.5000000000002
+15 km central-north,remaining_h,3.0,118,924.3333333333334
+15 km central-north,remaining_h,4.0,96,751.9999999999999
+15 km central-north,remaining_h,5.0,118,924.3333333333334
+15 km central-north,remaining_h,6.0,173,1355.1666666666667
+15 km central-north,remaining_h,7.0,164,1284.6666666666667
+15 km central-north,remaining_h,8.0,157,1229.8333333333335
+15 km central-north,remaining_h,9.0,117,916.5
+15 km central-north,remaining_h,10.0,103,806.8333333333335
+15 km central-north,remaining_h,11.0,123,963.4999999999999
+15 km central-north,transit_h,2.0,4,31.333333333333332
+15 km central-north,transit_h,3.0,3,23.5
+15 km central-north,transit_h,4.0,1,7.833333333333333
+15 km central-north,transit_h,5.0,1,7.833333333333333
+15 km central-north,transit_h,6.0,2,15.666666666666666
+15 km central-north,transit_h,7.0,2,15.666666666666666
+15 km central-north,transit_h,8.0,3,23.5
+15 km central-north,transit_h,10.0,5,39.166666666666664
+15 km central-north,transit_h,11.0,11,86.16666666666666
+15 km central-north,transit_h,12.0,7,54.833333333333336
+15 km central-north,transit_h,13.0,5,39.166666666666664
+15 km central-north,transit_h,14.0,2,15.666666666666666
+15 km central-north,transit_h,15.0,4,31.333333333333332
+15 km central-north,transit_h,16.0,10,78.33333333333333
+15 km central-north,transit_h,17.0,8,62.666666666666664
+15 km central-north,transit_h,18.0,4,31.333333333333332
+15 km central-north,transit_h,19.0,6,47.0
+15 km central-north,transit_h,20.0,12,93.99999999999999
+15 km central-north,transit_h,21.0,9,70.5
+15 km central-north,transit_h,22.0,18,141.0
+15 km central-north,transit_h,23.0,15,117.49999999999997
+15 km central-north,transit_h,24.0,35,274.16666666666663
+15 km central-north,transit_h,25.0,45,352.4999999999999
+15 km central-north,transit_h,26.0,32,250.66666666666666
+15 km central-north,transit_h,27.0,56,438.6666666666667
+15 km central-north,transit_h,28.0,42,328.99999999999994
+15 km central-north,transit_h,29.0,57,446.5
+15 km central-north,transit_h,30.0,44,344.6666666666666
+15 km central-north,transit_h,31.0,50,391.66666666666663
+15 km central-north,transit_h,32.0,52,407.33333333333326
+15 km central-north,transit_h,33.0,53,415.1666666666666
+15 km central-north,transit_h,34.0,41,321.16666666666663
+15 km central-north,transit_h,35.0,51,399.49999999999994
+15 km central-north,transit_h,36.0,100,783.3333333333334
+15 km central-north,transit_h,37.0,83,650.1666666666667
+15 km central-north,transit_h,38.0,87,681.5000000000002
+15 km central-north,transit_h,39.0,75,587.5000000000001
+15 km central-north,transit_h,40.0,77,603.1666666666669
+15 km central-north,transit_h,41.0,75,587.5000000000001
+15 km central-north,transit_h,42.0,100,783.3333333333334
+15 km central-north,transit_h,43.0,89,697.1666666666666
+15 km central-north,transit_h,44.0,74,579.6666666666667
+15 km central-north,transit_h,45.0,65,509.1666666666667
+15 km central-north,transit_h,46.0,72,564.0
+15 km central-north,transit_h,47.0,73,571.8333333333334
+15 km central-north,cue_age_h,1.0,9,70.5
+15 km central-north,cue_age_h,2.0,3,23.5
+15 km central-north,cue_age_h,3.0,6,47.0
+15 km central-north,cue_age_h,5.0,2,15.666666666666666
+15 km central-north,cue_age_h,6.0,6,47.0
+15 km central-north,cue_age_h,7.0,3,23.5
+15 km central-north,cue_age_h,8.0,7,54.833333333333336
+15 km central-north,cue_age_h,9.0,6,47.0
+15 km central-north,cue_age_h,10.0,5,39.166666666666664
+15 km central-north,cue_age_h,11.0,6,47.0
+15 km central-north,cue_age_h,12.0,7,54.833333333333336
+15 km central-north,cue_age_h,13.0,2,15.666666666666666
+15 km central-north,cue_age_h,14.0,12,93.99999999999999
+15 km central-north,cue_age_h,15.0,10,78.33333333333333
+15 km central-north,cue_age_h,16.0,13,101.83333333333331
+15 km central-north,cue_age_h,17.0,17,133.16666666666666
+15 km central-north,cue_age_h,18.0,24,188.0
+15 km central-north,cue_age_h,19.0,27,211.50000000000003
+15 km central-north,cue_age_h,20.0,38,297.6666666666666
+15 km central-north,cue_age_h,21.0,23,180.1666666666667
+15 km central-north,cue_age_h,22.0,35,274.16666666666663
+15 km central-north,cue_age_h,23.0,43,336.83333333333326
+15 km central-north,cue_age_h,24.0,53,415.1666666666666
+15 km central-north,cue_age_h,25.0,37,289.83333333333326
+15 km central-north,cue_age_h,26.0,48,376.0
+15 km central-north,cue_age_h,27.0,39,305.4999999999999
+15 km central-north,cue_age_h,28.0,38,297.6666666666666
+15 km central-north,cue_age_h,29.0,61,477.83333333333326
+15 km central-north,cue_age_h,30.0,61,477.83333333333326
+15 km central-north,cue_age_h,31.0,54,422.9999999999999
+15 km central-north,cue_age_h,32.0,59,462.16666666666663
+15 km central-north,cue_age_h,33.0,61,477.83333333333326
+15 km central-north,cue_age_h,34.0,83,650.1666666666667
+15 km central-north,cue_age_h,35.0,130,1018.3333333333334
+15 km central-north,cue_age_h,36.0,632,4950.666666666666
+15 km central-south,remaining_h,0.0,91,1274.0
+15 km central-south,remaining_h,1.0,135,1890.0
+15 km central-south,remaining_h,2.0,110,1540.0
+15 km central-south,remaining_h,3.0,96,1344.0
+15 km central-south,remaining_h,4.0,103,1442.0
+15 km central-south,remaining_h,5.0,99,1386.0
+15 km central-south,remaining_h,6.0,80,1120.0
+15 km central-south,remaining_h,7.0,118,1652.0
+15 km central-south,remaining_h,8.0,101,1414.0
+15 km central-south,remaining_h,9.0,96,1344.0
+15 km central-south,remaining_h,10.0,102,1428.0
+15 km central-south,remaining_h,11.0,89,1246.0
+15 km central-south,transit_h,1.0,1,14.0
+15 km central-south,transit_h,2.0,1,14.0
+15 km central-south,transit_h,3.0,1,14.0
+15 km central-south,transit_h,4.0,2,28.0
+15 km central-south,transit_h,5.0,1,14.0
+15 km central-south,transit_h,6.0,1,14.0
+15 km central-south,transit_h,7.0,2,28.0
+15 km central-south,transit_h,8.0,2,28.0
+15 km central-south,transit_h,9.0,1,14.0
+15 km central-south,transit_h,10.0,7,98.0
+15 km central-south,transit_h,11.0,4,56.0
+15 km central-south,transit_h,12.0,1,14.0
+15 km central-south,transit_h,13.0,4,56.0
+15 km central-south,transit_h,14.0,2,28.0
+15 km central-south,transit_h,15.0,4,56.0
+15 km central-south,transit_h,16.0,5,70.0
+15 km central-south,transit_h,17.0,1,14.0
+15 km central-south,transit_h,18.0,4,56.0
+15 km central-south,transit_h,19.0,9,126.0
+15 km central-south,transit_h,20.0,15,210.0
+15 km central-south,transit_h,21.0,9,126.0
+15 km central-south,transit_h,22.0,26,364.0
+15 km central-south,transit_h,23.0,31,434.0
+15 km central-south,transit_h,24.0,29,406.0
+15 km central-south,transit_h,25.0,27,378.0
+15 km central-south,transit_h,26.0,34,476.0
+15 km central-south,transit_h,27.0,33,462.0
+15 km central-south,transit_h,28.0,30,420.0
+15 km central-south,transit_h,29.0,32,448.0
+15 km central-south,transit_h,30.0,35,490.0
+15 km central-south,transit_h,31.0,32,448.0
+15 km central-south,transit_h,32.0,37,518.0
+15 km central-south,transit_h,33.0,23,322.0
+15 km central-south,transit_h,34.0,29,406.0
+15 km central-south,transit_h,35.0,35,490.0
+15 km central-south,transit_h,36.0,61,854.0
+15 km central-south,transit_h,37.0,73,1022.0
+15 km central-south,transit_h,38.0,67,938.0
+15 km central-south,transit_h,39.0,52,728.0
+15 km central-south,transit_h,40.0,55,770.0
+15 km central-south,transit_h,41.0,69,966.0
+15 km central-south,transit_h,42.0,73,1022.0
+15 km central-south,transit_h,43.0,60,840.0
+15 km central-south,transit_h,44.0,49,686.0
+15 km central-south,transit_h,45.0,52,728.0
+15 km central-south,transit_h,46.0,57,798.0
+15 km central-south,transit_h,47.0,42,588.0
+15 km central-south,cue_age_h,1.0,4,56.0
+15 km central-south,cue_age_h,2.0,1,14.0
+15 km central-south,cue_age_h,3.0,6,84.0
+15 km central-south,cue_age_h,4.0,4,56.0
+15 km central-south,cue_age_h,5.0,1,14.0
+15 km central-south,cue_age_h,7.0,3,42.0
+15 km central-south,cue_age_h,8.0,2,28.0
+15 km central-south,cue_age_h,9.0,7,98.0
+15 km central-south,cue_age_h,10.0,3,42.0
+15 km central-south,cue_age_h,11.0,8,112.0
+15 km central-south,cue_age_h,12.0,8,112.0
+15 km central-south,cue_age_h,14.0,10,140.0
+15 km central-south,cue_age_h,15.0,7,98.0
+15 km central-south,cue_age_h,16.0,13,182.0
+15 km central-south,cue_age_h,17.0,18,252.0
+15 km central-south,cue_age_h,18.0,18,252.0
+15 km central-south,cue_age_h,19.0,16,224.0
+15 km central-south,cue_age_h,20.0,33,462.0
+15 km central-south,cue_age_h,21.0,24,336.0
+15 km central-south,cue_age_h,22.0,30,420.0
+15 km central-south,cue_age_h,23.0,39,546.0
+15 km central-south,cue_age_h,24.0,30,420.0
+15 km central-south,cue_age_h,25.0,27,378.0
+15 km central-south,cue_age_h,26.0,49,686.0
+15 km central-south,cue_age_h,27.0,37,518.0
+15 km central-south,cue_age_h,28.0,34,476.0
+15 km central-south,cue_age_h,29.0,31,434.0
+15 km central-south,cue_age_h,30.0,41,574.0
+15 km central-south,cue_age_h,31.0,29,406.0
+15 km central-south,cue_age_h,32.0,53,742.0
+15 km central-south,cue_age_h,33.0,52,728.0
+15 km central-south,cue_age_h,34.0,62,868.0
+15 km central-south,cue_age_h,35.0,90,1260.0
+15 km central-south,cue_age_h,36.0,430,6020.0
+15 km east-north,remaining_h,0.0,147,2548.666666666666
+15 km east-north,remaining_h,1.0,168,3028.0
+15 km east-north,remaining_h,2.0,203,3209.6666666666665
+15 km east-north,remaining_h,3.0,156,2594.333333333333
+15 km east-north,remaining_h,4.0,147,2493.666666666666
+15 km east-north,remaining_h,5.0,145,2363.333333333333
+15 km east-north,remaining_h,6.0,149,2587.333333333333
+15 km east-north,remaining_h,7.0,165,2988.333333333333
+15 km east-north,remaining_h,8.0,207,3360.333333333333
+15 km east-north,remaining_h,9.0,155,2611.6666666666665
+15 km east-north,remaining_h,10.0,143,2416.3333333333326
+15 km east-north,remaining_h,11.0,142,2378.666666666666
+15 km east-north,transit_h,1.0,3,58.0
+15 km east-north,transit_h,2.0,5,78.33333333333333
+15 km east-north,transit_h,3.0,4,59.0
+15 km east-north,transit_h,4.0,3,58.0
+15 km east-north,transit_h,5.0,3,39.666666666666664
+15 km east-north,transit_h,6.0,2,38.666666666666664
+15 km east-north,transit_h,7.0,3,39.666666666666664
+15 km east-north,transit_h,8.0,2,38.666666666666664
+15 km east-north,transit_h,9.0,3,58.0
+15 km east-north,transit_h,10.0,2,38.666666666666664
+15 km east-north,transit_h,11.0,3,58.0
+15 km east-north,transit_h,12.0,6,115.99999999999999
+15 km east-north,transit_h,13.0,9,155.66666666666666
+15 km east-north,transit_h,14.0,8,136.33333333333331
+15 km east-north,transit_h,15.0,4,59.0
+15 km east-north,transit_h,16.0,12,232.00000000000003
+15 km east-north,transit_h,17.0,6,115.99999999999999
+15 km east-north,transit_h,18.0,12,195.33333333333337
+15 km east-north,transit_h,19.0,17,291.99999999999994
+15 km east-north,transit_h,20.0,21,332.66666666666663
+15 km east-north,transit_h,21.0,25,446.66666666666663
+15 km east-north,transit_h,22.0,27,448.6666666666666
+15 km east-north,transit_h,23.0,50,930.0
+15 km east-north,transit_h,24.0,63,1089.6666666666665
+15 km east-north,transit_h,25.0,63,979.6666666666669
+15 km east-north,transit_h,26.0,71,1152.666666666666
+15 km east-north,transit_h,27.0,51,949.3333333333334
+15 km east-north,transit_h,28.0,52,803.6666666666667
+15 km east-north,transit_h,29.0,50,875.0
+15 km east-north,transit_h,30.0,47,762.0000000000002
+15 km east-north,transit_h,31.0,56,954.3333333333333
+15 km east-north,transit_h,32.0,59,1030.6666666666667
+15 km east-north,transit_h,33.0,35,493.33333333333326
+15 km east-north,transit_h,34.0,37,642.0000000000001
+15 km east-north,transit_h,35.0,66,1129.333333333333
+15 km east-north,transit_h,36.0,75,1321.6666666666663
+15 km east-north,transit_h,37.0,80,1326.6666666666665
+15 km east-north,transit_h,38.0,99,1565.6666666666665
+15 km east-north,transit_h,39.0,78,1342.9999999999995
+15 km east-north,transit_h,40.0,101,1750.9999999999998
+15 km east-north,transit_h,41.0,88,1518.0
+15 km east-north,transit_h,42.0,111,1925.9999999999998
+15 km east-north,transit_h,43.0,109,1868.9999999999998
+15 km east-north,transit_h,44.0,104,1717.3333333333335
+15 km east-north,transit_h,45.0,67,1111.9999999999998
+15 km east-north,transit_h,46.0,70,1151.666666666666
+15 km east-north,transit_h,47.0,65,1091.6666666666665
+15 km east-north,cue_age_h,1.0,11,176.00000000000003
+15 km east-north,cue_age_h,2.0,7,135.33333333333331
+15 km east-north,cue_age_h,3.0,7,116.99999999999999
+15 km east-north,cue_age_h,4.0,2,20.333333333333332
+15 km east-north,cue_age_h,5.0,1,19.333333333333332
+15 km east-north,cue_age_h,6.0,4,77.33333333333333
+15 km east-north,cue_age_h,7.0,7,135.33333333333331
+15 km east-north,cue_age_h,8.0,6,115.99999999999999
+15 km east-north,cue_age_h,9.0,8,136.33333333333331
+15 km east-north,cue_age_h,10.0,7,116.99999999999999
+15 km east-north,cue_age_h,11.0,19,293.99999999999994
+15 km east-north,cue_age_h,12.0,10,175.0
+15 km east-north,cue_age_h,13.0,15,253.33333333333337
+15 km east-north,cue_age_h,14.0,22,388.6666666666665
+15 km east-north,cue_age_h,15.0,9,174.0
+15 km east-north,cue_age_h,16.0,23,371.3333333333332
+15 km east-north,cue_age_h,17.0,39,662.3333333333336
+15 km east-north,cue_age_h,18.0,50,856.6666666666667
+15 km east-north,cue_age_h,19.0,36,604.3333333333335
+15 km east-north,cue_age_h,20.0,42,683.6666666666667
+15 km east-north,cue_age_h,21.0,37,642.0000000000001
+15 km east-north,cue_age_h,22.0,39,662.3333333333336
+15 km east-north,cue_age_h,23.0,50,856.6666666666666
+15 km east-north,cue_age_h,24.0,72,1190.3333333333333
+15 km east-north,cue_age_h,25.0,80,1290.0
+15 km east-north,cue_age_h,26.0,46,816.0000000000002
+15 km east-north,cue_age_h,27.0,39,644.0000000000002
+15 km east-north,cue_age_h,28.0,40,700.0
+15 km east-north,cue_age_h,29.0,45,760.0000000000001
+15 km east-north,cue_age_h,30.0,54,915.6666666666667
+15 km east-north,cue_age_h,31.0,76,1285.9999999999995
+15 km east-north,cue_age_h,32.0,79,1380.666666666666
+15 km east-north,cue_age_h,33.0,67,1166.9999999999998
+15 km east-north,cue_age_h,34.0,105,1846.6666666666667
+15 km east-north,cue_age_h,35.0,127,2143.6666666666674
+15 km east-north,cue_age_h,36.0,646,10766.0
+15 km east-south,remaining_h,0.0,138,1794.0
+15 km east-south,remaining_h,1.0,176,2288.0
+15 km east-south,remaining_h,2.0,129,1677.0
+15 km east-south,remaining_h,3.0,120,1560.0
+15 km east-south,remaining_h,4.0,106,1378.0
+15 km east-south,remaining_h,5.0,99,1287.0
+15 km east-south,remaining_h,6.0,139,1807.0
+15 km east-south,remaining_h,7.0,159,2067.0
+15 km east-south,remaining_h,8.0,127,1651.0
+15 km east-south,remaining_h,9.0,122,1586.0
+15 km east-south,remaining_h,10.0,116,1508.0
+15 km east-south,remaining_h,11.0,106,1378.0
+15 km east-south,transit_h,1.0,2,26.0
+15 km east-south,transit_h,2.0,7,91.0
+15 km east-south,transit_h,3.0,4,52.0
+15 km east-south,transit_h,4.0,2,26.0
+15 km east-south,transit_h,5.0,6,78.0
+15 km east-south,transit_h,6.0,1,13.0
+15 km east-south,transit_h,7.0,2,26.0
+15 km east-south,transit_h,9.0,1,13.0
+15 km east-south,transit_h,11.0,2,26.0
+15 km east-south,transit_h,12.0,2,26.0
+15 km east-south,transit_h,13.0,4,52.0
+15 km east-south,transit_h,14.0,3,39.0
+15 km east-south,transit_h,15.0,6,78.0
+15 km east-south,transit_h,16.0,6,78.0
+15 km east-south,transit_h,17.0,6,78.0
+15 km east-south,transit_h,18.0,14,182.0
+15 km east-south,transit_h,19.0,8,104.0
+15 km east-south,transit_h,20.0,12,156.0
+15 km east-south,transit_h,21.0,20,260.0
+15 km east-south,transit_h,22.0,22,286.0
+15 km east-south,transit_h,23.0,33,429.0
+15 km east-south,transit_h,24.0,34,442.0
+15 km east-south,transit_h,25.0,40,520.0
+15 km east-south,transit_h,26.0,51,663.0
+15 km east-south,transit_h,27.0,52,676.0
+15 km east-south,transit_h,28.0,44,572.0
+15 km east-south,transit_h,29.0,42,546.0
+15 km east-south,transit_h,30.0,53,689.0
+15 km east-south,transit_h,31.0,36,468.0
+15 km east-south,transit_h,32.0,44,572.0
+15 km east-south,transit_h,33.0,42,546.0
+15 km east-south,transit_h,34.0,30,390.0
+15 km east-south,transit_h,35.0,35,455.0
+15 km east-south,transit_h,36.0,75,975.0
+15 km east-south,transit_h,37.0,70,910.0
+15 km east-south,transit_h,38.0,62,806.0
+15 km east-south,transit_h,39.0,69,897.0
+15 km east-south,transit_h,40.0,65,845.0
+15 km east-south,transit_h,41.0,68,884.0
+15 km east-south,transit_h,42.0,65,845.0
+15 km east-south,transit_h,43.0,90,1170.0
+15 km east-south,transit_h,44.0,82,1066.0
+15 km east-south,transit_h,45.0,92,1196.0
+15 km east-south,transit_h,46.0,73,949.0
+15 km east-south,transit_h,47.0,60,780.0
+15 km east-south,cue_age_h,1.0,8,104.0
+15 km east-south,cue_age_h,2.0,9,117.0
+15 km east-south,cue_age_h,3.0,3,39.0
+15 km east-south,cue_age_h,4.0,7,91.0
+15 km east-south,cue_age_h,6.0,2,26.0
+15 km east-south,cue_age_h,7.0,1,13.0
+15 km east-south,cue_age_h,8.0,2,26.0
+15 km east-south,cue_age_h,9.0,4,52.0
+15 km east-south,cue_age_h,10.0,3,39.0
+15 km east-south,cue_age_h,11.0,5,65.0
+15 km east-south,cue_age_h,12.0,4,52.0
+15 km east-south,cue_age_h,13.0,13,169.0
+15 km east-south,cue_age_h,14.0,13,169.0
+15 km east-south,cue_age_h,15.0,9,117.0
+15 km east-south,cue_age_h,16.0,8,104.0
+15 km east-south,cue_age_h,17.0,24,312.0
+15 km east-south,cue_age_h,18.0,31,403.0
+15 km east-south,cue_age_h,19.0,40,520.0
+15 km east-south,cue_age_h,20.0,35,455.0
+15 km east-south,cue_age_h,21.0,36,468.0
+15 km east-south,cue_age_h,22.0,26,338.0
+15 km east-south,cue_age_h,23.0,36,468.0
+15 km east-south,cue_age_h,24.0,45,585.0
+15 km east-south,cue_age_h,25.0,37,481.0
+15 km east-south,cue_age_h,26.0,54,702.0
+15 km east-south,cue_age_h,27.0,50,650.0
+15 km east-south,cue_age_h,28.0,35,455.0
+15 km east-south,cue_age_h,29.0,46,598.0
+15 km east-south,cue_age_h,30.0,39,507.0
+15 km east-south,cue_age_h,31.0,39,507.0
+15 km east-south,cue_age_h,32.0,46,598.0
+15 km east-south,cue_age_h,33.0,54,702.0
+15 km east-south,cue_age_h,34.0,77,1001.0
+15 km east-south,cue_age_h,35.0,121,1573.0
+15 km east-south,cue_age_h,36.0,575,7475.0
+15 km west-south,remaining_h,0.0,105,910.0000000000001
+15 km west-south,remaining_h,1.0,106,918.6666666666667
+15 km west-south,remaining_h,2.0,91,788.6666666666666
+15 km west-south,remaining_h,3.0,87,753.9999999999998
+15 km west-south,remaining_h,4.0,84,727.9999999999999
+15 km west-south,remaining_h,5.0,82,710.6666666666666
+15 km west-south,remaining_h,6.0,98,849.3333333333334
+15 km west-south,remaining_h,7.0,104,901.3333333333335
+15 km west-south,remaining_h,8.0,88,762.6666666666667
+15 km west-south,remaining_h,9.0,83,719.3333333333333
+15 km west-south,remaining_h,10.0,81,702.0
+15 km west-south,remaining_h,11.0,91,788.6666666666666
+15 km west-south,transit_h,1.0,4,34.666666666666664
+15 km west-south,transit_h,2.0,2,17.333333333333332
+15 km west-south,transit_h,3.0,3,26.0
+15 km west-south,transit_h,4.0,4,34.666666666666664
+15 km west-south,transit_h,5.0,3,26.0
+15 km west-south,transit_h,6.0,1,8.666666666666666
+15 km west-south,transit_h,8.0,2,17.333333333333332
+15 km west-south,transit_h,9.0,1,8.666666666666666
+15 km west-south,transit_h,10.0,4,34.666666666666664
+15 km west-south,transit_h,11.0,5,43.33333333333333
+15 km west-south,transit_h,12.0,6,51.99999999999999
+15 km west-south,transit_h,13.0,7,60.66666666666666
+15 km west-south,transit_h,14.0,3,26.0
+15 km west-south,transit_h,15.0,5,43.33333333333333
+15 km west-south,transit_h,16.0,10,86.66666666666667
+15 km west-south,transit_h,17.0,15,130.00000000000003
+15 km west-south,transit_h,18.0,13,112.66666666666669
+15 km west-south,transit_h,19.0,5,43.33333333333333
+15 km west-south,transit_h,20.0,25,216.66666666666666
+15 km west-south,transit_h,21.0,25,216.66666666666666
+15 km west-south,transit_h,22.0,27,233.99999999999997
+15 km west-south,transit_h,23.0,39,338.0000000000001
+15 km west-south,transit_h,24.0,27,233.99999999999997
+15 km west-south,transit_h,25.0,29,251.3333333333333
+15 km west-south,transit_h,26.0,34,294.6666666666667
+15 km west-south,transit_h,27.0,29,251.3333333333333
+15 km west-south,transit_h,28.0,28,242.66666666666663
+15 km west-south,transit_h,29.0,29,251.3333333333333
+15 km west-south,transit_h,30.0,26,225.33333333333331
+15 km west-south,transit_h,31.0,38,329.3333333333334
+15 km west-south,transit_h,32.0,21,181.99999999999994
+15 km west-south,transit_h,33.0,13,112.66666666666669
+15 km west-south,transit_h,34.0,19,164.66666666666663
+15 km west-south,transit_h,35.0,33,286.0
+15 km west-south,transit_h,36.0,52,450.6666666666667
+15 km west-south,transit_h,37.0,46,398.66666666666674
+15 km west-south,transit_h,38.0,48,415.99999999999994
+15 km west-south,transit_h,39.0,50,433.3333333333333
+15 km west-south,transit_h,40.0,48,415.99999999999994
+15 km west-south,transit_h,41.0,51,442.0
+15 km west-south,transit_h,42.0,44,381.33333333333337
+15 km west-south,transit_h,43.0,47,407.3333333333334
+15 km west-south,transit_h,44.0,59,511.3333333333333
+15 km west-south,transit_h,45.0,56,485.33333333333326
+15 km west-south,transit_h,46.0,26,225.33333333333331
+15 km west-south,transit_h,47.0,38,329.3333333333334
+15 km west-south,cue_age_h,1.0,11,95.33333333333334
+15 km west-south,cue_age_h,2.0,5,43.33333333333333
+15 km west-south,cue_age_h,3.0,4,34.666666666666664
+15 km west-south,cue_age_h,4.0,2,17.333333333333332
+15 km west-south,cue_age_h,5.0,3,26.0
+15 km west-south,cue_age_h,6.0,5,43.33333333333333
+15 km west-south,cue_age_h,7.0,9,78.0
+15 km west-south,cue_age_h,8.0,4,34.666666666666664
+15 km west-south,cue_age_h,9.0,4,34.666666666666664
+15 km west-south,cue_age_h,10.0,10,86.66666666666667
+15 km west-south,cue_age_h,11.0,10,86.66666666666667
+15 km west-south,cue_age_h,12.0,6,51.99999999999999
+15 km west-south,cue_age_h,13.0,9,78.0
+15 km west-south,cue_age_h,14.0,15,130.00000000000003
+15 km west-south,cue_age_h,15.0,18,155.99999999999997
+15 km west-south,cue_age_h,16.0,13,112.66666666666669
+15 km west-south,cue_age_h,17.0,25,216.66666666666666
+15 km west-south,cue_age_h,18.0,23,199.33333333333326
+15 km west-south,cue_age_h,19.0,22,190.6666666666666
+15 km west-south,cue_age_h,20.0,40,346.66666666666663
+15 km west-south,cue_age_h,21.0,16,138.66666666666666
+15 km west-south,cue_age_h,22.0,35,303.33333333333337
+15 km west-south,cue_age_h,23.0,24,208.0
+15 km west-south,cue_age_h,24.0,33,286.0
+15 km west-south,cue_age_h,25.0,32,277.3333333333333
+15 km west-south,cue_age_h,26.0,32,277.3333333333333
+15 km west-south,cue_age_h,27.0,22,190.6666666666666
+15 km west-south,cue_age_h,28.0,32,277.3333333333333
+15 km west-south,cue_age_h,29.0,32,277.3333333333333
+15 km west-south,cue_age_h,30.0,36,312.00000000000006
+15 km west-south,cue_age_h,31.0,34,294.6666666666667
+15 km west-south,cue_age_h,32.0,53,459.33333333333337
+15 km west-south,cue_age_h,33.0,32,277.3333333333333
+15 km west-south,cue_age_h,34.0,67,580.6666666666665
+15 km west-south,cue_age_h,35.0,85,736.6666666666665
+15 km west-south,cue_age_h,36.0,297,2574.0
+2022-23 Vienna,remaining_h,0.0,9,9.0
+2022-23 Vienna,remaining_h,1.0,8,8.0
+2022-23 Vienna,remaining_h,2.0,19,19.0
+2022-23 Vienna,remaining_h,3.0,19,19.0
+2022-23 Vienna,remaining_h,4.0,12,12.0
+2022-23 Vienna,remaining_h,5.0,16,16.0
+2022-23 Vienna,remaining_h,6.0,9,9.0
+2022-23 Vienna,remaining_h,7.0,7,7.0
+2022-23 Vienna,remaining_h,8.0,16,16.0
+2022-23 Vienna,remaining_h,9.0,18,18.0
+2022-23 Vienna,remaining_h,10.0,12,12.0
+2022-23 Vienna,remaining_h,11.0,14,14.0
+2022-23 Vienna,transit_h,2.0,1,1.0
+2022-23 Vienna,transit_h,3.0,1,1.0
+2022-23 Vienna,transit_h,7.0,1,1.0
+2022-23 Vienna,transit_h,13.0,1,1.0
+2022-23 Vienna,transit_h,15.0,1,1.0
+2022-23 Vienna,transit_h,18.0,2,2.0
+2022-23 Vienna,transit_h,20.0,4,4.0
+2022-23 Vienna,transit_h,21.0,1,1.0
+2022-23 Vienna,transit_h,22.0,2,2.0
+2022-23 Vienna,transit_h,23.0,2,2.0
+2022-23 Vienna,transit_h,24.0,5,5.0
+2022-23 Vienna,transit_h,25.0,6,6.0
+2022-23 Vienna,transit_h,26.0,10,10.0
+2022-23 Vienna,transit_h,27.0,2,2.0
+2022-23 Vienna,transit_h,28.0,6,6.0
+2022-23 Vienna,transit_h,30.0,5,5.0
+2022-23 Vienna,transit_h,31.0,4,4.0
+2022-23 Vienna,transit_h,32.0,4,4.0
+2022-23 Vienna,transit_h,33.0,7,7.0
+2022-23 Vienna,transit_h,34.0,4,4.0
+2022-23 Vienna,transit_h,35.0,6,6.0
+2022-23 Vienna,transit_h,36.0,2,2.0
+2022-23 Vienna,transit_h,37.0,6,6.0
+2022-23 Vienna,transit_h,38.0,12,12.0
+2022-23 Vienna,transit_h,39.0,6,6.0
+2022-23 Vienna,transit_h,40.0,10,10.0
+2022-23 Vienna,transit_h,41.0,8,8.0
+2022-23 Vienna,transit_h,42.0,5,5.0
+2022-23 Vienna,transit_h,43.0,8,8.0
+2022-23 Vienna,transit_h,44.0,5,5.0
+2022-23 Vienna,transit_h,45.0,7,7.0
+2022-23 Vienna,transit_h,46.0,6,6.0
+2022-23 Vienna,transit_h,47.0,9,9.0
+2022-23 Vienna,cue_age_h,1.0,2,2.0
+2022-23 Vienna,cue_age_h,4.0,1,1.0
+2022-23 Vienna,cue_age_h,9.0,1,1.0
+2022-23 Vienna,cue_age_h,10.0,1,1.0
+2022-23 Vienna,cue_age_h,11.0,3,3.0
+2022-23 Vienna,cue_age_h,12.0,1,1.0
+2022-23 Vienna,cue_age_h,13.0,1,1.0
+2022-23 Vienna,cue_age_h,14.0,1,1.0
+2022-23 Vienna,cue_age_h,16.0,3,3.0
+2022-23 Vienna,cue_age_h,17.0,3,3.0
+2022-23 Vienna,cue_age_h,18.0,4,4.0
+2022-23 Vienna,cue_age_h,19.0,4,4.0
+2022-23 Vienna,cue_age_h,20.0,2,2.0
+2022-23 Vienna,cue_age_h,21.0,3,3.0
+2022-23 Vienna,cue_age_h,22.0,4,4.0
+2022-23 Vienna,cue_age_h,23.0,5,5.0
+2022-23 Vienna,cue_age_h,24.0,7,7.0
+2022-23 Vienna,cue_age_h,25.0,7,7.0
+2022-23 Vienna,cue_age_h,26.0,3,3.0
+2022-23 Vienna,cue_age_h,27.0,2,2.0
+2022-23 Vienna,cue_age_h,28.0,2,2.0
+2022-23 Vienna,cue_age_h,29.0,3,3.0
+2022-23 Vienna,cue_age_h,30.0,6,6.0
+2022-23 Vienna,cue_age_h,31.0,6,6.0
+2022-23 Vienna,cue_age_h,32.0,8,8.0
+2022-23 Vienna,cue_age_h,33.0,2,2.0
+2022-23 Vienna,cue_age_h,34.0,6,6.0
+2022-23 Vienna,cue_age_h,35.0,8,8.0
+2022-23 Vienna,cue_age_h,36.0,60,60.0
+2022-23 held,remaining_h,0.0,172,2267.333333333333
+2022-23 held,remaining_h,1.0,172,2267.333333333333
+2022-23 held,remaining_h,2.0,188,2611.166666666666
+2022-23 held,remaining_h,3.0,143,1959.666666666666
+2022-23 held,remaining_h,4.0,122,1864.166666666667
+2022-23 held,remaining_h,5.0,137,1901.1666666666665
+2022-23 held,remaining_h,6.0,171,2248.0
+2022-23 held,remaining_h,7.0,166,2174.3333333333326
+2022-23 held,remaining_h,8.0,189,2687.9999999999995
+2022-23 held,remaining_h,9.0,146,2017.6666666666665
+2022-23 held,remaining_h,10.0,126,1872.5
+2022-23 held,remaining_h,11.0,138,1920.4999999999998
+2022-23 held,transit_h,1.0,1,19.333333333333332
+2022-23 held,transit_h,2.0,5,73.66666666666667
+2022-23 held,transit_h,3.0,4,42.833333333333336
+2022-23 held,transit_h,4.0,4,65.83333333333333
+2022-23 held,transit_h,5.0,1,7.833333333333333
+2022-23 held,transit_h,6.0,2,27.166666666666664
+2022-23 held,transit_h,7.0,2,27.166666666666664
+2022-23 held,transit_h,8.0,2,15.666666666666666
+2022-23 held,transit_h,9.0,3,58.0
+2022-23 held,transit_h,10.0,2,38.666666666666664
+2022-23 held,transit_h,11.0,3,46.5
+2022-23 held,transit_h,12.0,7,112.33333333333331
+2022-23 held,transit_h,13.0,9,139.5
+2022-23 held,transit_h,14.0,4,77.33333333333333
+2022-23 held,transit_h,15.0,3,46.5
+2022-23 held,transit_h,16.0,9,139.5
+2022-23 held,transit_h,17.0,7,77.83333333333333
+2022-23 held,transit_h,18.0,8,120.16666666666666
+2022-23 held,transit_h,19.0,15,221.00000000000006
+2022-23 held,transit_h,20.0,17,271.16666666666663
+2022-23 held,transit_h,21.0,22,379.3333333333332
+2022-23 held,transit_h,22.0,20,306.16666666666663
+2022-23 held,transit_h,23.0,39,616.0000000000001
+2022-23 held,transit_h,24.0,59,841.6666666666666
+2022-23 held,transit_h,25.0,65,865.6666666666666
+2022-23 held,transit_h,26.0,58,856.8333333333333
+2022-23 held,transit_h,27.0,65,911.6666666666666
+2022-23 held,transit_h,28.0,42,559.0
+2022-23 held,transit_h,29.0,45,559.5000000000002
+2022-23 held,transit_h,30.0,46,647.8333333333335
+2022-23 held,transit_h,31.0,50,598.6666666666667
+2022-23 held,transit_h,32.0,56,760.6666666666665
+2022-23 held,transit_h,33.0,51,606.5000000000001
+2022-23 held,transit_h,34.0,44,586.1666666666667
+2022-23 held,transit_h,35.0,51,698.5000000000001
+2022-23 held,transit_h,36.0,96,1235.0
+2022-23 held,transit_h,37.0,95,1181.166666666666
+2022-23 held,transit_h,38.0,98,1331.1666666666665
+2022-23 held,transit_h,39.0,88,1183.8333333333335
+2022-23 held,transit_h,40.0,90,1395.0
+2022-23 held,transit_h,41.0,75,1058.9999999999998
+2022-23 held,transit_h,42.0,108,1524.4999999999998
+2022-23 held,transit_h,43.0,89,1272.1666666666667
+2022-23 held,transit_h,44.0,88,1298.8333333333335
+2022-23 held,transit_h,45.0,74,936.1666666666666
+2022-23 held,transit_h,46.0,71,935.6666666666669
+2022-23 held,transit_h,47.0,77,1017.1666666666667
+2022-23 held,cue_age_h,1.0,9,116.49999999999999
+2022-23 held,cue_age_h,2.0,6,104.49999999999999
+2022-23 held,cue_age_h,3.0,4,65.83333333333333
+2022-23 held,cue_age_h,4.0,1,19.333333333333332
+2022-23 held,cue_age_h,5.0,2,27.166666666666664
+2022-23 held,cue_age_h,6.0,7,100.83333333333331
+2022-23 held,cue_age_h,7.0,8,120.16666666666666
+2022-23 held,cue_age_h,8.0,7,112.33333333333331
+2022-23 held,cue_age_h,9.0,2,38.666666666666664
+2022-23 held,cue_age_h,10.0,4,77.33333333333333
+2022-23 held,cue_age_h,11.0,12,220.50000000000003
+2022-23 held,cue_age_h,12.0,11,166.66666666666669
+2022-23 held,cue_age_h,13.0,7,135.33333333333331
+2022-23 held,cue_age_h,14.0,18,278.99999999999994
+2022-23 held,cue_age_h,15.0,11,132.16666666666666
+2022-23 held,cue_age_h,16.0,22,321.83333333333326
+2022-23 held,cue_age_h,17.0,34,496.33333333333326
+2022-23 held,cue_age_h,18.0,41,574.1666666666666
+2022-23 held,cue_age_h,19.0,39,546.9999999999999
+2022-23 held,cue_age_h,20.0,40,520.3333333333333
+2022-23 held,cue_age_h,21.0,25,402.8333333333333
+2022-23 held,cue_age_h,22.0,37,531.3333333333333
+2022-23 held,cue_age_h,23.0,56,726.1666666666665
+2022-23 held,cue_age_h,24.0,73,1008.8333333333331
+2022-23 held,cue_age_h,25.0,55,764.3333333333336
+2022-23 held,cue_age_h,26.0,51,664.0000000000001
+2022-23 held,cue_age_h,27.0,41,551.1666666666666
+2022-23 held,cue_age_h,28.0,45,605.5000000000001
+2022-23 held,cue_age_h,29.0,55,706.8333333333336
+2022-23 held,cue_age_h,30.0,50,644.6666666666667
+2022-23 held,cue_age_h,31.0,71,1027.6666666666667
+2022-23 held,cue_age_h,32.0,75,1127.9999999999998
+2022-23 held,cue_age_h,33.0,69,931.5000000000001
+2022-23 held,cue_age_h,34.0,102,1477.4999999999995
+2022-23 held,cue_age_h,35.0,128,1646.666666666667
+2022-23 held,cue_age_h,36.0,652,8798.833333333332
+2022-23 seen,remaining_h,0.0,172,2051.9999999999995
+2022-23 seen,remaining_h,1.0,231,2828.666666666667
+2022-23 seen,remaining_h,2.0,191,2290.666666666667
+2022-23 seen,remaining_h,3.0,180,2167.333333333333
+2022-23 seen,remaining_h,4.0,148,1804.333333333333
+2022-23 seen,remaining_h,5.0,149,1800.333333333333
+2022-23 seen,remaining_h,6.0,165,1965.9999999999995
+2022-23 seen,remaining_h,7.0,206,2492.666666666667
+2022-23 seen,remaining_h,8.0,171,2044.333333333333
+2022-23 seen,remaining_h,9.0,185,2215.0
+2022-23 seen,remaining_h,10.0,150,1829.333333333333
+2022-23 seen,remaining_h,11.0,161,1919.0
+2022-23 seen,transit_h,1.0,4,43.33333333333333
+2022-23 seen,transit_h,2.0,5,56.33333333333333
+2022-23 seen,transit_h,3.0,5,61.666666666666664
+2022-23 seen,transit_h,4.0,4,44.33333333333333
+2022-23 seen,transit_h,5.0,8,95.33333333333333
+2022-23 seen,transit_h,6.0,3,35.666666666666664
+2022-23 seen,transit_h,7.0,3,40.0
+2022-23 seen,transit_h,8.0,3,36.666666666666664
+2022-23 seen,transit_h,9.0,2,27.0
+2022-23 seen,transit_h,11.0,2,17.333333333333332
+2022-23 seen,transit_h,12.0,5,47.66666666666666
+2022-23 seen,transit_h,13.0,10,111.33333333333333
+2022-23 seen,transit_h,14.0,5,62.666666666666664
+2022-23 seen,transit_h,15.0,4,44.33333333333333
+2022-23 seen,transit_h,16.0,10,100.66666666666667
+2022-23 seen,transit_h,17.0,16,157.0
+2022-23 seen,transit_h,18.0,21,249.99999999999997
+2022-23 seen,transit_h,19.0,12,148.0
+2022-23 seen,transit_h,20.0,27,311.3333333333333
+2022-23 seen,transit_h,21.0,30,317.00000000000006
+2022-23 seen,transit_h,22.0,54,653.6666666666666
+2022-23 seen,transit_h,23.0,65,756.6666666666666
+2022-23 seen,transit_h,24.0,53,642.0
+2022-23 seen,transit_h,25.0,57,670.3333333333333
+2022-23 seen,transit_h,26.0,76,908.3333333333333
+2022-23 seen,transit_h,27.0,69,843.6666666666666
+2022-23 seen,transit_h,28.0,52,649.6666666666666
+2022-23 seen,transit_h,29.0,49,610.6666666666666
+2022-23 seen,transit_h,30.0,55,683.9999999999999
+2022-23 seen,transit_h,31.0,62,738.3333333333333
+2022-23 seen,transit_h,32.0,56,698.3333333333333
+2022-23 seen,transit_h,33.0,41,500.0
+2022-23 seen,transit_h,34.0,39,465.66666666666674
+2022-23 seen,transit_h,35.0,51,600.6666666666665
+2022-23 seen,transit_h,36.0,104,1234.0
+2022-23 seen,transit_h,37.0,102,1266.0000000000002
+2022-23 seen,transit_h,38.0,93,1115.3333333333337
+2022-23 seen,transit_h,39.0,92,1106.666666666667
+2022-23 seen,transit_h,40.0,85,1036.6666666666667
+2022-23 seen,transit_h,41.0,95,1148.3333333333337
+2022-23 seen,transit_h,42.0,93,1160.0000000000005
+2022-23 seen,transit_h,43.0,107,1321.0000000000002
+2022-23 seen,transit_h,44.0,98,1131.666666666667
+2022-23 seen,transit_h,45.0,122,1457.6666666666667
+2022-23 seen,transit_h,46.0,81,1043.6666666666667
+2022-23 seen,transit_h,47.0,79,959.0
+2022-23 seen,cue_age_h,1.0,11,123.33333333333334
+2022-23 seen,cue_age_h,2.0,11,126.66666666666667
+2022-23 seen,cue_age_h,3.0,6,70.33333333333333
+2022-23 seen,cue_age_h,4.0,10,127.66666666666666
+2022-23 seen,cue_age_h,5.0,2,17.333333333333332
+2022-23 seen,cue_age_h,6.0,4,38.99999999999999
+2022-23 seen,cue_age_h,7.0,6,68.0
+2022-23 seen,cue_age_h,8.0,6,66.0
+2022-23 seen,cue_age_h,9.0,5,57.33333333333333
+2022-23 seen,cue_age_h,10.0,7,75.66666666666666
+2022-23 seen,cue_age_h,11.0,14,157.66666666666666
+2022-23 seen,cue_age_h,12.0,13,146.0
+2022-23 seen,cue_age_h,13.0,12,134.33333333333334
+2022-23 seen,cue_age_h,14.0,22,255.99999999999997
+2022-23 seen,cue_age_h,15.0,19,193.66666666666663
+2022-23 seen,cue_age_h,16.0,18,215.0
+2022-23 seen,cue_age_h,17.0,51,599.9999999999999
+2022-23 seen,cue_age_h,18.0,43,520.3333333333333
+2022-23 seen,cue_age_h,19.0,43,515.0
+2022-23 seen,cue_age_h,20.0,68,807.3333333333333
+2022-23 seen,cue_age_h,21.0,36,436.0
+2022-23 seen,cue_age_h,22.0,39,464.6666666666667
+2022-23 seen,cue_age_h,23.0,53,652.6666666666666
+2022-23 seen,cue_age_h,24.0,68,814.9999999999999
+2022-23 seen,cue_age_h,25.0,53,603.6666666666665
+2022-23 seen,cue_age_h,26.0,85,1051.3333333333337
+2022-23 seen,cue_age_h,27.0,64,796.6666666666666
+2022-23 seen,cue_age_h,28.0,50,585.9999999999999
+2022-23 seen,cue_age_h,29.0,50,590.3333333333333
+2022-23 seen,cue_age_h,30.0,61,749.6666666666665
+2022-23 seen,cue_age_h,31.0,56,657.3333333333333
+2022-23 seen,cue_age_h,32.0,93,1101.3333333333337
+2022-23 seen,cue_age_h,33.0,74,899.0
+2022-23 seen,cue_age_h,34.0,108,1267.0000000000005
+2022-23 seen,cue_age_h,35.0,160,1935.6666666666665
+2022-23 seen,cue_age_h,36.0,688,8486.666666666666
+2025-26 Vienna,remaining_h,0.0,7,7.0
+2025-26 Vienna,remaining_h,1.0,4,4.0
+2025-26 Vienna,remaining_h,2.0,20,20.0
+2025-26 Vienna,remaining_h,3.0,4,4.0
+2025-26 Vienna,remaining_h,4.0,7,7.0
+2025-26 Vienna,remaining_h,5.0,8,8.0
+2025-26 Vienna,remaining_h,6.0,7,7.0
+2025-26 Vienna,remaining_h,7.0,4,4.0
+2025-26 Vienna,remaining_h,8.0,19,19.0
+2025-26 Vienna,remaining_h,9.0,3,3.0
+2025-26 Vienna,remaining_h,10.0,7,7.0
+2025-26 Vienna,remaining_h,11.0,6,6.0
+2025-26 Vienna,transit_h,5.0,1,1.0
+2025-26 Vienna,transit_h,14.0,1,1.0
+2025-26 Vienna,transit_h,19.0,2,2.0
+2025-26 Vienna,transit_h,21.0,1,1.0
+2025-26 Vienna,transit_h,22.0,2,2.0
+2025-26 Vienna,transit_h,24.0,2,2.0
+2025-26 Vienna,transit_h,25.0,7,7.0
+2025-26 Vienna,transit_h,26.0,2,2.0
+2025-26 Vienna,transit_h,28.0,5,5.0
+2025-26 Vienna,transit_h,29.0,5,5.0
+2025-26 Vienna,transit_h,30.0,3,3.0
+2025-26 Vienna,transit_h,31.0,3,3.0
+2025-26 Vienna,transit_h,32.0,2,2.0
+2025-26 Vienna,transit_h,33.0,3,3.0
+2025-26 Vienna,transit_h,35.0,2,2.0
+2025-26 Vienna,transit_h,36.0,5,5.0
+2025-26 Vienna,transit_h,37.0,6,6.0
+2025-26 Vienna,transit_h,38.0,7,7.0
+2025-26 Vienna,transit_h,39.0,3,3.0
+2025-26 Vienna,transit_h,40.0,1,1.0
+2025-26 Vienna,transit_h,41.0,2,2.0
+2025-26 Vienna,transit_h,42.0,7,7.0
+2025-26 Vienna,transit_h,43.0,5,5.0
+2025-26 Vienna,transit_h,44.0,11,11.0
+2025-26 Vienna,transit_h,45.0,3,3.0
+2025-26 Vienna,transit_h,46.0,5,5.0
+2025-26 Vienna,cue_age_h,3.0,1,1.0
+2025-26 Vienna,cue_age_h,11.0,1,1.0
+2025-26 Vienna,cue_age_h,13.0,1,1.0
+2025-26 Vienna,cue_age_h,14.0,1,1.0
+2025-26 Vienna,cue_age_h,16.0,1,1.0
+2025-26 Vienna,cue_age_h,17.0,2,2.0
+2025-26 Vienna,cue_age_h,18.0,2,2.0
+2025-26 Vienna,cue_age_h,19.0,1,1.0
+2025-26 Vienna,cue_age_h,20.0,5,5.0
+2025-26 Vienna,cue_age_h,21.0,1,1.0
+2025-26 Vienna,cue_age_h,22.0,1,1.0
+2025-26 Vienna,cue_age_h,23.0,1,1.0
+2025-26 Vienna,cue_age_h,24.0,4,4.0
+2025-26 Vienna,cue_age_h,25.0,7,7.0
+2025-26 Vienna,cue_age_h,26.0,1,1.0
+2025-26 Vienna,cue_age_h,27.0,4,4.0
+2025-26 Vienna,cue_age_h,28.0,2,2.0
+2025-26 Vienna,cue_age_h,29.0,3,3.0
+2025-26 Vienna,cue_age_h,30.0,1,1.0
+2025-26 Vienna,cue_age_h,31.0,4,4.0
+2025-26 Vienna,cue_age_h,33.0,5,5.0
+2025-26 Vienna,cue_age_h,34.0,4,4.0
+2025-26 Vienna,cue_age_h,35.0,9,9.0
+2025-26 Vienna,cue_age_h,36.0,34,34.0
+2025-26 held,remaining_h,0.0,129,1597.0
+2025-26 held,remaining_h,1.0,146,2017.6666666666663
+2025-26 held,remaining_h,2.0,135,1804.9999999999998
+2025-26 held,remaining_h,3.0,108,1535.9999999999998
+2025-26 held,remaining_h,4.0,102,1362.4999999999995
+2025-26 held,remaining_h,5.0,102,1362.4999999999995
+2025-26 held,remaining_h,6.0,135,1678.5
+2025-26 held,remaining_h,7.0,152,2087.666666666666
+2025-26 held,remaining_h,8.0,140,1867.1666666666663
+2025-26 held,remaining_h,9.0,105,1489.5000000000002
+2025-26 held,remaining_h,10.0,101,1331.6666666666663
+2025-26 held,remaining_h,11.0,107,1401.6666666666665
+2025-26 held,transit_h,1.0,2,38.666666666666664
+2025-26 held,transit_h,2.0,3,35.0
+2025-26 held,transit_h,3.0,2,38.666666666666664
+2025-26 held,transit_h,5.0,2,38.666666666666664
+2025-26 held,transit_h,6.0,2,27.166666666666664
+2025-26 held,transit_h,7.0,2,27.166666666666664
+2025-26 held,transit_h,8.0,3,46.5
+2025-26 held,transit_h,10.0,5,39.166666666666664
+2025-26 held,transit_h,11.0,11,97.66666666666666
+2025-26 held,transit_h,12.0,6,58.50000000000001
+2025-26 held,transit_h,13.0,4,54.33333333333333
+2025-26 held,transit_h,14.0,5,73.66666666666666
+2025-26 held,transit_h,15.0,4,42.833333333333336
+2025-26 held,transit_h,16.0,13,170.83333333333334
+2025-26 held,transit_h,17.0,7,100.83333333333333
+2025-26 held,transit_h,18.0,6,104.49999999999999
+2025-26 held,transit_h,19.0,6,115.99999999999999
+2025-26 held,transit_h,20.0,12,151.5
+2025-26 held,transit_h,21.0,10,135.83333333333331
+2025-26 held,transit_h,22.0,21,279.5
+2025-26 held,transit_h,23.0,24,429.5
+2025-26 held,transit_h,24.0,32,515.1666666666666
+2025-26 held,transit_h,25.0,30,453.4999999999999
+2025-26 held,transit_h,26.0,33,534.5
+2025-26 held,transit_h,27.0,40,474.33333333333326
+2025-26 held,transit_h,28.0,41,562.6666666666666
+2025-26 held,transit_h,29.0,57,756.9999999999999
+2025-26 held,transit_h,30.0,37,450.8333333333332
+2025-26 held,transit_h,31.0,49,740.3333333333334
+2025-26 held,transit_h,32.0,49,671.3333333333334
+2025-26 held,transit_h,33.0,27,291.99999999999994
+2025-26 held,transit_h,34.0,30,372.9999999999999
+2025-26 held,transit_h,35.0,58,822.3333333333333
+2025-26 held,transit_h,36.0,72,862.9999999999999
+2025-26 held,transit_h,37.0,56,783.6666666666665
+2025-26 held,transit_h,38.0,69,897.0000000000001
+2025-26 held,transit_h,39.0,56,737.6666666666666
+2025-26 held,transit_h,40.0,77,948.1666666666669
+2025-26 held,transit_h,41.0,78,1036.5000000000002
+2025-26 held,transit_h,42.0,91,1172.833333333333
+2025-26 held,transit_h,43.0,96,1281.0
+2025-26 held,transit_h,44.0,74,982.1666666666667
+2025-26 held,transit_h,45.0,48,675.0
+2025-26 held,transit_h,46.0,60,769.0000000000001
+2025-26 held,transit_h,47.0,52,637.3333333333335
+2025-26 held,cue_age_h,1.0,9,127.99999999999999
+2025-26 held,cue_age_h,2.0,4,54.333333333333336
+2025-26 held,cue_age_h,3.0,8,97.16666666666666
+2025-26 held,cue_age_h,5.0,1,7.833333333333333
+2025-26 held,cue_age_h,6.0,3,23.5
+2025-26 held,cue_age_h,7.0,2,38.666666666666664
+2025-26 held,cue_age_h,8.0,6,58.5
+2025-26 held,cue_age_h,9.0,11,143.66666666666666
+2025-26 held,cue_age_h,10.0,7,77.83333333333333
+2025-26 held,cue_age_h,11.0,9,116.49999999999999
+2025-26 held,cue_age_h,12.0,5,62.16666666666666
+2025-26 held,cue_age_h,13.0,8,131.66666666666666
+2025-26 held,cue_age_h,14.0,14,201.66666666666669
+2025-26 held,cue_age_h,15.0,8,120.16666666666666
+2025-26 held,cue_age_h,16.0,10,147.33333333333331
+2025-26 held,cue_age_h,17.0,17,294.16666666666663
+2025-26 held,cue_age_h,18.0,27,464.49999999999994
+2025-26 held,cue_age_h,19.0,19,263.8333333333333
+2025-26 held,cue_age_h,20.0,33,453.99999999999994
+2025-26 held,cue_age_h,21.0,31,415.3333333333332
+2025-26 held,cue_age_h,22.0,32,400.16666666666663
+2025-26 held,cue_age_h,23.0,31,461.3333333333332
+2025-26 held,cue_age_h,24.0,41,585.6666666666666
+2025-26 held,cue_age_h,25.0,48,801.5
+2025-26 held,cue_age_h,26.0,39,523.9999999999999
+2025-26 held,cue_age_h,27.0,31,392.3333333333332
+2025-26 held,cue_age_h,28.0,29,388.1666666666666
+2025-26 held,cue_age_h,29.0,45,524.9999999999999
+2025-26 held,cue_age_h,30.0,58,741.8333333333333
+2025-26 held,cue_age_h,31.0,49,671.3333333333334
+2025-26 held,cue_age_h,32.0,55,706.8333333333336
+2025-26 held,cue_age_h,33.0,52,706.3333333333335
+2025-26 held,cue_age_h,34.0,76,1009.3333333333335
+2025-26 held,cue_age_h,35.0,112,1498.3333333333335
+2025-26 held,cue_age_h,36.0,532,6823.833333333334
+2025-26 seen,remaining_h,0.0,162,1925.9999999999998
+2025-26 seen,remaining_h,1.0,186,2268.0
+2025-26 seen,remaining_h,2.0,139,1715.0
+2025-26 seen,remaining_h,3.0,123,1490.6666666666667
+2025-26 seen,remaining_h,4.0,145,1743.6666666666665
+2025-26 seen,remaining_h,5.0,131,1583.3333333333333
+2025-26 seen,remaining_h,6.0,152,1810.3333333333333
+2025-26 seen,remaining_h,7.0,175,2127.666666666667
+2025-26 seen,remaining_h,8.0,145,1783.3333333333335
+2025-26 seen,remaining_h,9.0,116,1434.3333333333337
+2025-26 seen,remaining_h,10.0,149,1808.6666666666665
+2025-26 seen,remaining_h,11.0,125,1493.666666666667
+2025-26 seen,transit_h,1.0,3,31.333333333333332
+2025-26 seen,transit_h,2.0,5,66.0
+2025-26 seen,transit_h,3.0,3,30.33333333333333
+2025-26 seen,transit_h,4.0,4,44.33333333333333
+2025-26 seen,transit_h,5.0,2,22.666666666666664
+2025-26 seen,transit_h,7.0,1,14.0
+2025-26 seen,transit_h,8.0,1,8.666666666666666
+2025-26 seen,transit_h,9.0,1,8.666666666666666
+2025-26 seen,transit_h,10.0,11,132.66666666666669
+2025-26 seen,transit_h,11.0,9,108.0
+2025-26 seen,transit_h,12.0,4,44.33333333333333
+2025-26 seen,transit_h,13.0,5,57.33333333333333
+2025-26 seen,transit_h,14.0,3,30.333333333333332
+2025-26 seen,transit_h,15.0,11,133.0
+2025-26 seen,transit_h,16.0,11,134.0
+2025-26 seen,transit_h,17.0,6,65.0
+2025-26 seen,transit_h,18.0,10,100.66666666666667
+2025-26 seen,transit_h,19.0,10,125.33333333333333
+2025-26 seen,transit_h,20.0,25,271.3333333333333
+2025-26 seen,transit_h,21.0,24,285.66666666666663
+2025-26 seen,transit_h,22.0,21,230.3333333333333
+2025-26 seen,transit_h,23.0,38,444.3333333333333
+2025-26 seen,transit_h,24.0,37,440.00000000000006
+2025-26 seen,transit_h,25.0,39,479.0
+2025-26 seen,transit_h,26.0,43,525.3333333333333
+2025-26 seen,transit_h,27.0,45,545.6666666666666
+2025-26 seen,transit_h,28.0,50,584.9999999999999
+2025-26 seen,transit_h,29.0,54,634.6666666666665
+2025-26 seen,transit_h,30.0,59,720.3333333333333
+2025-26 seen,transit_h,31.0,44,506.99999999999994
+2025-26 seen,transit_h,32.0,46,573.6666666666665
+2025-26 seen,transit_h,33.0,37,480.6666666666667
+2025-26 seen,transit_h,34.0,39,495.0
+2025-26 seen,transit_h,35.0,52,630.3333333333331
+2025-26 seen,transit_h,36.0,84,1045.6666666666667
+2025-26 seen,transit_h,37.0,87,1064.666666666667
+2025-26 seen,transit_h,38.0,84,1044.666666666667
+2025-26 seen,transit_h,39.0,79,951.6666666666664
+2025-26 seen,transit_h,40.0,83,994.3333333333333
+2025-26 seen,transit_h,41.0,93,1143.6666666666667
+2025-26 seen,transit_h,42.0,89,1088.3333333333335
+2025-26 seen,transit_h,43.0,90,1096.3333333333335
+2025-26 seen,transit_h,44.0,92,1131.666666666667
+2025-26 seen,transit_h,45.0,78,951.6666666666665
+2025-26 seen,transit_h,46.0,75,928.6666666666667
+2025-26 seen,transit_h,47.0,61,738.3333333333333
+2025-26 seen,cue_age_h,1.0,12,132.0
+2025-26 seen,cue_age_h,2.0,4,47.666666666666664
+2025-26 seen,cue_age_h,3.0,7,87.33333333333334
+2025-26 seen,cue_age_h,4.0,3,36.666666666666664
+2025-26 seen,cue_age_h,5.0,2,22.666666666666664
+2025-26 seen,cue_age_h,6.0,3,30.33333333333333
+2025-26 seen,cue_age_h,7.0,7,64.99999999999999
+2025-26 seen,cue_age_h,8.0,2,22.666666666666664
+2025-26 seen,cue_age_h,9.0,10,127.33333333333333
+2025-26 seen,cue_age_h,10.0,9,92.0
+2025-26 seen,cue_age_h,11.0,9,106.0
+2025-26 seen,cue_age_h,12.0,5,70.0
+2025-26 seen,cue_age_h,13.0,10,112.66666666666667
+2025-26 seen,cue_age_h,14.0,16,183.0
+2025-26 seen,cue_age_h,15.0,15,177.33333333333334
+2025-26 seen,cue_age_h,16.0,16,183.66666666666666
+2025-26 seen,cue_age_h,17.0,16,180.66666666666666
+2025-26 seen,cue_age_h,18.0,29,334.0
+2025-26 seen,cue_age_h,19.0,35,419.6666666666667
+2025-26 seen,cue_age_h,20.0,40,456.33333333333326
+2025-26 seen,cue_age_h,21.0,40,506.66666666666663
+2025-26 seen,cue_age_h,22.0,52,596.6666666666665
+2025-26 seen,cue_age_h,23.0,46,569.3333333333333
+2025-26 seen,cue_age_h,24.0,40,476.0
+2025-26 seen,cue_age_h,25.0,43,532.6666666666666
+2025-26 seen,cue_age_h,26.0,50,613.9999999999999
+2025-26 seen,cue_age_h,27.0,45,561.9999999999999
+2025-26 seen,cue_age_h,28.0,51,622.3333333333331
+2025-26 seen,cue_age_h,29.0,59,718.9999999999999
+2025-26 seen,cue_age_h,30.0,55,643.3333333333333
+2025-26 seen,cue_age_h,31.0,46,550.3333333333333
+2025-26 seen,cue_age_h,32.0,59,697.9999999999999
+2025-26 seen,cue_age_h,33.0,64,808.3333333333334
+2025-26 seen,cue_age_h,34.0,98,1182.666666666667
+2025-26 seen,cue_age_h,35.0,136,1634.0
+2025-26 seen,cue_age_h,36.0,614,7582.333333333334
+15 km held,remaining_h,0.0,301,3864.3333333333326
+15 km held,remaining_h,1.0,318,4284.999999999999
+15 km held,remaining_h,2.0,323,4416.166666666666
+15 km held,remaining_h,3.0,251,3495.6666666666665
+15 km held,remaining_h,4.0,224,3226.666666666667
+15 km held,remaining_h,5.0,239,3263.6666666666665
+15 km held,remaining_h,6.0,306,3926.499999999999
+15 km held,remaining_h,7.0,318,4262.0
+15 km held,remaining_h,8.0,329,4555.166666666666
+15 km held,remaining_h,9.0,251,3507.166666666667
+15 km held,remaining_h,10.0,227,3204.166666666667
+15 km held,remaining_h,11.0,245,3322.166666666667
+15 km held,transit_h,1.0,3,58.0
+15 km held,transit_h,2.0,8,108.66666666666666
+15 km held,transit_h,3.0,6,81.5
+15 km held,transit_h,4.0,4,65.83333333333333
+15 km held,transit_h,5.0,3,46.5
+15 km held,transit_h,6.0,4,54.33333333333333
+15 km held,transit_h,7.0,4,54.33333333333333
+15 km held,transit_h,8.0,5,62.16666666666666
+15 km held,transit_h,9.0,3,58.0
+15 km held,transit_h,10.0,7,77.83333333333333
+15 km held,transit_h,11.0,14,144.16666666666666
+15 km held,transit_h,12.0,13,170.83333333333337
+15 km held,transit_h,13.0,13,193.83333333333337
+15 km held,transit_h,14.0,9,151.0
+15 km held,transit_h,15.0,7,89.33333333333333
+15 km held,transit_h,16.0,22,310.33333333333326
+15 km held,transit_h,17.0,14,178.66666666666666
+15 km held,transit_h,18.0,14,224.66666666666669
+15 km held,transit_h,19.0,21,336.9999999999999
+15 km held,transit_h,20.0,29,422.6666666666666
+15 km held,transit_h,21.0,32,515.1666666666666
+15 km held,transit_h,22.0,41,585.6666666666666
+15 km held,transit_h,23.0,63,1045.5
+15 km held,transit_h,24.0,91,1356.8333333333333
+15 km held,transit_h,25.0,95,1319.166666666666
+15 km held,transit_h,26.0,91,1391.3333333333333
+15 km held,transit_h,27.0,105,1385.9999999999998
+15 km held,transit_h,28.0,83,1121.6666666666663
+15 km held,transit_h,29.0,102,1316.4999999999995
+15 km held,transit_h,30.0,83,1098.6666666666663
+15 km held,transit_h,31.0,99,1338.9999999999998
+15 km held,transit_h,32.0,105,1431.9999999999998
+15 km held,transit_h,33.0,78,898.5
+15 km held,transit_h,34.0,74,959.1666666666665
+15 km held,transit_h,35.0,109,1520.8333333333328
+15 km held,transit_h,36.0,168,2098.0
+15 km held,transit_h,37.0,151,1964.8333333333328
+15 km held,transit_h,38.0,167,2228.166666666666
+15 km held,transit_h,39.0,144,1921.4999999999998
+15 km held,transit_h,40.0,167,2343.166666666666
+15 km held,transit_h,41.0,153,2095.4999999999995
+15 km held,transit_h,42.0,199,2697.333333333333
+15 km held,transit_h,43.0,185,2553.166666666667
+15 km held,transit_h,44.0,162,2280.9999999999995
+15 km held,transit_h,45.0,122,1611.1666666666665
+15 km held,transit_h,46.0,131,1704.6666666666665
+15 km held,transit_h,47.0,129,1654.5
+15 km held,cue_age_h,1.0,18,244.5
+15 km held,cue_age_h,2.0,10,158.83333333333334
+15 km held,cue_age_h,3.0,12,163.0
+15 km held,cue_age_h,4.0,1,19.333333333333332
+15 km held,cue_age_h,5.0,3,35.0
+15 km held,cue_age_h,6.0,10,124.33333333333331
+15 km held,cue_age_h,7.0,10,158.83333333333334
+15 km held,cue_age_h,8.0,13,170.83333333333334
+15 km held,cue_age_h,9.0,13,182.33333333333334
+15 km held,cue_age_h,10.0,11,155.16666666666666
+15 km held,cue_age_h,11.0,21,336.9999999999999
+15 km held,cue_age_h,12.0,16,228.83333333333331
+15 km held,cue_age_h,13.0,15,267.0
+15 km held,cue_age_h,14.0,32,480.66666666666663
+15 km held,cue_age_h,15.0,19,252.33333333333334
+15 km held,cue_age_h,16.0,32,469.16666666666663
+15 km held,cue_age_h,17.0,51,790.5000000000001
+15 km held,cue_age_h,18.0,68,1038.6666666666667
+15 km held,cue_age_h,19.0,58,810.8333333333333
+15 km held,cue_age_h,20.0,73,974.3333333333334
+15 km held,cue_age_h,21.0,56,818.1666666666665
+15 km held,cue_age_h,22.0,69,931.5000000000001
+15 km held,cue_age_h,23.0,87,1187.4999999999993
+15 km held,cue_age_h,24.0,114,1594.5
+15 km held,cue_age_h,25.0,103,1565.8333333333328
+15 km held,cue_age_h,26.0,90,1187.9999999999998
+15 km held,cue_age_h,27.0,72,943.4999999999999
+15 km held,cue_age_h,28.0,74,993.6666666666665
+15 km held,cue_age_h,29.0,100,1231.833333333333
+15 km held,cue_age_h,30.0,108,1386.4999999999995
+15 km held,cue_age_h,31.0,120,1699.0000000000002
+15 km held,cue_age_h,32.0,130,1834.8333333333333
+15 km held,cue_age_h,33.0,121,1637.8333333333335
+15 km held,cue_age_h,34.0,178,2486.833333333333
+15 km held,cue_age_h,35.0,240,3145.0
+15 km held,cue_age_h,36.0,1184,15622.666666666664
+15 km Vienna,remaining_h,0.0,16,16.0
+15 km Vienna,remaining_h,1.0,12,12.0
+15 km Vienna,remaining_h,2.0,39,39.0
+15 km Vienna,remaining_h,3.0,23,23.0
+15 km Vienna,remaining_h,4.0,19,19.0
+15 km Vienna,remaining_h,5.0,24,24.0
+15 km Vienna,remaining_h,6.0,16,16.0
+15 km Vienna,remaining_h,7.0,11,11.0
+15 km Vienna,remaining_h,8.0,35,35.0
+15 km Vienna,remaining_h,9.0,21,21.0
+15 km Vienna,remaining_h,10.0,19,19.0
+15 km Vienna,remaining_h,11.0,20,20.0
+15 km Vienna,transit_h,2.0,1,1.0
+15 km Vienna,transit_h,3.0,1,1.0
+15 km Vienna,transit_h,5.0,1,1.0
+15 km Vienna,transit_h,7.0,1,1.0
+15 km Vienna,transit_h,13.0,1,1.0
+15 km Vienna,transit_h,14.0,1,1.0
+15 km Vienna,transit_h,15.0,1,1.0
+15 km Vienna,transit_h,18.0,2,2.0
+15 km Vienna,transit_h,19.0,2,2.0
+15 km Vienna,transit_h,20.0,4,4.0
+15 km Vienna,transit_h,21.0,2,2.0
+15 km Vienna,transit_h,22.0,4,4.0
+15 km Vienna,transit_h,23.0,2,2.0
+15 km Vienna,transit_h,24.0,7,7.0
+15 km Vienna,transit_h,25.0,13,13.0
+15 km Vienna,transit_h,26.0,12,12.0
+15 km Vienna,transit_h,27.0,2,2.0
+15 km Vienna,transit_h,28.0,11,11.0
+15 km Vienna,transit_h,29.0,5,5.0
+15 km Vienna,transit_h,30.0,8,8.0
+15 km Vienna,transit_h,31.0,7,7.0
+15 km Vienna,transit_h,32.0,6,6.0
+15 km Vienna,transit_h,33.0,10,10.0
+15 km Vienna,transit_h,34.0,4,4.0
+15 km Vienna,transit_h,35.0,8,8.0
+15 km Vienna,transit_h,36.0,7,7.0
+15 km Vienna,transit_h,37.0,12,12.0
+15 km Vienna,transit_h,38.0,19,19.0
+15 km Vienna,transit_h,39.0,9,9.0
+15 km Vienna,transit_h,40.0,11,11.0
+15 km Vienna,transit_h,41.0,10,10.0
+15 km Vienna,transit_h,42.0,12,12.0
+15 km Vienna,transit_h,43.0,13,13.0
+15 km Vienna,transit_h,44.0,16,16.0
+15 km Vienna,transit_h,45.0,10,10.0
+15 km Vienna,transit_h,46.0,11,11.0
+15 km Vienna,transit_h,47.0,9,9.0
+15 km Vienna,cue_age_h,1.0,2,2.0
+15 km Vienna,cue_age_h,3.0,1,1.0
+15 km Vienna,cue_age_h,4.0,1,1.0
+15 km Vienna,cue_age_h,9.0,1,1.0
+15 km Vienna,cue_age_h,10.0,1,1.0
+15 km Vienna,cue_age_h,11.0,4,4.0
+15 km Vienna,cue_age_h,12.0,1,1.0
+15 km Vienna,cue_age_h,13.0,2,2.0
+15 km Vienna,cue_age_h,14.0,2,2.0
+15 km Vienna,cue_age_h,16.0,4,4.0
+15 km Vienna,cue_age_h,17.0,5,5.0
+15 km Vienna,cue_age_h,18.0,6,6.0
+15 km Vienna,cue_age_h,19.0,5,5.0
+15 km Vienna,cue_age_h,20.0,7,7.0
+15 km Vienna,cue_age_h,21.0,4,4.0
+15 km Vienna,cue_age_h,22.0,5,5.0
+15 km Vienna,cue_age_h,23.0,6,6.0
+15 km Vienna,cue_age_h,24.0,11,11.0
+15 km Vienna,cue_age_h,25.0,14,14.0
+15 km Vienna,cue_age_h,26.0,4,4.0
+15 km Vienna,cue_age_h,27.0,6,6.0
+15 km Vienna,cue_age_h,28.0,4,4.0
+15 km Vienna,cue_age_h,29.0,6,6.0
+15 km Vienna,cue_age_h,30.0,7,7.0
+15 km Vienna,cue_age_h,31.0,10,10.0
+15 km Vienna,cue_age_h,32.0,8,8.0
+15 km Vienna,cue_age_h,33.0,7,7.0
+15 km Vienna,cue_age_h,34.0,10,10.0
+15 km Vienna,cue_age_h,35.0,17,17.0
+15 km Vienna,cue_age_h,36.0,94,94.0
+5 km Vienna,remaining_h,0.0,10,10.0
+5 km Vienna,remaining_h,1.0,11,11.0
+5 km Vienna,remaining_h,2.0,16,16.0
+5 km Vienna,remaining_h,3.0,6,6.0
+5 km Vienna,remaining_h,4.0,7,7.0
+5 km Vienna,remaining_h,5.0,10,10.0
+5 km Vienna,remaining_h,6.0,10,10.0
+5 km Vienna,remaining_h,7.0,11,11.0
+5 km Vienna,remaining_h,8.0,13,13.0
+5 km Vienna,remaining_h,9.0,5,5.0
+5 km Vienna,remaining_h,10.0,7,7.0
+5 km Vienna,remaining_h,11.0,10,10.0
+5 km Vienna,transit_h,3.0,1,1.0
+5 km Vienna,transit_h,5.0,1,1.0
+5 km Vienna,transit_h,14.0,1,1.0
+5 km Vienna,transit_h,19.0,2,2.0
+5 km Vienna,transit_h,20.0,2,2.0
+5 km Vienna,transit_h,21.0,1,1.0
+5 km Vienna,transit_h,23.0,1,1.0
+5 km Vienna,transit_h,24.0,1,1.0
+5 km Vienna,transit_h,25.0,2,2.0
+5 km Vienna,transit_h,26.0,1,1.0
+5 km Vienna,transit_h,27.0,4,4.0
+5 km Vienna,transit_h,28.0,2,2.0
+5 km Vienna,transit_h,29.0,3,3.0
+5 km Vienna,transit_h,30.0,1,1.0
+5 km Vienna,transit_h,31.0,3,3.0
+5 km Vienna,transit_h,32.0,2,2.0
+5 km Vienna,transit_h,33.0,5,5.0
+5 km Vienna,transit_h,35.0,6,6.0
+5 km Vienna,transit_h,36.0,9,9.0
+5 km Vienna,transit_h,37.0,7,7.0
+5 km Vienna,transit_h,38.0,8,8.0
+5 km Vienna,transit_h,39.0,7,7.0
+5 km Vienna,transit_h,40.0,4,4.0
+5 km Vienna,transit_h,41.0,6,6.0
+5 km Vienna,transit_h,42.0,7,7.0
+5 km Vienna,transit_h,43.0,7,7.0
+5 km Vienna,transit_h,44.0,9,9.0
+5 km Vienna,transit_h,45.0,7,7.0
+5 km Vienna,transit_h,46.0,4,4.0
+5 km Vienna,transit_h,47.0,2,2.0
+5 km Vienna,cue_age_h,1.0,1,1.0
+5 km Vienna,cue_age_h,3.0,1,1.0
+5 km Vienna,cue_age_h,11.0,1,1.0
+5 km Vienna,cue_age_h,13.0,2,2.0
+5 km Vienna,cue_age_h,17.0,1,1.0
+5 km Vienna,cue_age_h,18.0,2,2.0
+5 km Vienna,cue_age_h,19.0,2,2.0
+5 km Vienna,cue_age_h,21.0,3,3.0
+5 km Vienna,cue_age_h,22.0,3,3.0
+5 km Vienna,cue_age_h,24.0,1,1.0
+5 km Vienna,cue_age_h,25.0,3,3.0
+5 km Vienna,cue_age_h,27.0,4,4.0
+5 km Vienna,cue_age_h,28.0,5,5.0
+5 km Vienna,cue_age_h,29.0,2,2.0
+5 km Vienna,cue_age_h,30.0,5,5.0
+5 km Vienna,cue_age_h,31.0,4,4.0
+5 km Vienna,cue_age_h,32.0,6,6.0
+5 km Vienna,cue_age_h,33.0,6,6.0
+5 km Vienna,cue_age_h,34.0,9,9.0
+5 km Vienna,cue_age_h,35.0,14,14.0
+5 km Vienna,cue_age_h,36.0,41,41.0

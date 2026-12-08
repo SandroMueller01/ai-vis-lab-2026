@@ -1,0 +1,401 @@
+background,kind,variant,route,count,pairing,cooling_c,q50_lead24_c,mean_interval_width_change_c,target_differencing_changed
+diurnal-0,diurnal,closer spacing,Future warning,8,paired,0.3059793,-0.5995226,0.606803,False
+diurnal-0,diurnal,closer spacing,Future warning,8,shuffled,-0.0267306,-0.02190781,0.07987293,False
+diurnal-0,diurnal,earlier query,Future warning,8,paired,0.2416087,-0.2603207,0.4650767,False
+diurnal-0,diurnal,earlier query,Future warning,8,shuffled,-0.02791641,-0.1226473,0.1070112,False
+diurnal-0,diurnal,false alarms,Future warning,8,paired,0.006900582,-0.05647278,0.05379852,False
+diurnal-0,diurnal,false alarms,Future warning,8,shuffled,-0.04740408,0.03556252,0.05169972,False
+diurnal-0,diurnal,historical jitter,Future warning,8,paired,0.609221,-0.6317835,0.795974,False
+diurnal-0,diurnal,historical jitter,Future warning,8,shuffled,-0.03509272,-0.1082382,0.1371433,False
+diurnal-0,diurnal,narrower query,Future warning,8,paired,0.1363669,-0.3489208,0.3349278,False
+diurnal-0,diurnal,narrower query,Future warning,8,shuffled,-0.04150502,-0.06398201,0.04881668,False
+diurnal-0,diurnal,older,Future warning,8,paired,0.9420643,-1.092755,3.12089,False
+diurnal-0,diurnal,older,Future warning,8,shuffled,-0.04834488,0.04660034,0.1001313,False
+diurnal-0,diurnal,reference,Future marker,0,paired,-0.009178706,-0.003608704,0.01580322,False
+diurnal-0,diurnal,reference,Future marker,0,shuffled,-0.009178706,-0.003608704,0.01580322,False
+diurnal-0,diurnal,reference,Future marker,1,paired,0.004514036,-0.01948071,0.0166467,False
+diurnal-0,diurnal,reference,Future marker,1,shuffled,-0.009223665,0.008667946,0.008041899,False
+diurnal-0,diurnal,reference,Future marker,2,paired,0.1221893,-0.1360617,0.1464783,False
+diurnal-0,diurnal,reference,Future marker,2,shuffled,-0.009640807,0.0117197,0.005580226,False
+diurnal-0,diurnal,reference,Future marker,4,paired,1.34461,-0.2926207,1.485077,False
+diurnal-0,diurnal,reference,Future marker,4,shuffled,-0.004782132,-0.01984787,0.03457006,False
+diurnal-0,diurnal,reference,Future marker,8,paired,1.424676,-0.4088755,0.9443352,False
+diurnal-0,diurnal,reference,Future marker,8,shuffled,0.007832278,-0.03918076,0.01672061,False
+diurnal-0,diurnal,reference,Future marker,16,paired,3.326277,-1.288849,-0.6647893,False
+diurnal-0,diurnal,reference,Future marker,16,shuffled,0.1719445,0.1382532,0.04350267,False
+diurnal-0,diurnal,reference,Future warning,0,paired,-0.00452825,-0.01077747,0.0165474,False
+diurnal-0,diurnal,reference,Future warning,0,shuffled,-0.00452825,-0.01077747,0.0165474,False
+diurnal-0,diurnal,reference,Future warning,1,paired,0.006823199,-0.007102966,0.02668401,False
+diurnal-0,diurnal,reference,Future warning,1,shuffled,-0.001618976,0.00420475,0.01168835,False
+diurnal-0,diurnal,reference,Future warning,2,paired,0.05739323,-0.1177797,0.1726179,False
+diurnal-0,diurnal,reference,Future warning,2,shuffled,-0.005246684,0.002871513,0.01182727,False
+diurnal-0,diurnal,reference,Future warning,4,paired,0.2427958,-0.3807869,0.5732898,False
+diurnal-0,diurnal,reference,Future warning,4,shuffled,-0.007825103,-0.03155899,0.06165024,False
+diurnal-0,diurnal,reference,Future warning,8,paired,0.3311634,-0.4325829,0.5953075,False
+diurnal-0,diurnal,reference,Future warning,8,shuffled,-0.03687947,-0.1093521,0.1253732,False
+diurnal-0,diurnal,reference,Future warning,16,paired,2.753317,-2.170841,-1.109802,False
+diurnal-0,diurnal,reference,Future warning,16,shuffled,-0.2719448,0.2649784,0.4420462,False
+diurnal-0,diurnal,reference,Past pulse,0,paired,0.001818907,0.005814552,0.006352266,False
+diurnal-0,diurnal,reference,Past pulse,0,shuffled,0.001818907,0.005814552,0.006352266,False
+diurnal-0,diurnal,reference,Past pulse,1,paired,0.0004370552,0.0104475,0.006798188,False
+diurnal-0,diurnal,reference,Past pulse,1,shuffled,-0.0002702533,0.009815216,0.007387996,False
+diurnal-0,diurnal,reference,Past pulse,2,paired,0.0007345788,0.009156227,0.003339966,False
+diurnal-0,diurnal,reference,Past pulse,2,shuffled,0.0009121213,0.009632111,0.003307263,False
+diurnal-0,diurnal,reference,Past pulse,4,paired,-0.006639072,0.0005893707,0.00333639,False
+diurnal-0,diurnal,reference,Past pulse,4,shuffled,-0.005753426,0.000831604,0.003650983,False
+diurnal-0,diurnal,reference,Past pulse,8,paired,-0.002465634,0.01002312,0.005566716,False
+diurnal-0,diurnal,reference,Past pulse,8,shuffled,-0.002344949,0.007697105,0.0056928,False
+diurnal-0,diurnal,reference,Past pulse,16,paired,0.02388663,0.06013966,-0.08043215,False
+diurnal-0,diurnal,reference,Past pulse,16,shuffled,0.03611035,0.06074905,-0.05287306,False
+diurnal-0,diurnal,regular,Future warning,8,paired,0.2098815,-0.06677341,1.038986,False
+diurnal-0,diurnal,regular,Future warning,8,shuffled,-0.09754867,0.1120157,0.03991668,False
+diurnal-1,diurnal,closer spacing,Future warning,8,paired,0.3020104,-0.3140125,2.1326,False
+diurnal-1,diurnal,closer spacing,Future warning,8,shuffled,0.008156206,-0.1142349,0.1101239,False
+diurnal-1,diurnal,earlier query,Future warning,8,paired,1.221604,-3.061275,3.158173,False
+diurnal-1,diurnal,earlier query,Future warning,8,shuffled,0.01282179,-0.1482868,0.07210556,False
+diurnal-1,diurnal,false alarms,Future warning,8,paired,0.1388659,-0.04596424,0.762492,False
+diurnal-1,diurnal,false alarms,Future warning,8,shuffled,0.04408507,-0.1015215,0.01874765,False
+diurnal-1,diurnal,historical jitter,Future warning,8,paired,2.820257,-3.444442,3.154987,False
+diurnal-1,diurnal,historical jitter,Future warning,8,shuffled,0.04052891,-0.1093616,0.07846955,False
+diurnal-1,diurnal,narrower query,Future warning,8,paired,3.374789,-2.650053,5.776237,False
+diurnal-1,diurnal,narrower query,Future warning,8,shuffled,0.07470521,-0.05431938,0.04864617,False
+diurnal-1,diurnal,older,Future warning,8,paired,1.255192,-2.330406,4.927908,False
+diurnal-1,diurnal,older,Future warning,8,shuffled,-0.0153332,-0.03730965,0.09481815,False
+diurnal-1,diurnal,reference,Future marker,0,paired,-2.597598e-05,-0.01495743,0.009610693,False
+diurnal-1,diurnal,reference,Future marker,0,shuffled,-2.597598e-05,-0.01495743,0.009610693,False
+diurnal-1,diurnal,reference,Future marker,1,paired,0.01024859,-0.01939106,0.01622669,False
+diurnal-1,diurnal,reference,Future marker,1,shuffled,-0.004869098,-0.01032829,0.002163092,False
+diurnal-1,diurnal,reference,Future marker,2,paired,0.02694214,-0.02462673,0.04138212,False
+diurnal-1,diurnal,reference,Future marker,2,shuffled,-0.004583382,-0.007878304,0.002822558,False
+diurnal-1,diurnal,reference,Future marker,4,paired,1.83002,0.1346941,3.847217,False
+diurnal-1,diurnal,reference,Future marker,4,shuffled,-0.006822155,-0.01299953,0.01779159,False
+diurnal-1,diurnal,reference,Future marker,8,paired,5.927657,-3.076118,4.150793,False
+diurnal-1,diurnal,reference,Future marker,8,shuffled,-0.03441365,0.0233984,0.09302215,False
+diurnal-1,diurnal,reference,Future marker,16,paired,3.526825,-1.829516,2.077391,False
+diurnal-1,diurnal,reference,Future marker,16,shuffled,-0.001065046,-0.1062632,0.2109857,False
+diurnal-1,diurnal,reference,Future warning,0,paired,0.006477992,-0.008211136,0.01090534,False
+diurnal-1,diurnal,reference,Future warning,0,shuffled,0.006477992,-0.008211136,0.01090534,False
+diurnal-1,diurnal,reference,Future warning,1,paired,0.02998041,-0.01152802,0.02651858,False
+diurnal-1,diurnal,reference,Future warning,1,shuffled,0.01666709,-0.00177002,0.01277574,False
+diurnal-1,diurnal,reference,Future warning,2,paired,0.03665025,0.009245872,0.04248607,False
+diurnal-1,diurnal,reference,Future warning,2,shuffled,0.01421358,0.003659248,0.01806764,False
+diurnal-1,diurnal,reference,Future warning,4,paired,2.305343,-2.337561,6.473577,False
+diurnal-1,diurnal,reference,Future warning,4,shuffled,0.02767007,-0.06056213,0.03905864,False
+diurnal-1,diurnal,reference,Future warning,8,paired,3.186526,-3.38658,3.487472,False
+diurnal-1,diurnal,reference,Future warning,8,shuffled,0.034734,-0.1113682,0.07841257,False
+diurnal-1,diurnal,reference,Future warning,16,paired,3.905379,-3.004978,2.497477,False
+diurnal-1,diurnal,reference,Future warning,16,shuffled,-0.1957976,0.07300854,-0.3154902,False
+diurnal-1,diurnal,reference,Past pulse,0,paired,0.0005830583,-0.003923416,0.001367211,False
+diurnal-1,diurnal,reference,Past pulse,0,shuffled,0.0005830583,-0.003923416,0.001367211,False
+diurnal-1,diurnal,reference,Past pulse,1,paired,-0.001801218,-5.817413e-05,0.0008728107,False
+diurnal-1,diurnal,reference,Past pulse,1,shuffled,-0.001633235,-0.0002202988,0.0009335677,False
+diurnal-1,diurnal,reference,Past pulse,2,paired,0.001110735,-0.001836777,0.001137376,False
+diurnal-1,diurnal,reference,Past pulse,2,shuffled,0.001988116,-0.002094269,0.001124342,False
+diurnal-1,diurnal,reference,Past pulse,4,paired,0.003583182,-0.03365612,0.01412825,False
+diurnal-1,diurnal,reference,Past pulse,4,shuffled,0.003592446,-0.03442001,0.01415678,False
+diurnal-1,diurnal,reference,Past pulse,8,paired,-0.001682009,-0.04480648,0.02842132,False
+diurnal-1,diurnal,reference,Past pulse,8,shuffled,-0.001505216,-0.04618454,0.02800544,False
+diurnal-1,diurnal,reference,Past pulse,16,paired,0.1114769,-0.08869457,-0.002880991,False
+diurnal-1,diurnal,reference,Past pulse,16,shuffled,0.09324317,-0.08930779,-0.003108164,False
+diurnal-1,diurnal,regular,Future warning,8,paired,0.2113179,-0.3141708,2.684065,False
+diurnal-1,diurnal,regular,Future warning,8,shuffled,-0.01626687,0.01053524,0.07630658,False
+diurnal-2,diurnal,closer spacing,Future warning,8,paired,0.911284,-1.013966,4.320486,False
+diurnal-2,diurnal,closer spacing,Future warning,8,shuffled,-0.02840101,0.0343132,0.02263053,False
+diurnal-2,diurnal,earlier query,Future warning,8,paired,1.672944,-2.466773,4.591033,False
+diurnal-2,diurnal,earlier query,Future warning,8,shuffled,-0.04693154,0.02649975,-0.01196009,False
+diurnal-2,diurnal,false alarms,Future warning,8,paired,0.8945414,-1.361498,5.805392,False
+diurnal-2,diurnal,false alarms,Future warning,8,shuffled,-0.09996026,0.09804249,-0.8955026,False
+diurnal-2,diurnal,historical jitter,Future warning,8,paired,3.316415,-3.056366,4.357228,False
+diurnal-2,diurnal,historical jitter,Future warning,8,shuffled,-0.09396453,0.08392143,-0.2755205,False
+diurnal-2,diurnal,narrower query,Future warning,8,paired,3.162594,-3.151813,5.385471,False
+diurnal-2,diurnal,narrower query,Future warning,8,shuffled,-0.08131209,0.1771164,-0.3704851,False
+diurnal-2,diurnal,older,Future warning,8,paired,0.104269,-0.2750998,0.228904,False
+diurnal-2,diurnal,older,Future warning,8,shuffled,0.008050919,-0.06053734,0.01371181,False
+diurnal-2,diurnal,reference,Future marker,0,paired,0.007321085,-0.009520531,0.01415165,False
+diurnal-2,diurnal,reference,Future marker,0,shuffled,0.007321085,-0.009520531,0.01415165,False
+diurnal-2,diurnal,reference,Future marker,1,paired,0.02196389,-0.04214668,0.05906141,False
+diurnal-2,diurnal,reference,Future marker,1,shuffled,0.004178751,-0.006664276,0.006043275,False
+diurnal-2,diurnal,reference,Future marker,2,paired,0.9152655,-0.1552248,1.990256,False
+diurnal-2,diurnal,reference,Future marker,2,shuffled,0.003138338,0.001318932,0.002699653,False
+diurnal-2,diurnal,reference,Future marker,4,paired,3.205921,-1.55807,4.914531,False
+diurnal-2,diurnal,reference,Future marker,4,shuffled,0.005017008,0.008774757,0.001217127,False
+diurnal-2,diurnal,reference,Future marker,8,paired,4.560663,-2.861184,4.532466,False
+diurnal-2,diurnal,reference,Future marker,8,shuffled,0.05327965,0.05155659,1.604461,False
+diurnal-2,diurnal,reference,Future marker,16,paired,2.721704,-1.403784,-0.9172494,False
+diurnal-2,diurnal,reference,Future marker,16,shuffled,-0.03944701,-0.3335199,0.3582832,False
+diurnal-2,diurnal,reference,Future warning,0,paired,-0.005357061,-0.02015018,0.01061332,False
+diurnal-2,diurnal,reference,Future warning,0,shuffled,-0.005357061,-0.02015018,0.01061332,False
+diurnal-2,diurnal,reference,Future warning,1,paired,0.002498718,-0.02683449,0.01996275,False
+diurnal-2,diurnal,reference,Future warning,1,shuffled,-0.001366729,-0.01898575,0.01221895,False
+diurnal-2,diurnal,reference,Future warning,2,paired,0.05566563,-0.1777706,0.1832941,False
+diurnal-2,diurnal,reference,Future warning,2,shuffled,-0.0027917,-0.02396488,0.0230372,False
+diurnal-2,diurnal,reference,Future warning,4,paired,3.019483,-4.721023,7.618752,False
+diurnal-2,diurnal,reference,Future warning,4,shuffled,-0.02129682,-0.06048965,0.03984165,False
+diurnal-2,diurnal,reference,Future warning,8,paired,3.533578,-3.343357,4.46938,False
+diurnal-2,diurnal,reference,Future warning,8,shuffled,-0.08426673,0.08985901,-0.3050278,False
+diurnal-2,diurnal,reference,Future warning,16,paired,0.8442303,-1.612957,-1.001803,False
+diurnal-2,diurnal,reference,Future warning,16,shuffled,0.2036372,-0.3408761,0.4110271,False
+diurnal-2,diurnal,reference,Past pulse,0,paired,0.002453782,-0.001227379,0.005654176,False
+diurnal-2,diurnal,reference,Past pulse,0,shuffled,0.002453782,-0.001227379,0.005654176,False
+diurnal-2,diurnal,reference,Past pulse,1,paired,-0.005913076,0.005689621,0.01006528,False
+diurnal-2,diurnal,reference,Past pulse,1,shuffled,-0.005293687,0.006591797,0.01023138,False
+diurnal-2,diurnal,reference,Past pulse,2,paired,-0.009052889,0.006598473,0.006657839,False
+diurnal-2,diurnal,reference,Past pulse,2,shuffled,-0.007816564,0.00630188,0.00686868,False
+diurnal-2,diurnal,reference,Past pulse,4,paired,-0.009328274,-0.004799843,0.004282514,False
+diurnal-2,diurnal,reference,Past pulse,4,shuffled,-0.008057935,-0.003738403,0.003307025,False
+diurnal-2,diurnal,reference,Past pulse,8,paired,-0.0277502,0.002335548,-0.3575091,False
+diurnal-2,diurnal,reference,Past pulse,8,shuffled,-0.02753103,0.01008987,-0.3623863,False
+diurnal-2,diurnal,reference,Past pulse,16,paired,0.05607361,0.02744961,-0.01912629,False
+diurnal-2,diurnal,reference,Past pulse,16,shuffled,0.05776338,0.03633833,-0.00736481,False
+diurnal-2,diurnal,regular,Future warning,8,paired,0.274832,-0.2319231,0.8420315,False
+diurnal-2,diurnal,regular,Future warning,8,shuffled,-0.07937777,0.06993484,-0.04504542,False
+diurnal-3,diurnal,closer spacing,Future warning,8,paired,3.084046,-2.85253,4.153891,False
+diurnal-3,diurnal,closer spacing,Future warning,8,shuffled,0.03416677,-0.08746624,0.1545845,False
+diurnal-3,diurnal,earlier query,Future warning,8,paired,2.154181,-1.591775,4.574967,False
+diurnal-3,diurnal,earlier query,Future warning,8,shuffled,0.03054803,-0.1092186,0.03448308,False
+diurnal-3,diurnal,false alarms,Future warning,8,paired,0.06745018,-0.06413078,0.05186105,False
+diurnal-3,diurnal,false alarms,Future warning,8,shuffled,0.05095387,-0.0636425,0.009946425,False
+diurnal-3,diurnal,historical jitter,Future warning,8,paired,2.91689,-2.497668,3.594789,False
+diurnal-3,diurnal,historical jitter,Future warning,8,shuffled,0.05523407,-0.1050539,0.0428551,False
+diurnal-3,diurnal,narrower query,Future warning,8,paired,1.310257,-1.053778,4.111862,False
+diurnal-3,diurnal,narrower query,Future warning,8,shuffled,0.05999724,-0.06868839,0.01432014,False
+diurnal-3,diurnal,older,Future warning,8,paired,2.166807,-2.7217,5.070545,False
+diurnal-3,diurnal,older,Future warning,8,shuffled,0.02485334,0.05353069,0.08978311,False
+diurnal-3,diurnal,reference,Future marker,0,paired,0.006515661,-0.02982616,0.02088904,False
+diurnal-3,diurnal,reference,Future marker,0,shuffled,0.006515661,-0.02982616,0.02088904,False
+diurnal-3,diurnal,reference,Future marker,1,paired,0.1048625,-0.05142879,0.1764564,False
+diurnal-3,diurnal,reference,Future marker,1,shuffled,0.00584734,-0.02959633,0.02503391,False
+diurnal-3,diurnal,reference,Future marker,2,paired,0.5771381,-0.07892513,1.002186,False
+diurnal-3,diurnal,reference,Future marker,2,shuffled,-0.001053469,-0.02956486,0.02487957,False
+diurnal-3,diurnal,reference,Future marker,4,paired,2.618918,-0.4707565,3.152217,False
+diurnal-3,diurnal,reference,Future marker,4,shuffled,-0.01472734,-0.028615,0.0386165,False
+diurnal-3,diurnal,reference,Future marker,8,paired,3.745737,-0.747962,4.132315,False
+diurnal-3,diurnal,reference,Future marker,8,shuffled,-0.007477579,-0.0377655,0.01980289,False
+diurnal-3,diurnal,reference,Future marker,16,paired,2.325132,-0.6963444,-0.6622794,False
+diurnal-3,diurnal,reference,Future marker,16,shuffled,-0.09953821,0.1424408,0.1876394,False
+diurnal-3,diurnal,reference,Future warning,0,paired,0.01966036,-0.03924561,0.0243808,False
+diurnal-3,diurnal,reference,Future warning,0,shuffled,0.01966036,-0.03924561,0.0243808,False
+diurnal-3,diurnal,reference,Future warning,1,paired,0.03502857,-0.05011368,0.05183085,False
+diurnal-3,diurnal,reference,Future warning,1,shuffled,0.02339606,-0.04801941,0.03366228,False
+diurnal-3,diurnal,reference,Future warning,2,paired,0.05412488,-0.06220531,0.1060541,False
+diurnal-3,diurnal,reference,Future warning,2,shuffled,0.03209643,-0.05463696,0.04709744,False
+diurnal-3,diurnal,reference,Future warning,4,paired,0.3290585,-0.3819599,1.620497,False
+diurnal-3,diurnal,reference,Future warning,4,shuffled,0.03934304,-0.06215477,0.06503316,False
+diurnal-3,diurnal,reference,Future warning,8,paired,3.154006,-2.632635,4.357039,False
+diurnal-3,diurnal,reference,Future warning,8,shuffled,0.05622711,-0.1111908,0.04417698,False
+diurnal-3,diurnal,reference,Future warning,16,paired,1.590658,-1.028841,-1.40861,False
+diurnal-3,diurnal,reference,Future warning,16,shuffled,-0.5773053,0.1572962,0.2803419,False
+diurnal-3,diurnal,reference,Past pulse,0,paired,0.003552891,-0.01584435,0.002537886,False
+diurnal-3,diurnal,reference,Past pulse,0,shuffled,0.003552891,-0.01584435,0.002537886,False
+diurnal-3,diurnal,reference,Past pulse,1,paired,0.003282683,-0.01364326,0.003334602,False
+diurnal-3,diurnal,reference,Past pulse,1,shuffled,0.003317469,-0.01360703,0.003599922,False
+diurnal-3,diurnal,reference,Past pulse,2,paired,0.001135962,-0.01650524,0.002674659,False
+diurnal-3,diurnal,reference,Past pulse,2,shuffled,0.001238028,-0.01662636,0.002758344,False
+diurnal-3,diurnal,reference,Past pulse,4,paired,-0.001313255,-0.01778984,0.002883514,False
+diurnal-3,diurnal,reference,Past pulse,4,shuffled,-0.001242956,-0.01758289,0.003088395,False
+diurnal-3,diurnal,reference,Past pulse,8,paired,-0.0009891875,-0.01793098,0.00835224,False
+diurnal-3,diurnal,reference,Past pulse,8,shuffled,-0.002999783,-0.01558208,0.007582506,False
+diurnal-3,diurnal,reference,Past pulse,16,paired,-0.01513175,0.003175735,-0.06856123,False
+diurnal-3,diurnal,reference,Past pulse,16,shuffled,-0.01448756,-0.008718491,-0.0489704,False
+diurnal-3,diurnal,regular,Future warning,8,paired,2.900738,-5.021598,4.996108,False
+diurnal-3,diurnal,regular,Future warning,8,shuffled,0.1052104,-0.2045288,0.1385652,False
+INCA-575-2025-10-01T11:00:00+00:00,INCA background,closer spacing,Future warning,8,paired,0.1229856,-0.3212967,0.4364981,False
+INCA-575-2025-10-01T11:00:00+00:00,INCA background,closer spacing,Future warning,8,shuffled,0.04037657,-0.3180008,0.1569184,False
+INCA-575-2025-10-01T11:00:00+00:00,INCA background,earlier query,Future warning,8,paired,0.05770981,-0.2175217,0.2947408,False
+INCA-575-2025-10-01T11:00:00+00:00,INCA background,earlier query,Future warning,8,shuffled,0.02906397,-0.228466,0.2066237,False
+INCA-575-2025-10-01T11:00:00+00:00,INCA background,false alarms,Future warning,8,paired,-0.0297904,0.01799488,0.1047807,False
+INCA-575-2025-10-01T11:00:00+00:00,INCA background,false alarms,Future warning,8,shuffled,-0.07511739,0.09664249,0.08399741,False
+INCA-575-2025-10-01T11:00:00+00:00,INCA background,historical jitter,Future warning,8,paired,0.04249386,-0.2484236,0.3127255,False
+INCA-575-2025-10-01T11:00:00+00:00,INCA background,historical jitter,Future warning,8,shuffled,0.01181107,-0.1281767,0.2137055,False
+INCA-575-2025-10-01T11:00:00+00:00,INCA background,narrower query,Future warning,8,paired,0.05833689,-0.2375526,0.2855658,False
+INCA-575-2025-10-01T11:00:00+00:00,INCA background,narrower query,Future warning,8,shuffled,0.06255904,-0.2116423,0.2274263,False
+INCA-575-2025-10-01T11:00:00+00:00,INCA background,older,Future warning,8,paired,0.02982628,-0.2443027,0.396731,False
+INCA-575-2025-10-01T11:00:00+00:00,INCA background,older,Future warning,8,shuffled,-0.03464874,-0.1648273,0.3226801,False
+INCA-575-2025-10-01T11:00:00+00:00,INCA background,reference,Future marker,0,paired,0.08592317,-0.2129917,0.4056914,False
+INCA-575-2025-10-01T11:00:00+00:00,INCA background,reference,Future marker,0,shuffled,0.08592317,-0.2129917,0.4056914,False
+INCA-575-2025-10-01T11:00:00+00:00,INCA background,reference,Future marker,1,paired,0.1158242,-0.3074551,0.2883167,False
+INCA-575-2025-10-01T11:00:00+00:00,INCA background,reference,Future marker,1,shuffled,0.1048358,-0.2891569,0.2574208,False
+INCA-575-2025-10-01T11:00:00+00:00,INCA background,reference,Future marker,2,paired,0.1142842,-0.3472271,0.3391805,False
+INCA-575-2025-10-01T11:00:00+00:00,INCA background,reference,Future marker,2,shuffled,0.1091788,-0.3272505,0.2888839,False
+INCA-575-2025-10-01T11:00:00+00:00,INCA background,reference,Future marker,4,paired,0.1491957,-0.2872601,0.4945788,False
+INCA-575-2025-10-01T11:00:00+00:00,INCA background,reference,Future marker,4,shuffled,0.1004396,-0.3197336,0.2684562,False
+INCA-575-2025-10-01T11:00:00+00:00,INCA background,reference,Future marker,8,paired,0.1408526,-0.307415,0.5437873,False
+INCA-575-2025-10-01T11:00:00+00:00,INCA background,reference,Future marker,8,shuffled,0.0855305,-0.3347464,0.3486074,False
+INCA-575-2025-10-01T11:00:00+00:00,INCA background,reference,Future marker,16,paired,0.2560189,-0.4385586,0.6560172,False
+INCA-575-2025-10-01T11:00:00+00:00,INCA background,reference,Future marker,16,shuffled,-0.02533815,0.06735325,0.3772252,False
+INCA-575-2025-10-01T11:00:00+00:00,INCA background,reference,Future warning,0,paired,0.04080834,-0.2211723,0.2724892,False
+INCA-575-2025-10-01T11:00:00+00:00,INCA background,reference,Future warning,0,shuffled,0.04080834,-0.2211723,0.2724892,False
+INCA-575-2025-10-01T11:00:00+00:00,INCA background,reference,Future warning,1,paired,-0.02827079,-0.1780319,0.2977001,False
+INCA-575-2025-10-01T11:00:00+00:00,INCA background,reference,Future warning,1,shuffled,-0.007827646,-0.1764603,0.238744,False
+INCA-575-2025-10-01T11:00:00+00:00,INCA background,reference,Future warning,2,paired,0.07751007,-0.427557,0.4314953,False
+INCA-575-2025-10-01T11:00:00+00:00,INCA background,reference,Future warning,2,shuffled,0.02600302,-0.2682419,0.2885967,False
+INCA-575-2025-10-01T11:00:00+00:00,INCA background,reference,Future warning,4,paired,-0.00881404,-0.2634888,0.373049,False
+INCA-575-2025-10-01T11:00:00+00:00,INCA background,reference,Future warning,4,shuffled,0.0195946,-0.2405338,0.2055669,False
+INCA-575-2025-10-01T11:00:00+00:00,INCA background,reference,Future warning,8,paired,0.03333718,-0.2111483,0.2986075,False
+INCA-575-2025-10-01T11:00:00+00:00,INCA background,reference,Future warning,8,shuffled,0.01649661,-0.1570396,0.2113434,False
+INCA-575-2025-10-01T11:00:00+00:00,INCA background,reference,Future warning,16,paired,0.3680017,-0.5061665,0.3622839,False
+INCA-575-2025-10-01T11:00:00+00:00,INCA background,reference,Future warning,16,shuffled,0.0354894,-0.2285023,0.4092214,False
+INCA-575-2025-10-01T11:00:00+00:00,INCA background,reference,Past pulse,0,paired,0.04409563,-0.1454906,-0.002266308,False
+INCA-575-2025-10-01T11:00:00+00:00,INCA background,reference,Past pulse,0,shuffled,0.04409563,-0.1454906,-0.002266308,False
+INCA-575-2025-10-01T11:00:00+00:00,INCA background,reference,Past pulse,1,paired,0.03388169,-0.1276684,-0.01447725,False
+INCA-575-2025-10-01T11:00:00+00:00,INCA background,reference,Past pulse,1,shuffled,0.03451663,-0.1278267,-0.01698126,False
+INCA-575-2025-10-01T11:00:00+00:00,INCA background,reference,Past pulse,2,paired,0.03278053,-0.1237736,-0.01750912,False
+INCA-575-2025-10-01T11:00:00+00:00,INCA background,reference,Past pulse,2,shuffled,0.03399722,-0.1252003,-0.01930559,False
+INCA-575-2025-10-01T11:00:00+00:00,INCA background,reference,Past pulse,4,paired,0.006308397,-0.03423119,-0.01186546,False
+INCA-575-2025-10-01T11:00:00+00:00,INCA background,reference,Past pulse,4,shuffled,-0.004496529,-0.008551598,-0.01242872,False
+INCA-575-2025-10-01T11:00:00+00:00,INCA background,reference,Past pulse,8,paired,-0.003370081,-0.0142498,-0.01120881,False
+INCA-575-2025-10-01T11:00:00+00:00,INCA background,reference,Past pulse,8,shuffled,-0.01077334,0.004601479,-0.01147153,False
+INCA-575-2025-10-01T11:00:00+00:00,INCA background,reference,Past pulse,16,paired,-0.07850356,0.1209316,-0.06169502,False
+INCA-575-2025-10-01T11:00:00+00:00,INCA background,reference,Past pulse,16,shuffled,-0.08170385,0.1331806,-0.06086675,False
+INCA-575-2025-10-01T11:00:00+00:00,INCA background,regular,Future warning,8,paired,0.06086145,-0.2289314,0.3267414,False
+INCA-575-2025-10-01T11:00:00+00:00,INCA background,regular,Future warning,8,shuffled,0.04971917,-0.1753578,0.1012863,False
+INCA-69-2025-12-31T17:00:00+00:00,INCA background,closer spacing,Future warning,8,paired,0.1614916,-0.9761746,1.127426,False
+INCA-69-2025-12-31T17:00:00+00:00,INCA background,closer spacing,Future warning,8,shuffled,-0.4642373,0.1424053,0.2411784,False
+INCA-69-2025-12-31T17:00:00+00:00,INCA background,earlier query,Future warning,8,paired,0.762031,-1.086828,2.135444,False
+INCA-69-2025-12-31T17:00:00+00:00,INCA background,earlier query,Future warning,8,shuffled,-0.5929523,-0.06711483,0.4915791,False
+INCA-69-2025-12-31T17:00:00+00:00,INCA background,false alarms,Future warning,8,paired,0.276576,-0.2694831,0.4536293,False
+INCA-69-2025-12-31T17:00:00+00:00,INCA background,false alarms,Future warning,8,shuffled,0.02155598,-0.1141493,0.3220757,False
+INCA-69-2025-12-31T17:00:00+00:00,INCA background,historical jitter,Future warning,8,paired,0.7658619,-1.034586,1.957057,False
+INCA-69-2025-12-31T17:00:00+00:00,INCA background,historical jitter,Future warning,8,shuffled,-0.5255815,-0.02347469,0.3580019,False
+INCA-69-2025-12-31T17:00:00+00:00,INCA background,narrower query,Future warning,8,paired,0.2561949,-0.99579,1.597844,False
+INCA-69-2025-12-31T17:00:00+00:00,INCA background,narrower query,Future warning,8,shuffled,-0.530389,0.005619049,0.3386563,False
+INCA-69-2025-12-31T17:00:00+00:00,INCA background,older,Future warning,8,paired,0.3192976,-0.7371864,0.9882823,False
+INCA-69-2025-12-31T17:00:00+00:00,INCA background,older,Future warning,8,shuffled,-0.1224203,-0.08058691,0.3480324,False
+INCA-69-2025-12-31T17:00:00+00:00,INCA background,reference,Future marker,0,paired,-0.02414507,0.07022953,0.3556687,False
+INCA-69-2025-12-31T17:00:00+00:00,INCA background,reference,Future marker,0,shuffled,-0.02414507,0.07022953,0.3556687,False
+INCA-69-2025-12-31T17:00:00+00:00,INCA background,reference,Future marker,1,paired,-0.09874807,0.04544926,0.3183592,False
+INCA-69-2025-12-31T17:00:00+00:00,INCA background,reference,Future marker,1,shuffled,-0.1273543,0.03436518,0.3096531,False
+INCA-69-2025-12-31T17:00:00+00:00,INCA background,reference,Future marker,2,paired,-0.101372,0.008244038,0.3446008,False
+INCA-69-2025-12-31T17:00:00+00:00,INCA background,reference,Future marker,2,shuffled,-0.1207516,0.04181027,0.2837158,False
+INCA-69-2025-12-31T17:00:00+00:00,INCA background,reference,Future marker,4,paired,-0.2722611,-0.2306745,0.8045263,False
+INCA-69-2025-12-31T17:00:00+00:00,INCA background,reference,Future marker,4,shuffled,-0.2329552,0.01240301,0.4156726,False
+INCA-69-2025-12-31T17:00:00+00:00,INCA background,reference,Future marker,8,paired,-0.04703397,-0.5542593,1.063317,False
+INCA-69-2025-12-31T17:00:00+00:00,INCA background,reference,Future marker,8,shuffled,-0.6667021,0.03211212,0.5298237,False
+INCA-69-2025-12-31T17:00:00+00:00,INCA background,reference,Future marker,16,paired,-0.1321461,-0.7193224,0.3288436,False
+INCA-69-2025-12-31T17:00:00+00:00,INCA background,reference,Future marker,16,shuffled,-0.4342793,0.1580906,0.4676153,False
+INCA-69-2025-12-31T17:00:00+00:00,INCA background,reference,Future warning,0,paired,0.1261598,0.006608486,0.2419682,False
+INCA-69-2025-12-31T17:00:00+00:00,INCA background,reference,Future warning,0,shuffled,0.1261598,0.006608486,0.2419682,False
+INCA-69-2025-12-31T17:00:00+00:00,INCA background,reference,Future warning,1,paired,0.01924061,-0.01117992,0.2039234,False
+INCA-69-2025-12-31T17:00:00+00:00,INCA background,reference,Future warning,1,shuffled,0.02044129,0.01158667,0.1646654,False
+INCA-69-2025-12-31T17:00:00+00:00,INCA background,reference,Future warning,2,paired,-0.02986093,-0.1014123,0.316706,False
+INCA-69-2025-12-31T17:00:00+00:00,INCA background,reference,Future warning,2,shuffled,-0.04326149,0.003375769,0.2052725,False
+INCA-69-2025-12-31T17:00:00+00:00,INCA background,reference,Future warning,4,paired,0.7115825,-1.993685,2.318301,False
+INCA-69-2025-12-31T17:00:00+00:00,INCA background,reference,Future warning,4,shuffled,-0.1675248,0.02162862,0.3072396,False
+INCA-69-2025-12-31T17:00:00+00:00,INCA background,reference,Future warning,8,paired,0.6845286,-1.413041,2.020625,False
+INCA-69-2025-12-31T17:00:00+00:00,INCA background,reference,Future warning,8,shuffled,-0.4166804,-0.1327496,0.4598557,False
+INCA-69-2025-12-31T17:00:00+00:00,INCA background,reference,Future warning,16,paired,0.2193898,-0.851748,0.07660538,False
+INCA-69-2025-12-31T17:00:00+00:00,INCA background,reference,Future warning,16,shuffled,-0.08048797,-0.02780886,0.3063832,False
+INCA-69-2025-12-31T17:00:00+00:00,INCA background,reference,Past pulse,0,paired,0.1539579,0.06744385,-0.02019766,False
+INCA-69-2025-12-31T17:00:00+00:00,INCA background,reference,Past pulse,0,shuffled,0.1539579,0.06744385,-0.02019766,False
+INCA-69-2025-12-31T17:00:00+00:00,INCA background,reference,Past pulse,1,paired,0.1251385,0.05674839,-0.0705345,False
+INCA-69-2025-12-31T17:00:00+00:00,INCA background,reference,Past pulse,1,shuffled,0.1328265,0.06539822,-0.05686546,False
+INCA-69-2025-12-31T17:00:00+00:00,INCA background,reference,Past pulse,2,paired,0.1193373,0.04592657,-0.07922745,False
+INCA-69-2025-12-31T17:00:00+00:00,INCA background,reference,Past pulse,2,shuffled,0.1178305,0.04339361,-0.07535759,False
+INCA-69-2025-12-31T17:00:00+00:00,INCA background,reference,Past pulse,4,paired,0.1686727,0.03725672,-0.1537268,False
+INCA-69-2025-12-31T17:00:00+00:00,INCA background,reference,Past pulse,4,shuffled,0.1643038,0.03578568,-0.1513204,False
+INCA-69-2025-12-31T17:00:00+00:00,INCA background,reference,Past pulse,8,paired,0.1314969,0.03625584,-0.1505719,False
+INCA-69-2025-12-31T17:00:00+00:00,INCA background,reference,Past pulse,8,shuffled,0.1295289,0.03437424,-0.1470542,False
+INCA-69-2025-12-31T17:00:00+00:00,INCA background,reference,Past pulse,16,paired,0.0127776,0.1217066,-0.08365787,False
+INCA-69-2025-12-31T17:00:00+00:00,INCA background,reference,Past pulse,16,shuffled,-0.00223957,0.1269351,-0.08419346,False
+INCA-69-2025-12-31T17:00:00+00:00,INCA background,regular,Future warning,8,paired,0.1831273,-0.3841019,0.4746823,False
+INCA-69-2025-12-31T17:00:00+00:00,INCA background,regular,Future warning,8,shuffled,-0.2018685,0.08644009,0.2156614,False
+INCA-1785-2026-04-01T23:00:00+00:00,INCA background,closer spacing,Future warning,8,paired,0.1750347,-0.03928757,0.124368,False
+INCA-1785-2026-04-01T23:00:00+00:00,INCA background,closer spacing,Future warning,8,shuffled,0.1316999,0.02474785,0.04240624,False
+INCA-1785-2026-04-01T23:00:00+00:00,INCA background,earlier query,Future warning,8,paired,0.04400403,0.0142746,0.010656,False
+INCA-1785-2026-04-01T23:00:00+00:00,INCA background,earlier query,Future warning,8,shuffled,0.06742709,-0.01249504,0.05631006,False
+INCA-1785-2026-04-01T23:00:00+00:00,INCA background,false alarms,Future warning,8,paired,0.02944469,0.03530312,0.03265667,False
+INCA-1785-2026-04-01T23:00:00+00:00,INCA background,false alarms,Future warning,8,shuffled,0.07350313,0.007522583,0.05441328,False
+INCA-1785-2026-04-01T23:00:00+00:00,INCA background,historical jitter,Future warning,8,paired,0.05416093,0.07244873,0.009846528,False
+INCA-1785-2026-04-01T23:00:00+00:00,INCA background,historical jitter,Future warning,8,shuffled,0.1020712,0.04787445,0.02517641,False
+INCA-1785-2026-04-01T23:00:00+00:00,INCA background,narrower query,Future warning,8,paired,0.08741678,0.03305435,-0.02213244,False
+INCA-1785-2026-04-01T23:00:00+00:00,INCA background,narrower query,Future warning,8,shuffled,0.2504123,0.02525711,-0.03927692,False
+INCA-1785-2026-04-01T23:00:00+00:00,INCA background,older,Future warning,8,paired,0.08409459,0.04608154,0.0903846,False
+INCA-1785-2026-04-01T23:00:00+00:00,INCA background,older,Future warning,8,shuffled,0.09865548,0.04805946,0.0709976,False
+INCA-1785-2026-04-01T23:00:00+00:00,INCA background,reference,Future marker,0,paired,-0.1960712,-0.04128456,0.3894202,False
+INCA-1785-2026-04-01T23:00:00+00:00,INCA background,reference,Future marker,0,shuffled,-0.1960712,-0.04128456,0.3894202,False
+INCA-1785-2026-04-01T23:00:00+00:00,INCA background,reference,Future marker,1,paired,-0.3057933,-0.03479004,0.206684,False
+INCA-1785-2026-04-01T23:00:00+00:00,INCA background,reference,Future marker,1,shuffled,-0.3078355,-0.04472733,0.18923,False
+INCA-1785-2026-04-01T23:00:00+00:00,INCA background,reference,Future marker,2,paired,-0.2778662,-0.03569031,0.1532564,False
+INCA-1785-2026-04-01T23:00:00+00:00,INCA background,reference,Future marker,2,shuffled,-0.2572927,-0.05135155,0.1632325,False
+INCA-1785-2026-04-01T23:00:00+00:00,INCA background,reference,Future marker,4,paired,-0.2561228,-0.05363464,0.06886458,False
+INCA-1785-2026-04-01T23:00:00+00:00,INCA background,reference,Future marker,4,shuffled,-0.3838134,-0.05360222,0.09640893,False
+INCA-1785-2026-04-01T23:00:00+00:00,INCA background,reference,Future marker,8,paired,-0.03689098,-0.02353668,0.05021672,False
+INCA-1785-2026-04-01T23:00:00+00:00,INCA background,reference,Future marker,8,shuffled,-0.1596282,-0.03693771,0.08683825,False
+INCA-1785-2026-04-01T23:00:00+00:00,INCA background,reference,Future marker,16,paired,0.01545347,-0.185648,0.1776748,False
+INCA-1785-2026-04-01T23:00:00+00:00,INCA background,reference,Future marker,16,shuffled,-0.1171361,-0.03217506,0.008342187,False
+INCA-1785-2026-04-01T23:00:00+00:00,INCA background,reference,Future warning,0,paired,0.04077666,0.004720688,0.1704095,False
+INCA-1785-2026-04-01T23:00:00+00:00,INCA background,reference,Future warning,0,shuffled,0.04077666,0.004720688,0.1704095,False
+INCA-1785-2026-04-01T23:00:00+00:00,INCA background,reference,Future warning,1,paired,0.1926538,-0.1046829,0.1440463,False
+INCA-1785-2026-04-01T23:00:00+00:00,INCA background,reference,Future warning,1,shuffled,0.2579043,-0.1527691,0.1535503,False
+INCA-1785-2026-04-01T23:00:00+00:00,INCA background,reference,Future warning,2,paired,0.1969179,-0.09213448,0.1468351,False
+INCA-1785-2026-04-01T23:00:00+00:00,INCA background,reference,Future warning,2,shuffled,0.2192895,-0.1032372,0.1443464,False
+INCA-1785-2026-04-01T23:00:00+00:00,INCA background,reference,Future warning,4,paired,0.5148029,-0.3328857,0.1358858,False
+INCA-1785-2026-04-01T23:00:00+00:00,INCA background,reference,Future warning,4,shuffled,0.4201692,-0.2467155,0.1287803,False
+INCA-1785-2026-04-01T23:00:00+00:00,INCA background,reference,Future warning,8,paired,0.06418487,0.06052399,0.01181062,False
+INCA-1785-2026-04-01T23:00:00+00:00,INCA background,reference,Future warning,8,shuffled,0.1179456,0.0380249,0.0300444,False
+INCA-1785-2026-04-01T23:00:00+00:00,INCA background,reference,Future warning,16,paired,0.2812549,-0.344595,0.5251203,False
+INCA-1785-2026-04-01T23:00:00+00:00,INCA background,reference,Future warning,16,shuffled,0.2531671,-0.1501999,0.2122311,False
+INCA-1785-2026-04-01T23:00:00+00:00,INCA background,reference,Past pulse,0,paired,-0.05527401,-0.002702713,0.0168134,False
+INCA-1785-2026-04-01T23:00:00+00:00,INCA background,reference,Past pulse,0,shuffled,-0.05527401,-0.002702713,0.0168134,False
+INCA-1785-2026-04-01T23:00:00+00:00,INCA background,reference,Past pulse,1,paired,-0.05584458,-0.006380081,0.01392917,False
+INCA-1785-2026-04-01T23:00:00+00:00,INCA background,reference,Past pulse,1,shuffled,-0.05485535,-0.008047104,0.01354416,False
+INCA-1785-2026-04-01T23:00:00+00:00,INCA background,reference,Past pulse,2,paired,-0.0505362,-0.02199554,0.008926828,False
+INCA-1785-2026-04-01T23:00:00+00:00,INCA background,reference,Past pulse,2,shuffled,-0.05065464,-0.02327538,0.00649337,False
+INCA-1785-2026-04-01T23:00:00+00:00,INCA background,reference,Past pulse,4,paired,-0.01658363,-0.06502724,0.007016341,False
+INCA-1785-2026-04-01T23:00:00+00:00,INCA background,reference,Past pulse,4,shuffled,-0.007095337,-0.07672882,0.009559314,False
+INCA-1785-2026-04-01T23:00:00+00:00,INCA background,reference,Past pulse,8,paired,0.01117729,-0.08371735,0.01667972,False
+INCA-1785-2026-04-01T23:00:00+00:00,INCA background,reference,Past pulse,8,shuffled,0.01504898,-0.0934124,0.03543512,False
+INCA-1785-2026-04-01T23:00:00+00:00,INCA background,reference,Past pulse,16,paired,0.006302878,-0.08355904,0.001774589,False
+INCA-1785-2026-04-01T23:00:00+00:00,INCA background,reference,Past pulse,16,shuffled,0.009046145,-0.1020489,0.05464916,False
+INCA-1785-2026-04-01T23:00:00+00:00,INCA background,regular,Future warning,8,paired,0.09593959,0.0254097,0.0719262,False
+INCA-1785-2026-04-01T23:00:00+00:00,INCA background,regular,Future warning,8,shuffled,0.09108353,0.03548431,0.08460883,False
+INCA-1773-2026-07-02T05:00:00+00:00,INCA background,closer spacing,Future warning,8,paired,0.3730631,-0.5324669,0.3358347,False
+INCA-1773-2026-07-02T05:00:00+00:00,INCA background,closer spacing,Future warning,8,shuffled,0.2508367,-0.4689178,0.3143368,False
+INCA-1773-2026-07-02T05:00:00+00:00,INCA background,earlier query,Future warning,8,paired,0.4707026,-0.7161827,0.9967842,False
+INCA-1773-2026-07-02T05:00:00+00:00,INCA background,earlier query,Future warning,8,shuffled,0.1167606,0.7920694,0.3510911,False
+INCA-1773-2026-07-02T05:00:00+00:00,INCA background,false alarms,Future warning,8,paired,0.2056151,-0.3272018,0.1775197,False
+INCA-1773-2026-07-02T05:00:00+00:00,INCA background,false alarms,Future warning,8,shuffled,0.1080147,0.1010933,0.1280593,False
+INCA-1773-2026-07-02T05:00:00+00:00,INCA background,historical jitter,Future warning,8,paired,0.9668601,-1.637233,1.111077,False
+INCA-1773-2026-07-02T05:00:00+00:00,INCA background,historical jitter,Future warning,8,shuffled,0.1796758,0.4445095,0.5301878,False
+INCA-1773-2026-07-02T05:00:00+00:00,INCA background,narrower query,Future warning,8,paired,1.060953,-1.491047,0.4931124,False
+INCA-1773-2026-07-02T05:00:00+00:00,INCA background,narrower query,Future warning,8,shuffled,0.4176269,-0.4648829,0.3131457,False
+INCA-1773-2026-07-02T05:00:00+00:00,INCA background,older,Future warning,8,paired,0.4669422,-0.8804302,0.645197,False
+INCA-1773-2026-07-02T05:00:00+00:00,INCA background,older,Future warning,8,shuffled,0.3512001,-0.6442871,0.4424824,False
+INCA-1773-2026-07-02T05:00:00+00:00,INCA background,reference,Future marker,0,paired,0.4491187,-0.4270077,0.594151,False
+INCA-1773-2026-07-02T05:00:00+00:00,INCA background,reference,Future marker,0,shuffled,0.4491187,-0.4270077,0.594151,False
+INCA-1773-2026-07-02T05:00:00+00:00,INCA background,reference,Future marker,1,paired,0.4476644,-0.3937836,0.4847375,False
+INCA-1773-2026-07-02T05:00:00+00:00,INCA background,reference,Future marker,1,shuffled,0.4537282,-0.4214354,0.4815513,False
+INCA-1773-2026-07-02T05:00:00+00:00,INCA background,reference,Future marker,2,paired,0.4489346,-0.3577738,0.4661176,False
+INCA-1773-2026-07-02T05:00:00+00:00,INCA background,reference,Future marker,2,shuffled,0.4172446,-0.3703947,0.4240491,False
+INCA-1773-2026-07-02T05:00:00+00:00,INCA background,reference,Future marker,4,paired,0.4594429,-0.3575821,0.5852845,False
+INCA-1773-2026-07-02T05:00:00+00:00,INCA background,reference,Future marker,4,shuffled,0.4194687,-0.3277521,0.4554748,False
+INCA-1773-2026-07-02T05:00:00+00:00,INCA background,reference,Future marker,8,paired,0.5909533,-0.8559151,0.7412874,False
+INCA-1773-2026-07-02T05:00:00+00:00,INCA background,reference,Future marker,8,shuffled,0.41339,-0.2796783,0.437064,False
+INCA-1773-2026-07-02T05:00:00+00:00,INCA background,reference,Future marker,16,paired,0.3658419,-0.6835136,0.6141387,False
+INCA-1773-2026-07-02T05:00:00+00:00,INCA background,reference,Future marker,16,shuffled,0.1594368,-0.2584772,0.4271175,False
+INCA-1773-2026-07-02T05:00:00+00:00,INCA background,reference,Future warning,0,paired,0.3205058,-0.5005102,0.5215656,False
+INCA-1773-2026-07-02T05:00:00+00:00,INCA background,reference,Future warning,0,shuffled,0.3205058,-0.5005102,0.5215656,False
+INCA-1773-2026-07-02T05:00:00+00:00,INCA background,reference,Future warning,1,paired,0.3997328,-0.5152712,0.481701,False
+INCA-1773-2026-07-02T05:00:00+00:00,INCA background,reference,Future warning,1,shuffled,0.3088689,-0.3847075,0.5236818,False
+INCA-1773-2026-07-02T05:00:00+00:00,INCA background,reference,Future warning,2,paired,0.5070648,-0.5994759,0.3724331,False
+INCA-1773-2026-07-02T05:00:00+00:00,INCA background,reference,Future warning,2,shuffled,0.3802233,-0.4068031,0.4163664,False
+INCA-1773-2026-07-02T05:00:00+00:00,INCA background,reference,Future warning,4,paired,0.5911215,-0.743104,0.7289742,False
+INCA-1773-2026-07-02T05:00:00+00:00,INCA background,reference,Future warning,4,shuffled,0.2382027,0.101367,0.4700134,False
+INCA-1773-2026-07-02T05:00:00+00:00,INCA background,reference,Future warning,8,paired,0.8677797,-1.424894,1.014028,False
+INCA-1773-2026-07-02T05:00:00+00:00,INCA background,reference,Future warning,8,shuffled,0.2082876,0.3997774,0.5712581,False
+INCA-1773-2026-07-02T05:00:00+00:00,INCA background,reference,Future warning,16,paired,0.4700654,-0.7240601,0.6746824,False
+INCA-1773-2026-07-02T05:00:00+00:00,INCA background,reference,Future warning,16,shuffled,0.01085988,0.4622478,0.6835297,False
+INCA-1773-2026-07-02T05:00:00+00:00,INCA background,reference,Past pulse,0,paired,-0.01967476,0.09516048,0.03142976,False
+INCA-1773-2026-07-02T05:00:00+00:00,INCA background,reference,Past pulse,0,shuffled,-0.01967476,0.09516048,0.03142976,False
+INCA-1773-2026-07-02T05:00:00+00:00,INCA background,reference,Past pulse,1,paired,-0.0153032,0.1146603,0.0368215,False
+INCA-1773-2026-07-02T05:00:00+00:00,INCA background,reference,Past pulse,1,shuffled,-0.01408754,0.1080532,0.03603761,False
+INCA-1773-2026-07-02T05:00:00+00:00,INCA background,reference,Past pulse,2,paired,-0.009717623,0.127614,0.05605447,False
+INCA-1773-2026-07-02T05:00:00+00:00,INCA background,reference,Past pulse,2,shuffled,-0.009255681,0.1217432,0.04895225,False
+INCA-1773-2026-07-02T05:00:00+00:00,INCA background,reference,Past pulse,4,paired,-0.007120859,0.1490421,0.0463268,False
+INCA-1773-2026-07-02T05:00:00+00:00,INCA background,reference,Past pulse,4,shuffled,-0.005125795,0.1484289,0.04778619,False
+INCA-1773-2026-07-02T05:00:00+00:00,INCA background,reference,Past pulse,8,paired,-0.03108468,0.1484756,0.03641811,False
+INCA-1773-2026-07-02T05:00:00+00:00,INCA background,reference,Past pulse,8,shuffled,-0.03245317,0.1568146,0.03683941,False
+INCA-1773-2026-07-02T05:00:00+00:00,INCA background,reference,Past pulse,16,paired,-0.01271454,0.01373863,-0.0001782079,False
+INCA-1773-2026-07-02T05:00:00+00:00,INCA background,reference,Past pulse,16,shuffled,-0.01492727,0.004295349,0.02257978,False
+INCA-1773-2026-07-02T05:00:00+00:00,INCA background,regular,Future warning,8,paired,0.1967541,-0.2944775,0.2173755,False
+INCA-1773-2026-07-02T05:00:00+00:00,INCA background,regular,Future warning,8,shuffled,0.1922691,-0.3593435,0.1491825,False

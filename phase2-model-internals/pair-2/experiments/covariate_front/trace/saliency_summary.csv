@@ -1,0 +1,5 @@
+case_id,family,variate,abs_cooling_gradient,abs_latest_24h_share,precursor_threshold_past_3h_physical_units,precursor_hours_in_latest_24h,abs_precursor_hour_share
+1206_4211,pressure,Temperature,8.352863,0.14021139,,,
+1206_4211,pressure,Pressure tendency,1.257015,0.117163435,-0.5,19.0,0.1001281589269638
+1206_4211,upstream,Near northwest ring,0.6555859,0.12135965,-2.0,5.0,0.017177114263176918
+1206_4211,upstream,Far northwest ring,0.62097555,0.103449136,-2.0,8.0,0.022111104801297188

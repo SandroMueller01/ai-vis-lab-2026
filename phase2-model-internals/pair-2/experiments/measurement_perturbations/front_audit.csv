@@ -1,0 +1,17 @@
+block,local_passages,eligibility
+2025-10-04 23:00:00+00:00,268,outside complete history or prediction period
+2026-03-25 22:00:00+00:00,367,eligible before matching
+2026-04-10 03:00:00+00:00,257,pilot front
+2026-04-19 05:00:00+00:00,334,eligible before matching
+2026-05-11 21:00:00+00:00,378,eligible before matching
+2026-06-02 21:00:00+00:00,350,straddles reserved development week
+2026-06-04 22:00:00+00:00,362,pilot front
+2026-07-01 06:00:00+00:00,376,eligible before matching
+2026-07-03 12:00:00+00:00,243,eligible before matching
+2026-07-08 02:00:00+00:00,336,eligible before matching
+2026-08-28 22:00:00+00:00,315,pilot front
+2026-09-05 03:00:00+00:00,358,straddles reserved development week
+2026-09-09 20:00:00+00:00,345,eligible before matching
+2026-09-14 03:00:00+00:00,213,straddles reserved development week
+2026-09-16 23:00:00+00:00,268,pilot front
+2026-09-24 05:00:00+00:00,222,eligible before matching

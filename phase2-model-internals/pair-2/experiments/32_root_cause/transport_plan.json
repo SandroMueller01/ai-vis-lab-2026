@@ -1,0 +1,32 @@
+{
+  "split_id": "69789a5e972c747a8d8f67f8491a64f50639e9b028ee26e50a87e1c830b1e30c",
+  "metric": "forecast-projected newest-minus-interior contrast",
+  "discovery_blocks": 10,
+  "paths": [
+    {
+      "layer": 10,
+      "head": 2,
+      "sham_head": 3,
+      "projected_edge_minus_interior_c": 0.0170805212110281
+    },
+    {
+      "layer": 1,
+      "head": 0,
+      "sham_head": 1,
+      "projected_edge_minus_interior_c": 0.009866454638540745
+    }
+  ],
+  "score": "block-balanced mean of absolute forecast projections at slots 1\u20132 minus slots 3\u201332",
+  "selection_cases": [
+    "1149_8234",
+    "1206_6559",
+    "1239_5353",
+    "1472_6724",
+    "157_1416",
+    "1737_6939",
+    "1982_4213",
+    "2006_4062",
+    "2509_4308",
+    "3037_954"
+  ]
+}

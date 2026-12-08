@@ -1,0 +1,13 @@
+case_id,family,arm,differenced,raw_adjacent_quantile_crossings,raw_leads_with_any_crossing,raw_median_channel_changed_rank_at_leads,final_sorted_adjacent_quantile_crossings
+1206_4211,pressure,actual,False,0,0,0,0
+1206_4211,pressure,sham,False,0,0,0,0
+1206_4211,upstream,actual,False,0,0,0,0
+1206_4211,upstream,sham,False,0,0,0,0
+1206_4211,past_warning,actual,False,0,0,0,0
+1206_4211,past_warning,sham,False,0,0,0,0
+1206_4211,future_warning,actual,False,0,0,0,0
+1206_4211,future_warning,sham,False,0,0,0,0
+evidence-0,future_warning,actual,False,0,0,0,0
+evidence-0,future_warning,sham,False,0,0,0,0
+evidence-4,future_warning,actual,False,0,0,0,0
+evidence-4,future_warning,sham,False,0,0,0,0

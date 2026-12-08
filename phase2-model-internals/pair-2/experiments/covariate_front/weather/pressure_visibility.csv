@@ -1,0 +1,9 @@
+split,cohort,pressure_change_full_hpa,pressure_change_visible_hpa,pressure_change_after_issuance_hpa
+confirmation,front,-3.5466309,-3.046753,-0.13641357
+confirmation,ordinary,0.4828186,1.2593384,-0.12475586
+confirmation,pressure_fall,-5.999878,-5.0303345,-0.98254395
+confirmation,stable,0.88220215,0.99035645,0.19903564
+discovery,front,-5.190277,-3.674286,-0.47851562
+discovery,ordinary,-0.06768799,0.37713623,-0.38916016
+discovery,pressure_fall,-7.4653015,-5.9249573,-1.3489075
+discovery,stable,0.28979492,0.6253662,0.18927002

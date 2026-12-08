@@ -1,0 +1,202 @@
+{
+  "1782_4210": {
+    "aligned": {
+      "parity_max_abs_c": 0.0,
+      "no_op_max_abs_c": 0.0,
+      "diff": false,
+      "groups": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "target_rows": [
+        0
+      ],
+      "known_rows": [],
+      "quantile_crossings": 0,
+      "seconds": 2.837478594999993
+    },
+    "shifted": {
+      "parity_max_abs_c": 0.0,
+      "no_op_max_abs_c": 0.0,
+      "diff": false,
+      "groups": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "target_rows": [
+        0
+      ],
+      "known_rows": [],
+      "quantile_crossings": 0,
+      "seconds": 2.7287282750039594
+    },
+    "mask_counts": [
+      672,
+      672,
+      672
+    ],
+    "differenced": false,
+    "max_loc_change": 0.01571427471935749,
+    "max_scale_change": 0.07262253761291504,
+    "aligned_quantile_crossings": 0,
+    "shifted_quantile_crossings": 0,
+    "raw_0_crossings": 0,
+    "raw_0_median_rank_changes": 0,
+    "raw_1_crossings": 0,
+    "raw_1_median_rank_changes": 0
+  },
+  "1472_4400": {
+    "aligned": {
+      "parity_max_abs_c": 0.0,
+      "no_op_max_abs_c": 0.0,
+      "diff": false,
+      "groups": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "target_rows": [
+        0
+      ],
+      "known_rows": [],
+      "quantile_crossings": 0,
+      "seconds": 2.7286787039920455
+    },
+    "shifted": {
+      "parity_max_abs_c": 0.0,
+      "no_op_max_abs_c": 0.0,
+      "diff": false,
+      "groups": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "target_rows": [
+        0
+      ],
+      "known_rows": [],
+      "quantile_crossings": 0,
+      "seconds": 2.6627080860052956
+    },
+    "mask_counts": [
+      672,
+      672,
+      672
+    ],
+    "differenced": false,
+    "max_loc_change": 0.021651793271303177,
+    "max_scale_change": 0.024889707565307617,
+    "aligned_quantile_crossings": 0,
+    "shifted_quantile_crossings": 0,
+    "raw_0_crossings": 0,
+    "raw_0_median_rank_changes": 0,
+    "raw_1_crossings": 0,
+    "raw_1_median_rank_changes": 0
+  },
+  "1535_4806": {
+    "aligned": {
+      "parity_max_abs_c": 0.0,
+      "no_op_max_abs_c": 0.0,
+      "diff": false,
+      "groups": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "target_rows": [
+        0
+      ],
+      "known_rows": [],
+      "quantile_crossings": 0,
+      "seconds": 2.6718430090113543
+    },
+    "shifted": {
+      "parity_max_abs_c": 0.0,
+      "no_op_max_abs_c": 0.0,
+      "diff": false,
+      "groups": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "target_rows": [
+        0
+      ],
+      "known_rows": [],
+      "quantile_crossings": 0,
+      "seconds": 2.7410329910053406
+    },
+    "mask_counts": [
+      672,
+      672,
+      672
+    ],
+    "differenced": false,
+    "max_loc_change": 0.02632441185414791,
+    "max_scale_change": 0.07456207275390625,
+    "aligned_quantile_crossings": 0,
+    "shifted_quantile_crossings": 0,
+    "raw_0_crossings": 0,
+    "raw_0_median_rank_changes": 0,
+    "raw_1_crossings": 0,
+    "raw_1_median_rank_changes": 0
+  },
+  "1242_4398": {
+    "aligned": {
+      "parity_max_abs_c": 0.0,
+      "no_op_max_abs_c": 0.0,
+      "diff": false,
+      "groups": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "target_rows": [
+        0
+      ],
+      "known_rows": [],
+      "quantile_crossings": 0,
+      "seconds": 2.6119381909957156
+    },
+    "shifted": {
+      "parity_max_abs_c": 0.0,
+      "no_op_max_abs_c": 0.0,
+      "diff": false,
+      "groups": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "target_rows": [
+        0
+      ],
+      "known_rows": [],
+      "quantile_crossings": 0,
+      "seconds": 2.6861760479951045
+    },
+    "mask_counts": [
+      672,
+      672,
+      672
+    ],
+    "differenced": false,
+    "max_loc_change": 0.010104171000421047,
+    "max_scale_change": 0.012804508209228516,
+    "aligned_quantile_crossings": 0,
+    "shifted_quantile_crossings": 0,
+    "raw_0_crossings": 0,
+    "raw_0_median_rank_changes": 0,
+    "raw_1_crossings": 0,
+    "raw_1_median_rank_changes": 0
+  }
+}
