@@ -3,20 +3,6 @@
 Pair: Pair 2 (Nikolas Basios, Maximilian Fridrich), human-only in Phase I
 Phase: II (model internals)
 
-Keep this updated throughout Phase II, not reconstructed at the end.
-
-## Key prompts used
-
-(Log the prompts that actually shaped the analysis, not every message.)
-
-## How AI suggestions affected analytical decisions
-
-## Suggestions accepted / modified / rejected, and why
-
-## Failure patterns observed
-
-## Emerging best practices
-
 ---
 
 ## Nikolas Basios — Layer-wise representations and interactive visual exploration
@@ -124,3 +110,44 @@ My implementation was published on branch [`p2/layerwise-representations`](https
 ### Disclosure concerning Phase I
 
 Pair 2 was assigned the human-only role in Phase I. However, I also used ChatGPT during Phase I for notebook development, troubleshooting and interpretation. My Phase I contribution therefore should not be described as entirely human-only. This Phase II log does not retroactively document every Phase I interaction or establish compliance with that assignment condition. I need to disclose the earlier assistance to the team and clarify with the course staff how it should be recorded in the submission. I cannot infer or report Max's individual AI use on his behalf.
+
+## Maximilian Fridrich - Analyzing the 32 hour behavior and investigating the embedding layer
+
+
+**Pair:** Pair 2 (Nikolas Basios, Maximilian Fridrich), AI-aided in Phase II
+**Period:** 21 November–8 December 2026
+**AI tool:** Codex (CLI and desktop)
+**Scope:** My work on patch-position sensitivity, the input embedding and the upwind covariate experiments.
+
+### How I worked with the AI
+
+I started with the Phase I finding that some input hours mattered more to the forecast at 32-hour intervals. I asked Codex to group input saliency by position within each patch and test whether the pattern survived when we changed a temperature reading without masking it. I used Codex to write the hooks, run paired interventions and build notebooks from the saved results. I reviewed the figures and narrowed the experiments when the design or the output obscured the comparison I wanted.
+
+### Key prompts used and how they shaped the investigation
+
+| Step | Prompt / intent | AI contribution and resulting decision |
+| --- | --- | --- |
+| 1 - Test the patch hypothesis | *Paraphrased:* Does the 32-hour pattern persist when we change a reading and leave it observed? | Codex built an hourly saliency view and compared masking with signed temperature edits. The two newest readings in older patches stood out under both tests. |
+| 2 - Locate the extra sensitivity | *Paraphrased:* Does the embedding produce a larger change for those positions, or does the forecast respond more to the direction of that change? | Codex proposed equalizing the embedding response norms while holding their directions fixed. In 40 held-out starts, equalization removed the first older patch’s two-slot forecast peak, and restoring those two norms brought it back. The linear residual projection accounted for more of the effect in ordinary weather. Its contribution before fronts had wider uncertainty. |
+| 3 - Score measurement errors | *Paraphrased:* Apply the same signed temperature error to a patch-end reading and a matched interior reading in separate runs. Does the difference matter against the observed future? | Codex built the paired evaluation for 600 forecast starts. The edge edits moved the first-day median forecast an extra 0.0071 °C in ordinary weather and 0.0084 °C before fronts. The confidence intervals for accuracy and calibration differences stayed within the study’s practical margins. I requested a separate stress test using the largest absolute residual in the development reference. |
+| 4 - Investigate missed fronts | *Paraphrased:* Do upwind readings give enough notice of local cooling, and where does their influence travel inside TiRex-2? | I asked Codex to move from selected Vienna examples to fixed station-selection rules across the grid. Agreement among upwind stations cut false alerts and reduced timely hits. Internal interventions traced an injected cooling pulse through reverse recurrence. The verified-onset pulse improved on a shifted pulse and scored worse than the original forecast, leaving the cause of the native misses unresolved. |
+| 5 - Explore the embedding | *Paraphrased:* Let me change one reading in a sine wave and compare the linear and nonlinear responses. Then show what the 512 embedding values look like across a library of synthetic patterns. | I tested the single-slot explorer in JupyterLab and reported missing controls. For the atlas, I cut the proposed catalog from 41,535 patterns to 417 and asked for a waveform and a 16 × 32 heatmap for each pattern. Codex added shared PCA and t-SNE views with family colors after I accepted the gallery layout. |
+| 6 - Test embedding analogies | *Paraphrased:* Can we transfer the embedding change from adding a waveform to one input and use it to predict the change in another? Does the transfer hold near patch edges? | Codex paired the original waveforms with the expected and measured embedding changes. I asked for a figure showing the same Gaussian bump moving across the patch. In the ramp example, transfer error rose at the two newest positions, while the intended bump still ranked first at all 32 positions. |
+| 7 - Trace the signal through later blocks | *Paraphrased:* Follow the same edits through the 12 recurrent blocks and compare their hidden-state responses with the first-day median forecast. | In the 12-case trace, the newest-slot preference returned inside the stack after embedding norm equalization. The day-one median forecast was 0.74× as sensitive to those slots as to the patch average in ordinary weather and 0.97× as sensitive before fronts. The selected head edits tested two routes through the stack and left its total contribution open. |
+
+### Failure patterns observed
+
+- **Interpretation:** I found Codex’s readings weak across these chats. Its cold-front summary spent space repeating the known failure, so I asked it to focus on what the internal interventions established. In the layer-trace chat I challenged its claim about how much the recurrent stack contributed. Codex acknowledged that its first reading went too far. See the [final AI reflection](../ai_reflection_final.md).
+- **Notebook prose:** I had to ask what an “edge edit” meant and which temperature offsets the experiment used. I asked Codex to name the reading in hours before the forecast, give the signed offset and report the sampled ranges in °C.
+
+### Emerging best practices
+
+- Give Codex a defined comparison, a metric and the figure you want to inspect. For a sensitivity ratio, name the denominator and count forecast starts and weather blocks alongside slot measurements.
+- Check the saved numbers and figures before writing the conclusion. A change in the embedding, a shift in the forecast and a change in forecast error each answer a different question.
+
+### Reproducibility and artifacts
+
+- [Phase II showcase](../phase2-model-internals/pair-2/experiments/Phase2_TiRex2_Showcase.ipynb)
+- [32-hour root-cause notebook](../phase2-model-internals/pair-2/experiments/32_root_cause/32_root_cause.ipynb) and [input embedding explorer](../phase2-model-internals/pair-2/experiments/32_root_cause/Phase2_TiRex2_Input_Embedding_Explorer.ipynb)
+- [Measurement perturbations notebook](../phase2-model-internals/pair-2/experiments/measurement_perturbations/Phase2_TiRex2_Measurement_Perturbations.ipynb)
+- [Cold-front generalization notebook](../phase2-model-internals/pair-2/experiments/covariate_front/generalization/Phase2_TiRex2_Covariate_Front_Generalization.ipynb) and [grid internals notebook](../phase2-model-internals/pair-2/experiments/covariate_front/grid_internals/Phase2_TiRex2_Covariate_Front_Grid_Internals.ipynb)
